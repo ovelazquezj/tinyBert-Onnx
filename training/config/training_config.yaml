@@ -1,0 +1,324 @@
+# Training Configuration for TinyBERT Spanish Intent Classification
+# Last Updated: 2025-12-14
+
+# ==============================================================================
+# MODEL CONFIGURATION
+# ==============================================================================
+
+model:
+  name: "mrm8488/spanish-TinyBERT-betito"
+  description: "Spanish TinyBERT model from Hugging Face Hub"
+  source: "https://huggingface.co/mrm8488/spanish-TinyBERT-betito"
+  
+  # Tokenizer configuration
+  tokenizer:
+    max_length: 128
+    truncation: true
+    padding: "max_length"
+    return_tensors: "pt"
+
+# ==============================================================================
+# TRAINING HYPERPARAMETERS
+# ==============================================================================
+
+training:
+  # Learning dynamics
+  learning_rate: 2e-5
+  epochs: 3
+  batch_size: 16
+  
+  # Learning rate scheduling
+  warmup_steps: 100
+  warmup_ratio: 0.1
+  
+  # Regularization
+  weight_decay: 0.01
+  dropout_rate: 0.1
+  max_grad_norm: 1.0
+  
+  # Optimization
+  optimizer: "adamw"  # adamw, sgd, adam
+  scheduler: "linear"  # linear, cosine, constant
+  
+  # Device configuration
+  device: "cpu"  # cpu for RPI4/edge, cuda for GPU
+  
+  # Reproducibility
+  seed: 42
+  deterministic: true
+
+# ==============================================================================
+# DATA CONFIGURATION
+# ==============================================================================
+
+data:
+  # Dataset paths
+  dataset_path: "data/dataset_sara_intents_naturales.csv"
+  csv_columns:
+    text: "text"
+    label: "label"
+  
+  # Data splitting
+  validation_split: 0.15  # 15% for validation
+  test_split: 0.0  # 0% (validation serves as test)
+  
+  # Class handling
+  min_samples_per_class: 1  # Minimum class size
+  handle_class_imbalance: true
+
+# ==============================================================================
+# K-FOLD CROSS-VALIDATION
+# ==============================================================================
+
+cross_validation:
+  enabled: true
+  k_folds: 5
+  stratified: true  # Preserve class distribution
+  shuffle: true
+  random_state: 42
+
+# ==============================================================================
+# DATA AUGMENTATION
+# ==============================================================================
+
+augmentation:
+  enabled: true
+  augmentation_multiplier: 2  # Generate 2 variants per example
+  
+  # Augmentation strategies
+  strategies:
+    - name: "synonym_replacement"
+      probability: 0.4
+      percentage: 0.3  # Replace 30% of words
+      
+    - name: "random_swap"
+      probability: 0.3
+      percentage: 0.1  # Swap 10% of words
+      
+    - name: "random_deletion"
+      probability: 0.2
+      percentage: 0.05  # Delete 5% of words
+      
+    - name: "token_shuffle"
+      probability: 0.1
+      percentage: 0.15  # Shuffle 15% of tokens
+
+# ==============================================================================
+# VALIDATION & EVALUATION
+# ==============================================================================
+
+evaluation:
+  # Metrics to compute
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_weighted
+    - f1_macro
+    - confusion_matrix
+  
+  # Evaluation frequency
+  eval_steps: 100
+  eval_strategy: "epoch"  # epoch, steps, no
+  
+  # Best model selection
+  metric_for_best_model: "f1_macro"
+  greater_is_better: true
+  load_best_model_at_end: true
+
+# ==============================================================================
+# ONNX EXPORT CONFIGURATION
+# ==============================================================================
+
+onnx_export:
+  enabled: true
+  export_path: "../inference/model/"
+  
+  # Model formats
+  fp32:
+    enabled: true
+    filename: "tinybert_intents.onnx"
+    description: "FP32 floating-point model (~50MB)"
+  
+  quantized:
+    enabled: true
+    filename: "tinybert_intents_quant.onnx"
+    description: "INT8 quantized model (~13MB)"
+    quantization_type: "dynamic"  # dynamic or static
+  
+  # ONNX optimization
+  optimize: true
+  optimize_model_for_inference: true
+
+# ==============================================================================
+# OUTPUT & LOGGING
+# ==============================================================================
+
+output:
+  # Output directories
+  model_output_dir: "../inference/model/"
+  results_dir: "results/"
+  logs_dir: "results/logs/"
+  
+  # Save configuration
+  save_config: true
+  save_tokenizer: true
+  save_label_encoder: true
+  save_id2label_mapping: true
+
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+  # Log file
+  log_to_file: true
+  log_file: "results/logs/training.log"
+  
+  # Tensorboard (optional)
+  use_tensorboard: false
+  tensorboard_dir: "results/logs/tensorboard/"
+
+# ==============================================================================
+# PERFORMANCE & HARDWARE
+# ==============================================================================
+
+hardware:
+  # CPU/GPU configuration
+  num_workers: 0  # DataLoader workers (0 on RPI4)
+  pin_memory: false  # Pin to GPU memory
+  
+  # Memory optimization
+  gradient_checkpointing: false  # Save memory at cost of speed
+  mixed_precision: "no"  # no, fp16, bf16
+  
+  # Batch optimization
+  gradient_accumulation_steps: 1
+  
+  # Expected hardware
+  target_device: "rpi4"  # rpi4, jetson, x86, gpu
+
+# ==============================================================================
+# ADVANCED OPTIONS
+# ==============================================================================
+
+advanced:
+  # Early stopping
+  early_stopping_enabled: true
+  early_stopping_patience: 3
+  early_stopping_threshold: 0.01
+  
+  # Model checkpointing
+  save_strategy: "epoch"  # epoch, steps, no
+  save_total_limit: 3  # Keep only 3 best checkpoints
+  
+  # Validation strategy
+  save_steps: 500
+  
+  # Warmup strategy
+  warmup_strategy: "linear"  # linear, cosine, constant
+  
+  # Learning rate strategy details
+  lr_scheduler_type: "linear"
+  
+  # Dropout and regularization
+  label_smoothing_factor: 0.0  # 0 = no smoothing
+  
+  # Class weights (for imbalanced data)
+  use_class_weights: true
+  
+  # Timeout for training
+  max_training_seconds: 86400  # 24 hours
+
+# ==============================================================================
+# REPRODUCIBILITY
+# ==============================================================================
+
+reproducibility:
+  seed: 42
+  set_seed_everywhere: true
+  cudnn_deterministic: true
+  
+  # Version pinning for reference
+  python_version: "3.11"
+  pytorch_version: "2.0+"
+  transformers_version: "4.43.4"
+  onnx_version: "1.16.2"
+
+# ==============================================================================
+# NOTES & EXPLANATION
+# ==============================================================================
+
+# HYPERPARAMETER TUNING GUIDE:
+#
+# Learning Rate (2e-5 is standard for fine-tuning transformers):
+#   - Too high (1e-4): Model may diverge
+#   - Too low (1e-6): Very slow training
+#   - 2e-5: Standard for fine-tuning (used in original TinyBERT paper)
+#
+# Batch Size (16 is optimal for RPI4 memory constraints):
+#   - Larger (32+): Better gradients but more memory
+#   - Smaller (8): Slower but fits in 8GB RAM
+#   - 16: Balanced for RPI4 (8GB) and x86 (typical GPUs)
+#
+# Epochs (3 is sufficient for this dataset):
+#   - Too low (<2): Underfitting
+#   - Too high (>5): Overfitting risk with small augmented data
+#   - 3: Empirically optimal for 2334 documents with augmentation
+#
+# Warmup Steps (100 out of ~500 steps per epoch):
+#   - Allows model to stabilize before full learning rate
+#   - ~20% of total training steps is standard
+#
+# K-Fold (5 folds for 2334 documents):
+#   - Provides ~467 training samples per fold
+#   - Sufficient for statistically robust evaluation
+#   - Increases robustness vs single train-test split
+#
+# Max Length (128 tokens):
+#   - Median Spanish sentence ~20-50 tokens
+#   - Intent queries typically <100 tokens
+#   - 128 provides buffer without wasting padding
+#
+# Data Augmentation:
+#   - Multiplier 2: Creates 2 variants per sample
+#   - Total training set: 2334 * 2 ≈ 4,668 examples
+#   - Improves robustness to variations in user input
+#   - Critical for edge deployment (unknown variations in production)
+
+# ==============================================================================
+# CHANGING CONFIGURATIONS
+# ==============================================================================
+
+# To use GPU (if available):
+# 1. Change device: "cuda"
+# 2. Increase batch_size: 32 (if GPU has 8GB+ VRAM)
+# 3. Consider mixed_precision: "fp16" to save memory
+
+# To speed up training:
+# 1. Reduce epochs: 1 or 2 (for testing only)
+# 2. Reduce k_folds: 3 (for faster cross-validation)
+# 3. Reduce augmentation_multiplier: 1
+
+# To improve accuracy (slower training):
+# 1. Increase epochs: 5-10
+# 2. Lower learning_rate: 1e-5
+# 3. Increase augmentation_multiplier: 3
+# 4. Use gradient_checkpointing: true (memory optimization)
+
+# ==============================================================================
+# FILE LOCATIONS
+# ==============================================================================
+
+# Input Files:
+# - data/dataset_sara_intents_naturales.csv (training dataset)
+#
+# Output Files (generated):
+# - ../inference/model/tinybert_intents.onnx (FP32 model)
+# - ../inference/model/tinybert_intents_quant.onnx (INT8 model)
+# - ../inference/model/label_encoder.pkl (class mapping)
+# - ../inference/model/id2label.json (ID to label mapping)
+# - ../inference/model/tokenizer/ (vocabulary and config)
+# - results/metrics.csv (evaluation metrics)
+# - results/logs/training.log (training log)
+
+# ==============================================================================
