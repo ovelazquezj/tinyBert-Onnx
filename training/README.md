@@ -15,25 +15,62 @@ training/
 │   └── training_config.yaml              (hyperparameters and configuration)
 ├── data/
 │   ├── dataset_sara_intents_naturales.csv (training dataset - 2334 documents)
+│   ├── dataset_sara_intents_balanced.csv  (development dataset - 390 documents)
 │   └── README_data.md                    (dataset description and structure)
 ├── src/
-│   ├── train.py                          (main training script)
-│   ├── evaluate.py                       (evaluation and metrics)
-│   ├── preprocess.py                     (data preprocessing and augmentation)
-│   ├── inference.py                      (local inference testing)
-│   └── utils.py                          (utility functions)
+│   ├── main.py                           ( MAIN ENTRY POINT - orchestrator script)
+│   ├── config.py                         (configuration utilities and constants)
+│   ├── data_loader.py                    (data loading and preprocessing)
+│   ├── training.py                       (core training logic - IntentClassifierTrainer)
+│   ├── evaluation.py                     (evaluation and metrics computation)
+│   ├── inference.py                      (inference utilities and IntentClassifier)
+│   └── export_onnx.py                    (ONNX export pipeline - FP32 + INT8)
 └── results/
     ├── SUMMARY_RQ0.md                    (comparative training results)
     ├── RQ0_ANALYSIS.md                   (detailed performance analysis)
-    └── BITACORA_SESSION_2025_12_14.md   (session notes and decisions)
+    ├── metrics.csv                       (per-class metrics from training)
+    └── training_log.txt                  (training execution log)
 ```
 
-## Requirements
+**Key Changes from Previous Structure**:
+-  `train.py` → `main.py` (complete pipeline orchestrator)
+-  Added: `config.py`, `data_loader.py`, `export_onnx.py`
+-  Replaced: `preprocess.py`, `utils.py` with modular design
+-  Added both datasets (production + development)
 
-- Python 3.11+
-- conda/mamba
-- 8GB RAM (tested on RPI4)
-- GPU optional (training works on CPU, slower)
+## Datasets Available
+
+This project includes **two datasets** for different training scenarios:
+
+### Production Dataset (RECOMMENDED) ⭐
+**File**: `data/dataset_sara_intents_naturales.csv`
+- **Size**: 2334 documents
+- **Classes**: 10 intent categories
+- **Accuracy**: 91.74% (RQ0 validated)
+- **Use Case**: Production models, robust deployment
+- **Status**: READY FOR PRODUCTION
+
+### Development Dataset (Testing Only)
+**File**: `data/dataset_sara_intents_balanced.csv`
+- **Size**: 390 documents
+- **Classes**: 13 intent categories (balanced, 30 docs/class)
+- **Accuracy**: 83% (baseline)
+- **Use Case**: Quick testing, development iteration
+- **Status**: For comparative analysis (see RQ0 results)
+
+### Why Production Dataset (2334 docs)?
+
+The RQ0 experiment revealed:
+-  Accuracy improved from 83% → 91.74% (+8.74%)
+-  ALL failed classes fixed (2 classes with F1=0 became fully working)
+-  90% of classes achieve F1≥0.80 (production-ready)
+-  Natural class distribution (more realistic)
+
+The smaller dataset with 13 classes had critical issues that made it unsuitable for production.
+
+**Default Configuration**: `config/training_config.yaml` uses the production dataset (2334 docs).
+
+For dataset details, see `data/README_data.md`.
 
 ## Installation
 
@@ -56,30 +93,77 @@ python -c "import onnx; print('ONNX OK')"
 
 ## Quick Start
 
-### Training
+### Training (Production Dataset - Recommended) 
 
 ```bash
 cd training
-python src/train.py \
+
+# Use main.py - Complete training pipeline
+python src/main.py \
+  --dataset data/dataset_sara_intents_naturales.csv \
   --config config/training_config.yaml \
-  --data data/dataset_sara_intents_naturales.csv \
-  --output ../inference/model/
+  --output-dir ../inference/model/
 ```
+
+This single command will:
+1. Load and prepare data
+2. Implement K-Fold 5-stratified cross-validation
+3. Train TinyBERT model
+4. Evaluate on validation set
+5. Export to ONNX (FP32 + INT8)
+6. Generate comprehensive metrics and reports
+
+### Training (Development Dataset - Testing Only)
+
+```bash
+cd training
+
+python src/main.py \
+  --dataset data/dataset_sara_intents_balanced.csv \
+  --config config/training_config.yaml \
+  --output-dir ../inference/model/
+```
+
+Note: Development dataset is for quick iteration. Use production dataset for final models.
 
 ### Evaluation
 
+Evaluation is automatically performed during the training pipeline in main.py.
+
+However, to evaluate independently:
+
 ```bash
-python src/evaluate.py \
+python src/evaluation.py \
   --model ../inference/model/tinybert_intents_quant.onnx \
-  --data data/dataset_sara_intents_naturales.csv
+  --dataset data/dataset_sara_intents_naturales.csv
+```
+
+Or import and use programmatically:
+
+```python
+from src.evaluation import evaluate_and_report
+metrics = evaluate_and_report(model, test_loader)
+print(metrics)
 ```
 
 ### Local Inference Testing
+
+Test trained models locally before deploying to inference API:
 
 ```bash
 python src/inference.py \
   --model ../inference/model/tinybert_intents_quant.onnx \
   --text "¿Qué medicamentos debo tomar?"
+```
+
+Or use programmatically:
+
+```python
+from src.inference import IntentClassifier
+classifier = IntentClassifier("../inference/model/tinybert_intents_quant.onnx")
+result = classifier.predict("¿Qué medicamentos debo tomar?")
+print(f"Intent: {result['prediction']}")
+print(f"Confidence: {result['confidence']:.2%}")
 ```
 
 ## Configuration
@@ -158,109 +242,219 @@ This increases training set size from 2334 → ~5,000-7,000 examples, improving 
 
 For detailed dataset information, see `data/README_data.md`.
 
-## Scripts Overview
+## Training Scripts Overview
 
-### train.py
-Main training script that:
+All scripts are located in `src/` directory and work together as a complete pipeline.
+
+### main.py  **MAIN ENTRY POINT**
+
+**Main orchestrator script** that:
+- Parses command-line arguments
 - Loads configuration from YAML
-- Reads and preprocesses data
-- Implements K-Fold cross-validation
-- Trains TinyBERT model
-- Evaluates on validation set
-- Exports to ONNX format
+- Initializes data pipeline
+- Runs training loop using IntentClassifierTrainer
+- Evaluates results
+- Exports models to ONNX (FP32 + INT8)
+- Generates comprehensive reports
 
-**Usage**:
+**Usage** (Recommended):
 ```bash
-python src/train.py \
+python src/main.py \
+  --dataset data/dataset_sara_intents_naturales.csv \
   --config config/training_config.yaml \
-  --data data/dataset_sara_intents_naturales.csv \
-  --output ../inference/model/
+  --output-dir ../inference/model/
 ```
 
 **Output**:
-- `tinybert_intents.onnx` (FP32, ~50MB)
-- `tinybert_intents_quant.onnx` (INT8, ~13MB)
-- `label_encoder.pkl`
-- `id2label.json`
-- `tokenizer/` (with vocab, config, etc)
+- `../inference/model/tinybert_intents.onnx` (FP32, ~50MB)
+- `../inference/model/tinybert_intents_quant.onnx` (INT8, ~13MB)
+- `../inference/model/label_encoder.pkl`
+- `../inference/model/id2label.json`
+- `../inference/model/tokenizer/` (complete)
 - `results/metrics.csv`
+- `results/training_log.txt`
 
-### evaluate.py
-Evaluation script that:
-- Loads trained ONNX model
-- Runs on validation/test set
-- Computes metrics (accuracy, precision, recall, F1)
-- Generates classification report
-- Creates confusion matrix visualization
+### config.py
+Configuration utilities module:
+- Constants and hyperparameter definitions
+- Model configuration
+- Data paths and settings
+- Training parameters
 
-**Usage**:
-```bash
-python src/evaluate.py \
-  --model ../inference/model/tinybert_intents_quant.onnx \
-  --data data/dataset_sara_intents_naturales.csv
-```
+**Used by**: main.py, training.py, data_loader.py
 
-### preprocess.py
-Data preprocessing module with:
+### data_loader.py
+Data loading and preprocessing module:
 - CSV loading and validation
-- Text normalization
+- Text normalization and cleaning
 - Label encoding/decoding
-- Train-test splitting
-- Data augmentation functions
+- K-Fold stratified splitting
+- Data augmentation pipeline
+- Tokenization using Spanish TinyBERT tokenizer
 
-**Can be imported or run standalone**:
-```bash
-python src/preprocess.py --data data/dataset_sara_intents_naturales.csv
-```
+**Key Classes**:
+- `DataPipeline` - Handles all data operations
+- `IntentDataset` - PyTorch Dataset wrapper
 
-### inference.py
-Local inference testing script for:
-- Loading trained models
-- Tokenizing input text
-- Running inference
-- Displaying predictions and confidence scores
+**Used by**: main.py, training.py
 
-**Usage**:
-```bash
-python src/inference.py \
-  --model ../inference/model/tinybert_intents_quant.onnx \
-  --text "Example query"
-```
+### training.py
+Core training logic module:
+- IntentClassifierTrainer class
+- Training loop with epoch management
+- Validation and checkpointing
+- Early stopping implementation
+- Learning rate scheduling
+- Loss computation with class weighting
 
-### utils.py
-Utility functions including:
-- Configuration loading
-- Logging setup
-- Metric computation
-- File I/O helpers
+**Key Classes**:
+- `IntentClassifierTrainer` - Handles model training
+
+**Used by**: main.py
+
+### evaluation.py
+Evaluation and metrics computation:
+- Accuracy, precision, recall, F1 scores
+- Per-class performance metrics
+- Confusion matrix generation
+- Classification reports
 - Visualization functions
 
-## Results (RQ0)
+**Key Functions**:
+- `evaluate_and_report()` - Complete evaluation pipeline
+- `compute_metrics()` - Metric calculation
+- `generate_confusion_matrix()` - Visualization
 
-### Training Dataset: 2334 Documents
+**Used by**: main.py
+
+### inference.py
+Inference utilities and testing:
+- IntentClassifier class for predictions
+- Confidence score computation
+- Batch inference support
+- Model loading utilities
+
+**Key Classes**:
+- `IntentClassifier` - Inference wrapper
+
+**Used by**: main.py, evaluation.py, testing
+
+### export_onnx.py
+ONNX model export pipeline:
+- Export PyTorch model to ONNX (FP32)
+- Dynamic quantization to INT8
+- Model validation
+- Tokenizer saving
+- Label mappings saving
+
+**Key Functions**:
+- `export_pipeline()` - Complete export workflow
+- `quantize_onnx()` - INT8 quantization
+- `validate_onnx_model()` - Model validation
+
+**Used by**: main.py
+
+---
+
+## Training Pipeline Data Flow
+
+```
+main.py (ENTRY POINT)
+    ↓
+config.py (Load configuration)
+    ↓
+data_loader.py (Prepare data: load, augment, split)
+    ↓
+training.py (Train IntentClassifierTrainer)
+    ↓
+evaluation.py (Evaluate on validation set)
+    ↓
+export_onnx.py (Export to ONNX FP32 + INT8)
+    ↓
+Results: Models, metrics, reports
+```
+
+---
+
+## Module Dependencies
+
+```
+main.py
+├── config.py
+├── data_loader.py (depends on config.py)
+├── training.py (depends on config.py, data_loader.py)
+├── evaluation.py (depends on config.py)
+├── inference.py (depends on config.py)
+└── export_onnx.py (depends on config.py, inference.py)
+```
+
+All modules share:
+- Configuration from `config.py`
+- Data utilities from `data_loader.py`
+- Inference utilities from `inference.py`
+
+---
+
+## Alternative Usage (If Running Scripts Individually)
+
+While **main.py is recommended**, you can run individual steps:
+
+### Step 1: Data Preparation Only
+```bash
+python -c "from src.data_loader import prepare_data_pipeline; prepare_data_pipeline('data/dataset_sara_intents_naturales.csv')"
+```
+
+### Step 2: Training Only
+```bash
+# Requires data already prepared
+from src.training import IntentClassifierTrainer
+trainer = IntentClassifierTrainer(model, train_loader, val_loader, device)
+trainer.train(epochs=3)
+```
+
+### Step 3: Evaluation Only
+```bash
+python -c "from src.evaluation import evaluate_and_report; evaluate_and_report(model, test_loader)"
+```
+
+### Step 4: Export Only
+```bash
+python -c "from src.export_onnx import export_pipeline; export_pipeline(model, '../inference/model/')"
+```
+
+**Note**: Use main.py for complete, reproducible pipeline execution.
+
+## Results (RQ0 - Production Dataset: 2334 documents)
+
+### Training Dataset: 2334 Documents with K-Fold 5-Stratified Validation
 
 **Overall Metrics**:
-- Accuracy: 91.74%
+- Accuracy: 91.74% 
 - Weighted F1: 0.92
 - Macro F1: 0.92
 
-**Per-Class Performance**:
+**Performance Summary**:
 - Perfect (F1=1.0): 4 classes
 - Excellent (F1≥0.90): 6 classes total
-- Good (F1≥0.80): 9 classes total
-- Weak (F1<0.80): 1 class (medicine-related)
+- Good (F1≥0.80): 9 classes total (90% of all classes)
+- Weak (F1<0.80): 1 class (medicine-related, under-represented)
+
+**Comparison with Development Dataset (390 docs, 13 classes)**:
+- Small dataset: 83% accuracy, 2 failed classes
+- Production dataset: 91.74% accuracy, 0 failed classes
+- Improvement: +8.74% accuracy, 100% class coverage
 
 **Model Sizes**:
 - FP32: 50MB
-- INT8: 13MB (74% reduction)
+- INT8 Quantized: 13MB (74% reduction)
 
-**Inference Latency (RPI4)**:
+**Inference Latency (RPI4, Cortex A72)**:
 - FP32: ~150ms per prediction
-- INT8: ~100ms per prediction
+- INT8 Quantized: ~100ms per prediction (27% faster)
 
 **Memory Usage (RPI4)**:
 - FP32: ~300MB peak
-- INT8: ~200MB peak
+- INT8 Quantized: ~200MB peak (33% less memory)
 
 ## Troubleshooting
 
@@ -301,13 +495,22 @@ device: "cuda"  # if GPU available
 device: "cpu"   # default (RPI4)
 ```
 
-#### ONNX export fails
+### Dataset Not Found
 
-**Solution**: Ensure model was trained successfully
+**Solution**: Ensure both CSV files are in `data/` directory:
 ```bash
-python src/train.py --config config/training_config.yaml
-# Check for tinybert_intents.onnx in ../inference/model/
+ls -lh data/
+# Should show:
+# dataset_sara_intents_naturales.csv (2334 docs, ~1.2 MB)
+# dataset_sara_intents_balanced.csv (390 docs, ~200 KB)
 ```
+
+To switch datasets, edit `config/training_config.yaml`:
+```yaml
+data:
+  dataset_path: "data/dataset_sara_intents_naturales.csv"  # Production (default)
+  # OR
+  dataset_path: "data/dataset_sara_intents_balanced.csv"  # Development (testing)
 
 ## Advanced Topics
 
@@ -349,12 +552,36 @@ random_state: 42    # Reproducibility
 
 ## Next Steps
 
-After training completes:
+After training completes successfully:
 
-1. Review results in `results/` directory
-2. Copy generated models to `../inference/model/`
-3. Run inference API: `cd ../inference && python app.py`
-4. Test with: `bash tools/test_clasificador.sh`
+1. **Verify Results**:
+   - Check `results/metrics.csv` for per-class performance
+   - Expected accuracy: ~91.74% (if using production dataset)
+   - Expect 9/10 classes with F1≥0.80
+
+2. **Review Generated Models**:
+   - `../inference/model/tinybert_intents.onnx` (FP32, ~50MB)
+   - `../inference/model/tinybert_intents_quant.onnx` (INT8, ~13MB)
+   - `../inference/model/tokenizer/` (vocabulary)
+   - `../inference/model/label_encoder.pkl` (class mapping)
+
+3. **Deploy to Inference API**:
+   ```bash
+   cd ../inference
+   python app.py
+   ```
+
+4. **Test Inference**:
+   ```bash
+   bash tools/test_clasificador.sh
+   ```
+
+5. **Benchmark Performance**:
+   ```bash
+   python tools/benchmark.py --model quant
+   ```
+
+**Note**: Use production dataset (`dataset_sara_intents_naturales.csv`) for deployment. Use development dataset only for quick testing/iteration.
 
 ---
 

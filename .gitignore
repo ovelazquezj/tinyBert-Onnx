@@ -1,4 +1,5 @@
 # Byte-compiled / optimized / DLL files
+*~
 models/
 __pycache__/
 *.py[cod]
@@ -150,11 +151,11 @@ model/*.pkl
 # DATOS - No subir datasets completos
 # ============================================================================
 
-*.csv
-!data/README*.csv  # Mantener documentación
-datasets/
-data/raw/
-data/processed/
+#*.csv
+#!data/README*.csv  # Mantener documentación
+#datasets/
+#data/raw/
+#data/processed/
 
 # ============================================================================
 # IDE / Editor
