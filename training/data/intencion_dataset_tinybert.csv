@@ -1,0 +1,391 @@
+text,label
+¿Hoy tengo que ir al doctor?,consulta::citas
+¿a qué hora es mi reunión con el nutricionista ya,consulta::citas
+Recuérdame si hay cita con el fisioterapeuta ya,consulta::citas
+¿cuándo es mi próxima consulta médica.,consulta::citas
+recuérdame si hay cita con el fisioterapeuta urgente,consulta::citas
+recuérdame si hay cita con el fisioterapeuta por favor,consulta::citas
+Recuérdame si hay cita con el fisioterapeuta.,consulta::citas
+¿a qué hora es mi reunión con el nutricionista por favor,consulta::citas
+¿cuándo es mi próxima consulta médica urgente,consulta::citas
+Recuérdame si hay cita con el fisioterapeuta,consulta::citas
+¿Tengo alguna cita esta semana?,consulta::citas
+¿a qué hora es mi reunión con el nutricionista.,consulta::citas
+¿tengo alguna cita esta semana en este momento,consulta::citas
+recuérdame si hay cita con el fisioterapeuta ahora,consulta::citas
+¿hoy tengo que ir al doctor ahora,consulta::citas
+Recuérdame si hay cita con el fisioterapeuta en este momento,consulta::citas
+¿tengo alguna cita esta semana por favor,consulta::citas
+recuérdame si hay cita con el fisioterapeuta ya,consulta::citas
+¿tengo alguna cita esta semana.,consulta::citas
+¿hoy tengo que ir al doctor ya,consulta::citas
+¿a qué hora es mi reunión con el nutricionista ahora,consulta::citas
+recuérdame si hay cita con el fisioterapeuta en este momento,consulta::citas
+¿cuándo es mi próxima consulta médica por favor,consulta::citas
+¿A qué hora es mi reunión con el nutricionista?,consulta::citas
+¿tengo alguna cita esta semana urgente,consulta::citas
+¿cuándo es mi próxima consulta médica ya,consulta::citas
+¿Cuándo es mi próxima consulta médica?,consulta::citas
+¿cuándo es mi próxima consulta médica en este momento,consulta::citas
+¿a qué hora es mi reunión con el nutricionista en este momento,consulta::citas
+¿hoy tengo que ir al doctor por favor,consulta::citas
+¿ya tomé el medicamento de la mañana urgente,consulta::medicamentos
+¿me toca medicina ahorita en este momento,consulta::medicamentos
+¿qué pastillas debo tomar en la noche.,consulta::medicamentos
+¿me toca medicina ahorita por favor,consulta::medicamentos
+¿ya tomé el medicamento de la mañana en este momento,consulta::medicamentos
+¿cuál es la dosis de la pastilla blanca.,consulta::medicamentos
+¿qué pastillas debo tomar en la noche ahora,consulta::medicamentos
+¿qué pastillas debo tomar en la noche en este momento,consulta::medicamentos
+¿me toca medicina ahorita ya,consulta::medicamentos
+¿cuál es la dosis de la pastilla blanca urgente,consulta::medicamentos
+¿qué medicamento tengo que tomar después de comer.,consulta::medicamentos
+¿Ya tomé el medicamento de la mañana?,consulta::medicamentos
+¿me toca medicina ahorita urgente,consulta::medicamentos
+¿ya tomé el medicamento de la mañana por favor,consulta::medicamentos
+¿qué pastillas debo tomar en la noche por favor,consulta::medicamentos
+¿cuál es la dosis de la pastilla blanca ahora,consulta::medicamentos
+¿qué pastillas debo tomar en la noche urgente,consulta::medicamentos
+¿Me toca medicina ahorita?,consulta::medicamentos
+¿Qué pastillas debo tomar en la noche?,consulta::medicamentos
+¿me toca medicina ahorita.,consulta::medicamentos
+¿qué medicamento tengo que tomar después de comer ahora,consulta::medicamentos
+¿ya tomé el medicamento de la mañana ya,consulta::medicamentos
+¿Qué medicamento tengo que tomar después de comer?,consulta::medicamentos
+¿Cuál es la dosis de la pastilla blanca?,consulta::medicamentos
+¿me toca medicina ahorita ahora,consulta::medicamentos
+¿qué medicamento tengo que tomar después de comer en este momento,consulta::medicamentos
+¿cuál es la dosis de la pastilla blanca ya,consulta::medicamentos
+¿qué medicamento tengo que tomar después de comer por favor,consulta::medicamentos
+¿cuál es la dosis de la pastilla blanca por favor,consulta::medicamentos
+¿qué medicamento tengo que tomar después de comer urgente,consulta::medicamentos
+¿cuáles son mis tareas de esta tarde urgente,consulta::actividades
+¿qué tengo pendiente para mañana por favor,consulta::actividades
+¿hoy hay algo en la agenda ya,consulta::actividades
+¿qué tengo pendiente para mañana ya,consulta::actividades
+¿cuáles son mis tareas de esta tarde en este momento,consulta::actividades
+¿cuáles son mis tareas de esta tarde ahora,consulta::actividades
+¿Hoy hay algo en la agenda?,consulta::actividades
+¿Qué cosas tengo que hacer hoy?,consulta::actividades
+¿cuáles son mis tareas de esta tarde.,consulta::actividades
+¿qué actividades están programadas para esta semana en este momento,consulta::actividades
+¿qué cosas tengo que hacer hoy urgente,consulta::actividades
+¿qué cosas tengo que hacer hoy por favor,consulta::actividades
+¿hoy hay algo en la agenda.,consulta::actividades
+¿cuáles son mis tareas de esta tarde ya,consulta::actividades
+¿hoy hay algo en la agenda ahora,consulta::actividades
+¿qué actividades están programadas para esta semana ya,consulta::actividades
+¿hoy hay algo en la agenda urgente,consulta::actividades
+¿qué actividades están programadas para esta semana urgente,consulta::actividades
+¿qué cosas tengo que hacer hoy en este momento,consulta::actividades
+¿Qué tengo pendiente para mañana?,consulta::actividades
+¿hoy hay algo en la agenda por favor,consulta::actividades
+¿qué actividades están programadas para esta semana ahora,consulta::actividades
+¿qué cosas tengo que hacer hoy ya,consulta::actividades
+¿qué cosas tengo que hacer hoy ahora,consulta::actividades
+¿qué actividades están programadas para esta semana por favor,consulta::actividades
+¿qué actividades están programadas para esta semana.,consulta::actividades
+¿Cuáles son mis tareas de esta tarde?,consulta::actividades
+¿hoy hay algo en la agenda en este momento,consulta::actividades
+¿Qué actividades están programadas para esta semana?,consulta::actividades
+¿cuáles son mis tareas de esta tarde por favor,consulta::actividades
+¿dónde vive mi hijo juan urgente,consulta::personales
+¿cómo se llama mi cuidadora ahora,consulta::personales
+¿cómo se llama mi cuidadora.,consulta::personales
+¿dónde vive mi hijo juan en este momento,consulta::personales
+¿dónde vive mi hijo juan por favor,consulta::personales
+¿cuál es el número de teléfono de marta.,consulta::personales
+¿cuál es la dirección de rosa ahora,consulta::personales
+¿quién es el doctor que me atiende urgente,consulta::personales
+¿cómo se llama mi cuidadora en este momento,consulta::personales
+¿Cuál es el número de teléfono de Marta?,consulta::personales
+¿quién es el doctor que me atiende por favor,consulta::personales
+¿dónde vive mi hijo juan.,consulta::personales
+¿cuál es el número de teléfono de marta ya,consulta::personales
+¿cómo se llama mi cuidadora ya,consulta::personales
+¿cómo se llama mi cuidadora urgente,consulta::personales
+¿cuál es el número de teléfono de marta ahora,consulta::personales
+¿Quién es el doctor que me atiende?,consulta::personales
+¿cuál es la dirección de rosa por favor,consulta::personales
+¿Dónde vive mi hijo Juan?,consulta::personales
+¿Cómo se llama mi cuidadora?,consulta::personales
+¿cuál es la dirección de rosa urgente,consulta::personales
+¿cuál es el número de teléfono de marta por favor,consulta::personales
+¿Cuál es la dirección de Rosa?,consulta::personales
+¿quién es el doctor que me atiende ya,consulta::personales
+¿cuál es el número de teléfono de marta en este momento,consulta::personales
+¿cuál es el número de teléfono de marta urgente,consulta::personales
+¿dónde vive mi hijo juan ya,consulta::personales
+¿quién es el doctor que me atiende ahora,consulta::personales
+¿quién es el doctor que me atiende.,consulta::personales
+¿cuál es la dirección de rosa.,consulta::personales
+¿qué me toca hacer ahora por favor,consulta::recordatorios
+¿qué me toca hacer ahora urgente,consulta::recordatorios
+¿qué me toca hacer ahora.,consulta::recordatorios
+¿qué recordatorios tengo para hoy en este momento,consulta::recordatorios
+¿tenía algo importante que hacer hoy ya,consulta::recordatorios
+¿qué recordatorios tengo para hoy ya,consulta::recordatorios
+¿qué recordatorios tengo para hoy ahora,consulta::recordatorios
+¿qué tareas agendé para la tarde ya,consulta::recordatorios
+¿qué tareas agendé para la tarde ahora,consulta::recordatorios
+¿qué tareas agendé para la tarde.,consulta::recordatorios
+¿qué me toca hacer ahora ahora,consulta::recordatorios
+¿tenía algo importante que hacer hoy ahora,consulta::recordatorios
+¿qué tareas agendé para la tarde por favor,consulta::recordatorios
+¿tenía algo importante que hacer hoy en este momento,consulta::recordatorios
+¿qué recordatorios tengo para hoy.,consulta::recordatorios
+¿Qué me pediste que no se me olvidara?,consulta::recordatorios
+¿qué me pediste que no se me olvidara en este momento,consulta::recordatorios
+¿qué me toca hacer ahora ya,consulta::recordatorios
+¿tenía algo importante que hacer hoy.,consulta::recordatorios
+¿qué me toca hacer ahora en este momento,consulta::recordatorios
+¿tenía algo importante que hacer hoy por favor,consulta::recordatorios
+¿qué me pediste que no se me olvidara ahora,consulta::recordatorios
+¿qué recordatorios tengo para hoy por favor,consulta::recordatorios
+¿Qué recordatorios tengo para hoy?,consulta::recordatorios
+¿qué tareas agendé para la tarde en este momento,consulta::recordatorios
+¿Qué tareas agendé para la tarde?,consulta::recordatorios
+¿qué me pediste que no se me olvidara.,consulta::recordatorios
+¿Tenía algo importante que hacer hoy?,consulta::recordatorios
+¿Qué me toca hacer ahora?,consulta::recordatorios
+¿qué me pediste que no se me olvidara urgente,consulta::recordatorios
+Avísale a rosa que estoy en camino ya,tarea::enviar_mensaje
+avísale a rosa que estoy en camino urgente,tarea::enviar_mensaje
+Envia un mensaje a Carla,tarea::enviar_mensaje
+mándale un whatsapp a ana.,tarea::enviar_mensaje
+mándale un whatsapp a ana ahora,tarea::enviar_mensaje
+Envia un mensaje a carla ahora,tarea::enviar_mensaje
+Mándale un WhatsApp a Ana,tarea::enviar_mensaje
+dile a mi hijo que llegaré tarde por favor,tarea::enviar_mensaje
+Escríbele a daniel que todo está bien.,tarea::enviar_mensaje
+envia un mensaje a carla ya,tarea::enviar_mensaje
+Mándale un whatsapp a ana ya,tarea::enviar_mensaje
+Escríbele a daniel que todo está bien urgente,tarea::enviar_mensaje
+Escríbele a Daniel que todo está bien,tarea::enviar_mensaje
+mándale un whatsapp a ana urgente,tarea::enviar_mensaje
+Dile a mi hijo que llegaré tarde,tarea::enviar_mensaje
+escríbele a daniel que todo está bien en este momento,tarea::enviar_mensaje
+Avísale a Rosa que estoy en camino,tarea::enviar_mensaje
+escríbele a daniel que todo está bien.,tarea::enviar_mensaje
+dile a mi hijo que llegaré tarde en este momento,tarea::enviar_mensaje
+avísale a rosa que estoy en camino por favor,tarea::enviar_mensaje
+Avísale a rosa que estoy en camino.,tarea::enviar_mensaje
+Dile a mi hijo que llegaré tarde por favor,tarea::enviar_mensaje
+envia un mensaje a carla en este momento,tarea::enviar_mensaje
+envia un mensaje a carla.,tarea::enviar_mensaje
+Dile a mi hijo que llegaré tarde urgente,tarea::enviar_mensaje
+Avísale a rosa que estoy en camino en este momento,tarea::enviar_mensaje
+Dile a mi hijo que llegaré tarde ya,tarea::enviar_mensaje
+Mándale un whatsapp a ana urgente,tarea::enviar_mensaje
+Escríbele a daniel que todo está bien ya,tarea::enviar_mensaje
+avísale a rosa que estoy en camino en este momento,tarea::enviar_mensaje
+Haz el pedido de pañales urgente,tarea::pedido_chat
+compra leche desde el celular en este momento,tarea::pedido_chat
+Compra leche desde el celular urgente,tarea::pedido_chat
+Manda la lista de compra a la tienda ya,tarea::pedido_chat
+compra leche desde el celular ya,tarea::pedido_chat
+Compra leche desde el celular ahora,tarea::pedido_chat
+encarga el super por chat por favor,tarea::pedido_chat
+Manda la lista de compra a la tienda por favor,tarea::pedido_chat
+encarga el super por chat ahora,tarea::pedido_chat
+Manda la lista de compra a la tienda,tarea::pedido_chat
+Haz el pedido de pañales,tarea::pedido_chat
+pide comida por whatsapp ahora,tarea::pedido_chat
+Compra leche desde el celular,tarea::pedido_chat
+Pide comida por whatsapp por favor,tarea::pedido_chat
+Haz el pedido de pañales por favor,tarea::pedido_chat
+Manda la lista de compra a la tienda urgente,tarea::pedido_chat
+Encarga el super por chat por favor,tarea::pedido_chat
+pide comida por whatsapp ya,tarea::pedido_chat
+Encarga el super por chat,tarea::pedido_chat
+Haz el pedido de pañales en este momento,tarea::pedido_chat
+pide comida por whatsapp urgente,tarea::pedido_chat
+pide comida por whatsapp por favor,tarea::pedido_chat
+compra leche desde el celular urgente,tarea::pedido_chat
+manda la lista de compra a la tienda urgente,tarea::pedido_chat
+Pide comida por WhatsApp,tarea::pedido_chat
+Compra leche desde el celular.,tarea::pedido_chat
+Haz el pedido de pañales ya,tarea::pedido_chat
+Compra leche desde el celular por favor,tarea::pedido_chat
+Manda la lista de compra a la tienda ahora,tarea::pedido_chat
+haz el pedido de pañales por favor,tarea::pedido_chat
+Envia un mail a la farmacia por favor,tarea::correo
+Dile por correo a luis que sí voy en este momento,tarea::correo
+redacta un mensaje para el doctor por favor,tarea::correo
+Dile por correo a luis que sí voy por favor,tarea::correo
+Mándale un correo a Carmen,tarea::correo
+envia un mail a la farmacia por favor,tarea::correo
+Envia un mail a la farmacia.,tarea::correo
+escribe un correo a mi nieto por favor,tarea::correo
+Escribe un correo a mi nieto,tarea::correo
+escribe un correo a mi nieto.,tarea::correo
+Escribe un correo a mi nieto ahora,tarea::correo
+Envia un mail a la farmacia urgente,tarea::correo
+Redacta un mensaje para el doctor ya,tarea::correo
+Dile por correo a Luis que sí voy,tarea::correo
+Envia un mail a la farmacia,tarea::correo
+Envia un mail a la farmacia en este momento,tarea::correo
+Mándale un correo a carmen urgente,tarea::correo
+Mándale un correo a carmen ya,tarea::correo
+Escribe un correo a mi nieto ya,tarea::correo
+envia un mail a la farmacia en este momento,tarea::correo
+Dile por correo a luis que sí voy.,tarea::correo
+Redacta un mensaje para el doctor,tarea::correo
+Redacta un mensaje para el doctor urgente,tarea::correo
+dile por correo a luis que sí voy.,tarea::correo
+dile por correo a luis que sí voy urgente,tarea::correo
+Mándale un correo a carmen por favor,tarea::correo
+redacta un mensaje para el doctor urgente,tarea::correo
+Redacta un mensaje para el doctor.,tarea::correo
+Dile por correo a luis que sí voy ahora,tarea::correo
+mándale un correo a carmen urgente,tarea::correo
+Programa llamada con el banco el lunes ya,tarea::agendar_evento
+pon en la agenda el evento del sábado por favor,tarea::agendar_evento
+programa llamada con el banco el lunes en este momento,tarea::agendar_evento
+Programa llamada con el banco el lunes urgente,tarea::agendar_evento
+anota caminata en el parque para mañana ahora,tarea::agendar_evento
+Pon en la agenda el evento del sábado en este momento,tarea::agendar_evento
+Agrega cita con el dentista el viernes ya,tarea::agendar_evento
+agrega cita con el dentista el viernes ahora,tarea::agendar_evento
+agrega cita con el dentista el viernes ya,tarea::agendar_evento
+agrega cita con el dentista el viernes urgente,tarea::agendar_evento
+Anota caminata en el parque para mañana urgente,tarea::agendar_evento
+agenda una reunión con carlos en este momento,tarea::agendar_evento
+programa llamada con el banco el lunes.,tarea::agendar_evento
+agenda una reunión con carlos ahora,tarea::agendar_evento
+Agenda una reunión con Carlos,tarea::agendar_evento
+pon en la agenda el evento del sábado ya,tarea::agendar_evento
+Anota caminata en el parque para mañana.,tarea::agendar_evento
+anota caminata en el parque para mañana ya,tarea::agendar_evento
+agrega cita con el dentista el viernes por favor,tarea::agendar_evento
+Pon en la agenda el evento del sábado,tarea::agendar_evento
+agenda una reunión con carlos ya,tarea::agendar_evento
+Programa llamada con el banco el lunes,tarea::agendar_evento
+Anota caminata en el parque para mañana,tarea::agendar_evento
+Agrega cita con el dentista el viernes urgente,tarea::agendar_evento
+Agrega cita con el dentista el viernes,tarea::agendar_evento
+Agrega cita con el dentista el viernes ahora,tarea::agendar_evento
+pon en la agenda el evento del sábado urgente,tarea::agendar_evento
+Agenda una reunión con carlos ya,tarea::agendar_evento
+pon en la agenda el evento del sábado ahora,tarea::agendar_evento
+anota caminata en el parque para mañana urgente,tarea::agendar_evento
+borra todo lo que ya pasó urgente,accion::limpiar_agenda
+limpia mi calendario ya,accion::limpiar_agenda
+Quita los recordatorios de la semana pasada por favor,accion::limpiar_agenda
+Elimina los eventos antiguos ya,accion::limpiar_agenda
+Elimina los eventos antiguos ahora,accion::limpiar_agenda
+Deshazte de las actividades anteriores,accion::limpiar_agenda
+Elimina los eventos antiguos,accion::limpiar_agenda
+Quita los recordatorios de la semana pasada en este momento,accion::limpiar_agenda
+limpia mi calendario ahora,accion::limpiar_agenda
+Deshazte de las actividades anteriores por favor,accion::limpiar_agenda
+quita los recordatorios de la semana pasada urgente,accion::limpiar_agenda
+Borra todo lo que ya pasó por favor,accion::limpiar_agenda
+deshazte de las actividades anteriores en este momento,accion::limpiar_agenda
+limpia mi calendario urgente,accion::limpiar_agenda
+Limpia mi calendario,accion::limpiar_agenda
+Limpia mi calendario ahora,accion::limpiar_agenda
+Deshazte de las actividades anteriores en este momento,accion::limpiar_agenda
+quita los recordatorios de la semana pasada.,accion::limpiar_agenda
+Quita los recordatorios de la semana pasada urgente,accion::limpiar_agenda
+Borra todo lo que ya pasó,accion::limpiar_agenda
+Quita los recordatorios de la semana pasada,accion::limpiar_agenda
+elimina los eventos antiguos ahora,accion::limpiar_agenda
+Elimina los eventos antiguos.,accion::limpiar_agenda
+deshazte de las actividades anteriores por favor,accion::limpiar_agenda
+Borra todo lo que ya pasó urgente,accion::limpiar_agenda
+borra todo lo que ya pasó.,accion::limpiar_agenda
+Limpia mi calendario urgente,accion::limpiar_agenda
+Deshazte de las actividades anteriores urgente,accion::limpiar_agenda
+quita los recordatorios de la semana pasada ya,accion::limpiar_agenda
+elimina los eventos antiguos por favor,accion::limpiar_agenda
+Revisa qué tareas me faltan ya,accion::revisar_tareas
+Haz una revisión de lo que tengo que hacer,accion::revisar_tareas
+Revisa qué tareas me faltan urgente,accion::revisar_tareas
+haz una revisión de lo que tengo que hacer ya,accion::revisar_tareas
+Revisa qué tareas me faltan ahora,accion::revisar_tareas
+revisa qué tareas me faltan ahora,accion::revisar_tareas
+checa si cumplí con mis cosas de hoy.,accion::revisar_tareas
+checa si cumplí con mis cosas de hoy por favor,accion::revisar_tareas
+Haz una revisión de lo que tengo que hacer.,accion::revisar_tareas
+Checa si cumplí con mis cosas de hoy,accion::revisar_tareas
+Muéstrame lo que ya completé,accion::revisar_tareas
+revisa qué tareas me faltan por favor,accion::revisar_tareas
+Confirma mis actividades pendientes ya,accion::revisar_tareas
+haz una revisión de lo que tengo que hacer ahora,accion::revisar_tareas
+Haz una revisión de lo que tengo que hacer urgente,accion::revisar_tareas
+muéstrame lo que ya completé.,accion::revisar_tareas
+Revisa qué tareas me faltan,accion::revisar_tareas
+Revisa qué tareas me faltan.,accion::revisar_tareas
+confirma mis actividades pendientes urgente,accion::revisar_tareas
+Confirma mis actividades pendientes,accion::revisar_tareas
+Checa si cumplí con mis cosas de hoy ahora,accion::revisar_tareas
+checa si cumplí con mis cosas de hoy urgente,accion::revisar_tareas
+Muéstrame lo que ya completé en este momento,accion::revisar_tareas
+confirma mis actividades pendientes en este momento,accion::revisar_tareas
+muéstrame lo que ya completé ya,accion::revisar_tareas
+Muéstrame lo que ya completé.,accion::revisar_tareas
+revisa qué tareas me faltan ya,accion::revisar_tareas
+Haz una revisión de lo que tengo que hacer en este momento,accion::revisar_tareas
+Confirma mis actividades pendientes.,accion::revisar_tareas
+Muéstrame lo que ya completé urgente,accion::revisar_tareas
+Activa el sistema que optimiza mi día urgente,accion::agente_externo
+Corre el agente de agenda inteligente en este momento,accion::agente_externo
+Ejecuta el planificador urgente,accion::agente_externo
+Ejecuta el planificador ahora,accion::agente_externo
+activa el sistema que optimiza mi día.,accion::agente_externo
+Ejecuta el planificador ya,accion::agente_externo
+Usa el asistente de planificación.,accion::agente_externo
+ejecuta el planificador por favor,accion::agente_externo
+Corre el agente de agenda inteligente ya,accion::agente_externo
+Llama al agente que organiza mis actividades ya,accion::agente_externo
+Usa el asistente de planificación por favor,accion::agente_externo
+Ejecuta el planificador,accion::agente_externo
+Usa el asistente de planificación urgente,accion::agente_externo
+corre el agente de agenda inteligente.,accion::agente_externo
+activa el sistema que optimiza mi día urgente,accion::agente_externo
+usa el asistente de planificación en este momento,accion::agente_externo
+Llama al agente que organiza mis actividades,accion::agente_externo
+Activa el sistema que optimiza mi día,accion::agente_externo
+corre el agente de agenda inteligente ya,accion::agente_externo
+Activa el sistema que optimiza mi día.,accion::agente_externo
+ejecuta el planificador.,accion::agente_externo
+llama al agente que organiza mis actividades ahora,accion::agente_externo
+corre el agente de agenda inteligente en este momento,accion::agente_externo
+Usa el asistente de planificación,accion::agente_externo
+corre el agente de agenda inteligente ahora,accion::agente_externo
+activa el sistema que optimiza mi día en este momento,accion::agente_externo
+activa el sistema que optimiza mi día por favor,accion::agente_externo
+usa el asistente de planificación ahora,accion::agente_externo
+Llama al agente que organiza mis actividades.,accion::agente_externo
+Corre el agente de agenda inteligente,accion::agente_externo
+habla con el asistente financiero.,pregunta::contactar_agente
+Dile al agente de salud que me asesore.,pregunta::contactar_agente
+Pregúntale al agente médico ya,pregunta::contactar_agente
+pregúntale al agente médico por favor,pregunta::contactar_agente
+dile al agente de salud que me asesore por favor,pregunta::contactar_agente
+Consulta con el asistente legal ya,pregunta::contactar_agente
+Pide ayuda al experto en viajes,pregunta::contactar_agente
+Dile al agente de salud que me asesore ya,pregunta::contactar_agente
+Habla con el asistente financiero urgente,pregunta::contactar_agente
+Habla con el asistente financiero en este momento,pregunta::contactar_agente
+Pide ayuda al experto en viajes ahora,pregunta::contactar_agente
+dile al agente de salud que me asesore.,pregunta::contactar_agente
+pregúntale al agente médico en este momento,pregunta::contactar_agente
+dile al agente de salud que me asesore en este momento,pregunta::contactar_agente
+Pregúntale al agente médico por favor,pregunta::contactar_agente
+habla con el asistente financiero urgente,pregunta::contactar_agente
+habla con el asistente financiero en este momento,pregunta::contactar_agente
+Dile al agente de salud que me asesore ahora,pregunta::contactar_agente
+Pregúntale al agente médico,pregunta::contactar_agente
+dile al agente de salud que me asesore ya,pregunta::contactar_agente
+Pregúntale al agente médico ahora,pregunta::contactar_agente
+Consulta con el asistente legal urgente,pregunta::contactar_agente
+consulta con el asistente legal ahora,pregunta::contactar_agente
+Dile al agente de salud que me asesore urgente,pregunta::contactar_agente
+Consulta con el asistente legal,pregunta::contactar_agente
+Dile al agente de salud que me asesore,pregunta::contactar_agente
+Consulta con el asistente legal.,pregunta::contactar_agente
+Pide ayuda al experto en viajes por favor,pregunta::contactar_agente
+consulta con el asistente legal en este momento,pregunta::contactar_agente
+Habla con el asistente financiero,pregunta::contactar_agente

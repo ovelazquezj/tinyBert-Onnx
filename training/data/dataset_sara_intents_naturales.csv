@@ -1,0 +1,2335 @@
+text,label
+Lee este medicamento.,accion::saraFarma::leer_medicamento
+¿Qué medicamento es este?,accion::saraFarma::leer_medicamento
+Escanea la pastilla.,accion::saraFarma::leer_medicamento
+Identifica este medicamento.,accion::saraFarma::leer_medicamento
+Toma una foto del frasco.,accion::saraFarma::leer_medicamento
+¿Cuál es este medicamento?,accion::saraFarma::leer_medicamento
+Reconoce qué pastilla es.,accion::saraFarma::leer_medicamento
+Dime qué medicina es esta.,accion::saraFarma::leer_medicamento
+Lee el nombre del medicamento.,accion::saraFarma::leer_medicamento
+¿Qué dice la etiqueta?,accion::saraFarma::leer_medicamento
+Escanea este frasco de medicina.,accion::saraFarma::leer_medicamento
+Identifica la pastilla.,accion::saraFarma::leer_medicamento
+Lee lo que dice aquí.,accion::saraFarma::leer_medicamento
+¿Qué medicamento tengo en la mano?,accion::saraFarma::leer_medicamento
+Escanea este medicamento por favor.,accion::saraFarma::leer_medicamento
+Reconoce este medicamento.,accion::saraFarma::leer_medicamento
+Dime el nombre de esta medicina.,accion::saraFarma::leer_medicamento
+Toma foto de la pastilla.,accion::saraFarma::leer_medicamento
+Lee el frasco.,accion::saraFarma::leer_medicamento
+¿Puedes identificar este medicamento?,accion::saraFarma::leer_medicamento
+Escanea la etiqueta.,accion::saraFarma::leer_medicamento
+¿Cuál es el nombre de esto?,accion::saraFarma::leer_medicamento
+Lee la pastilla que tengo.,accion::saraFarma::leer_medicamento
+Identifica qué pastilla es.,accion::saraFarma::leer_medicamento
+Dime qué es esto que tengo.,accion::saraFarma::leer_medicamento
+Escanea la medicina.,accion::saraFarma::leer_medicamento
+¿Reconoces este medicamento?,accion::saraFarma::leer_medicamento
+Toma foto del medicamento.,accion::saraFarma::leer_medicamento
+Lee el nombre en el frasco.,accion::saraFarma::leer_medicamento
+¿Qué medicamento es el que tengo?,accion::saraFarma::leer_medicamento
+Escanea para saber qué es.,accion::saraFarma::leer_medicamento
+Identifica la medicina.,accion::saraFarma::leer_medicamento
+Lee lo que dice la etiqueta.,accion::saraFarma::leer_medicamento
+Dime cuál es este medicamento.,accion::saraFarma::leer_medicamento
+Reconoce la pastilla.,accion::saraFarma::leer_medicamento
+¿Puedes leer este medicamento?,accion::saraFarma::leer_medicamento
+Escanea esto que no veo bien.,accion::saraFarma::leer_medicamento
+Toma una foto para saber qué es.,accion::saraFarma::leer_medicamento
+Lee qué medicamento es.,accion::saraFarma::leer_medicamento
+Identifica la pastilla que veo.,accion::saraFarma::leer_medicamento
+¿Qué dice en el frasco?,accion::saraFarma::leer_medicamento
+Escanea el medicamento que tengo.,accion::saraFarma::leer_medicamento
+Dime qué pastilla es esta.,accion::saraFarma::leer_medicamento
+Lee la medicina.,accion::saraFarma::leer_medicamento
+¿Reconoces qué medicamento es?,accion::saraFarma::leer_medicamento
+Escanea para identificar.,accion::saraFarma::leer_medicamento
+Toma foto del frasco que tengo.,accion::saraFarma::leer_medicamento
+Lee el medicamento que señalo.,accion::saraFarma::leer_medicamento
+Identifica qué medicina tengo.,accion::saraFarma::leer_medicamento
+¿Cuál es el nombre de este medicamento?,accion::saraFarma::leer_medicamento
+Escanea la pastilla que ves.,accion::saraFarma::leer_medicamento
+Dime el nombre de la medicina.,accion::saraFarma::leer_medicamento
+Lee para saber qué es.,accion::saraFarma::leer_medicamento
+Reconoce este medicamento por favor.,accion::saraFarma::leer_medicamento
+Toma foto de la etiqueta.,accion::saraFarma::leer_medicamento
+¿Puedes identificar qué medicamento es?,accion::saraFarma::leer_medicamento
+Escanea esto rápido.,accion::saraFarma::leer_medicamento
+Lee la pastilla que tengo en mano.,accion::saraFarma::leer_medicamento
+Identifica si es el medicamento correcto.,accion::saraFarma::leer_medicamento
+¿Qué medicamento veo?,accion::saraFarma::leer_medicamento
+Escanea para confirmar.,accion::saraFarma::leer_medicamento
+Dime qué dice aquí.,accion::saraFarma::leer_medicamento
+Lee el nombre del frasco.,accion::saraFarma::leer_medicamento
+¿Cuál es este medicamento que veo?,accion::saraFarma::leer_medicamento
+Reconoce la medicina que miro.,accion::saraFarma::leer_medicamento
+Toma foto para identificar.,accion::saraFarma::leer_medicamento
+Escanea esto que no entiendo.,accion::saraFarma::leer_medicamento
+Lee qué es esto.,accion::saraFarma::leer_medicamento
+Identifica la pastilla rápido.,accion::saraFarma::leer_medicamento
+¿Puedes leer qué medicamento es?,accion::saraFarma::leer_medicamento
+Escanea la medicina que tengo.,accion::saraFarma::leer_medicamento
+Dime el medicamento.,accion::saraFarma::leer_medicamento
+Lee para confirmar.,accion::saraFarma::leer_medicamento
+Reconoce si es correcto.,accion::saraFarma::leer_medicamento
+Toma foto de lo que veo.,accion::saraFarma::leer_medicamento
+Escanea para saber el nombre.,accion::saraFarma::leer_medicamento
+¿Qué dice la etiqueta del medicamento?,accion::saraFarma::leer_medicamento
+Lee la medicina que tengo.,accion::saraFarma::leer_medicamento
+Identifica rápido qué es.,accion::saraFarma::leer_medicamento
+Escanea esto bien.,accion::saraFarma::leer_medicamento
+Dime qué medicamento es por favor.,accion::saraFarma::leer_medicamento
+Lee el medicamento rápido.,accion::saraFarma::leer_medicamento
+¿Puedes reconocer este medicamento?,accion::saraFarma::leer_medicamento
+Toma foto para verificar.,accion::saraFarma::leer_medicamento
+Escanea la pastilla rápido.,accion::saraFarma::leer_medicamento
+Lee si es el correcto.,accion::saraFarma::leer_medicamento
+Lee el medicamento bien.,accion::saraFarma::leer_medicamento
+¿Qué medicamento tengo aquí?,accion::saraFarma::leer_medicamento
+Escanea esto que no veo.,accion::saraFarma::leer_medicamento
+Identifica el medicamento rápido.,accion::saraFarma::leer_medicamento
+Dime qué medicamento es esto.,accion::saraFarma::leer_medicamento
+Toma foto para confirmar que es.,accion::saraFarma::leer_medicamento
+Lee el nombre del medicamento.,accion::saraFarma::leer_medicamento
+Reconoce la medicina.,accion::saraFarma::leer_medicamento
+Escanea para ver cuál es.,accion::saraFarma::leer_medicamento
+¿Puedes identificar esto?,accion::saraFarma::leer_medicamento
+Lee si es el correcto.,accion::saraFarma::leer_medicamento
+Dime si reconoces este medicamento.,accion::saraFarma::leer_medicamento
+Toma foto para verificar.,accion::saraFarma::leer_medicamento
+Escanea bien esto.,accion::saraFarma::leer_medicamento
+Anota mi cita con el doctor para el lunes.,tarea::agenda::crear_evento
+Agenda mi visita al dentista para la próxima semana.,tarea::agenda::crear_evento
+Marca que tengo que ir a la farmacia mañana.,tarea::agenda::crear_evento
+Recuérdame que debo pagar la renta.,tarea::agenda::crear_evento
+Anota que vienen mis nietos el fin de semana.,tarea::agenda::crear_evento
+Agenda mi consulta con el cardiólogo.,tarea::agenda::crear_evento
+Apunta que debo ir al banco.,tarea::agenda::crear_evento
+Marca mi cita con el oftalmólogo para el martes.,tarea::agenda::crear_evento
+Recuérdame que tengo que comprar medicinas.,tarea::agenda::crear_evento
+Anota que voy a la iglesia el domingo.,tarea::agenda::crear_evento
+Agenda mi revisión de presión para mañana.,tarea::agenda::crear_evento
+Marca que me toca revisión con el especialista.,tarea::agenda::crear_evento
+Apunta mi cita de seguimiento para el jueves.,tarea::agenda::crear_evento
+Anota que debo ir a recoger resultados.,tarea::agenda::crear_evento
+Recuérdame que es el cumpleaños de mi comadre.,tarea::agenda::crear_evento
+Agenda que voy de compras el sábado.,tarea::agenda::crear_evento
+Marca que tengo que pagar servicios.,tarea::agenda::crear_evento
+Anota mi visita al laboratorio para mañana.,tarea::agenda::crear_evento
+Apunta que vienen a visitarme los vecinos.,tarea::agenda::crear_evento
+Recuérdame que debo ir a la peluquería.,tarea::agenda::crear_evento
+Agenda mi cita con el neurólogo para la próxima semana.,tarea::agenda::crear_evento
+Marca que debo ir al mercado.,tarea::agenda::crear_evento
+Anota que tengo que llamar al plomero.,tarea::agenda::crear_evento
+Apunta mi cita de control de diabetes.,tarea::agenda::crear_evento
+Recuérdame que es aniversario de bodas.,tarea::agenda::crear_evento
+Agenda que me voy de paseo con mis amigas.,tarea::agenda::crear_evento
+Marca que debo ir al correo.,tarea::agenda::crear_evento
+Anota mi revisión de corazón para el miércoles.,tarea::agenda::crear_evento
+Apunta que viene la enfermera a casa.,tarea::agenda::crear_evento
+Recuérdame que tengo que pedir cita nueva.,tarea::agenda::crear_evento
+Agenda que voy de compras de ropa.,tarea::agenda::crear_evento
+Marca que debo pagar la luz.,tarea::agenda::crear_evento
+Anota que tengo sesión de terapia.,tarea::agenda::crear_evento
+Apunta mi cita con el reumatólogo.,tarea::agenda::crear_evento
+Recuérdame que debo renovar recetas.,tarea::agenda::crear_evento
+Agenda mi examen de sangre para mañana en la mañana.,tarea::agenda::crear_evento
+Marca que tengo que ir a pagar el gas.,tarea::agenda::crear_evento
+Anota que voy a comer con mis amigas el viernes.,tarea::agenda::crear_evento
+Apunta mi cita de revisión de vista.,tarea::agenda::crear_evento
+Recuérdame que debo ir a visitar a mi mamá.,tarea::agenda::crear_evento
+Agenda que voy de compras al mercado central.,tarea::agenda::crear_evento
+Marca que tengo consulta con el médico general.,tarea::agenda::crear_evento
+Anota que vienen mis hijos a comer.,tarea::agenda::crear_evento
+Apunta mi cita de chequeo completo.,tarea::agenda::crear_evento
+Recuérdame que es el día de visita al doctor.,tarea::agenda::crear_evento
+Agenda que voy de compras de viveres.,tarea::agenda::crear_evento
+Marca que debo ir a pagar servicios.,tarea::agenda::crear_evento
+Anota mi revisión de presión arterial.,tarea::agenda::crear_evento
+Apunta que tengo cita con especialista.,tarea::agenda::crear_evento
+Recuérdame que debo hacer cita de urgencia.,tarea::agenda::crear_evento
+Agenda que salgo de compras mañana temprano.,tarea::agenda::crear_evento
+Marca que tengo visita familiar el domingo.,tarea::agenda::crear_evento
+Anota mi cita para análisis de sangre.,tarea::agenda::crear_evento
+Apunta que voy al banco a sacar dinero.,tarea::agenda::crear_evento
+Recuérdame que debo comprar mis medicinas.,tarea::agenda::crear_evento
+Agenda mi cita al cardiólogo para el próximo mes.,tarea::agenda::crear_evento
+Marca que tengo que ir a la botica.,tarea::agenda::crear_evento
+Anota que voy a tomar café con amigas.,tarea::agenda::crear_evento
+Apunta mi revisión de rutina.,tarea::agenda::crear_evento
+Recuérdame que es el cumpleaños de mi hijo.,tarea::agenda::crear_evento
+Agenda que debo ir de compras urgente.,tarea::agenda::crear_evento
+Marca que tengo cita de seguimiento.,tarea::agenda::crear_evento
+Anota que vienen mis nietos a pasar el día.,tarea::agenda::crear_evento
+Apunta mi cita con el podólogo.,tarea::agenda::crear_evento
+Recuérdame que debo renovar un documento.,tarea::agenda::crear_evento
+Agenda que voy a visitar a mi compadre.,tarea::agenda::crear_evento
+Marca que tengo que pagar el teléfono.,tarea::agenda::crear_evento
+Anota mi sesión de fisioterapia.,tarea::agenda::crear_evento
+Apunta que voy a arregleme en la peluquería.,tarea::agenda::crear_evento
+Recuérdame que es día de misa de difuntos.,tarea::agenda::crear_evento
+Agenda mi examen de ecocardiograma.,tarea::agenda::crear_evento
+Marca que debo ir a recoger un documento.,tarea::agenda::crear_evento
+Anota que voy de visita a casa de mi hermana.,tarea::agenda::crear_evento
+Apunta mi cita de control de colesterol.,tarea::agenda::crear_evento
+Recuérdame que vienen los técnicos a revisar.,tarea::agenda::crear_evento
+Agenda que voy de compras de ropa nueva.,tarea::agenda::crear_evento
+Marca que tengo que renovar el pasaporte.,tarea::agenda::crear_evento
+Anota mi cita de vacunación.,tarea::agenda::crear_evento
+Apunta que voy al supermercado el sábado.,tarea::agenda::crear_evento
+Recuérdame que debo pedir cita urgente.,tarea::agenda::crear_evento
+Agenda que voy a ver una película con mis amigas.,tarea::agenda::crear_evento
+Marca que tengo sesión de terapia.,tarea::agenda::crear_evento
+Anota que voy a misa el domingo.,tarea::agenda::crear_evento
+Apunta mi cita con el gastroenterólogo.,tarea::agenda::crear_evento
+Recuérdame que debo ir a arreglar los lentes.,tarea::agenda::crear_evento
+Agenda que voy de viaje el próximo mes.,tarea::agenda::crear_evento
+Marca que tengo que pagar impuestos.,tarea::agenda::crear_evento
+Anota mi cita de control de diabetes.,tarea::agenda::crear_evento
+Apunta que vienen mis amigos a cenar.,tarea::agenda::crear_evento
+Recuérdame que es el aniversario de mi matrimonio.,tarea::agenda::crear_evento
+Agenda que voy de compras urgente mañana.,tarea::agenda::crear_evento
+Marca que tengo que ir a la notaría.,tarea::agenda::crear_evento
+Anota mi revisión de rutina con el médico.,tarea::agenda::crear_evento
+Apunta que voy a visitar a mis primas.,tarea::agenda::crear_evento
+Recuérdame que debo hacer trámites.,tarea::agenda::crear_evento
+Agenda que voy al cine este fin de semana.,tarea::agenda::crear_evento
+Marca que tengo consulta de seguimiento.,tarea::agenda::crear_evento
+Anota que voy a la tienda a comprar lo que necesito.,tarea::agenda::crear_evento
+Apunta mi cita de mamografía.,tarea::agenda::crear_evento
+Recuérdame que debo llamar al seguro.,tarea::agenda::crear_evento
+Agenda que voy de compras de comida.,tarea::agenda::crear_evento
+Marca que tengo cita con el psicólogo.,tarea::agenda::crear_evento
+Anota mi examen de presión arterial.,tarea::agenda::crear_evento
+Apunta que voy a tomar té con mis amigas.,tarea::agenda::crear_evento
+Recuérdame que es navidad.,tarea::agenda::crear_evento
+Agenda que voy a visitar la iglesia.,tarea::agenda::crear_evento
+Marca que tengo que hacer cita urgente.,tarea::agenda::crear_evento
+Anota que voy de compras de regalos.,tarea::agenda::crear_evento
+Apunta mi cita de control.,tarea::agenda::crear_evento
+Recuérdame que debo ir al dentista.,tarea::agenda::crear_evento
+Agenda que voy al parque a pasear.,tarea::agenda::crear_evento
+Marca que tengo cita de chequeo.,tarea::agenda::crear_evento
+Anota que voy a comer con mi familia.,tarea::agenda::crear_evento
+Apunta mi cita de seguimiento con especialista.,tarea::agenda::crear_evento
+Recuérdame que debo comprar medicinas urgente.,tarea::agenda::crear_evento
+Agenda que voy de compras a tienda de ropa.,tarea::agenda::crear_evento
+Marca que tengo revisión de sangre.,tarea::agenda::crear_evento
+Anota que vienen mis amigas a visitarme.,tarea::agenda::crear_evento
+Apunta mi cita de vacuna.,tarea::agenda::crear_evento
+Recuérdame que es el día de año nuevo.,tarea::agenda::crear_evento
+Agenda que voy de paseo con mis nietos.,tarea::agenda::crear_evento
+Marca que tengo cita de control de diabetes.,tarea::agenda::crear_evento
+Anota que voy a hacer compras de viveres.,tarea::agenda::crear_evento
+Apunta que voy al cine con mi familia.,tarea::agenda::crear_evento
+Recuérdame que debo renovar documento importante.,tarea::agenda::crear_evento
+Agenda que voy de viaje con mis hijos.,tarea::agenda::crear_evento
+Marca que tengo que pagar renta.,tarea::agenda::crear_evento
+Anota mi cita de revisión con el doctor.,tarea::agenda::crear_evento
+Apunta que voy de compras de ropa nueva.,tarea::agenda::crear_evento
+Recuérdame que es el cumpleaños de mi esposo.,tarea::agenda::crear_evento
+Agenda que voy a visitar a mis primos.,tarea::agenda::crear_evento
+Marca que tengo sesión de terapia física.,tarea::agenda::crear_evento
+Anota que voy de compras urgente.,tarea::agenda::crear_evento
+Apunta mi cita de ecocardiograma.,tarea::agenda::crear_evento
+Recuérdame que debo hacer cita de urgencia.,tarea::agenda::crear_evento
+Agenda que voy a la playa el próximo mes.,tarea::agenda::crear_evento
+Marca que tengo que pagar los servicios.,tarea::agenda::crear_evento
+Anota que voy al supermercado mañana.,tarea::agenda::crear_evento
+Apunta que voy a tomar desayuno con mis amigas.,tarea::agenda::crear_evento
+Recuérdame que es día de muertos.,tarea::agenda::crear_evento
+Anota que tengo que ir al abogado.,tarea::agenda::crear_evento
+Marca mi cita de electrocardiograma.,tarea::agenda::crear_evento
+Recuérdame que debo hacer trámites del banco.,tarea::agenda::crear_evento
+Agenda que voy de compras de útiles.,tarea::agenda::crear_evento
+Apunta mi cita con el neumólogo.,tarea::agenda::crear_evento
+Anota que vienen mis sobrinos a visitar.,tarea::agenda::crear_evento
+Marca que tengo que ir a recoger dinero.,tarea::agenda::crear_evento
+Recuérdame que es el día de mi difunto.,tarea::agenda::crear_evento
+Agenda que voy a misa de gallo.,tarea::agenda::crear_evento
+Apunta mi sesión de masaje.,tarea::agenda::crear_evento
+Anota que debo ir a pedir documentos.,tarea::agenda::crear_evento
+Marca que tengo cita de control de peso.,tarea::agenda::crear_evento
+Recuérdame que debo comprar ropa.,tarea::agenda::crear_evento
+Agenda que voy de paseo al parque.,tarea::agenda::crear_evento
+Apunta mi cita de prueba de esfuerzo.,tarea::agenda::crear_evento
+Anota que voy a visitarte este fin de semana.,tarea::agenda::crear_evento
+Marca que tengo que hacer pago en línea.,tarea::agenda::crear_evento
+Recuérdame que es cumpleaños de mi comadre.,tarea::agenda::crear_evento
+Agenda que voy a arreglarme el cabello.,tarea::agenda::crear_evento
+Apunta mi cita de revisión general.,tarea::agenda::crear_evento
+Anota que vienen a leer el medidor.,tarea::agenda::crear_evento
+Marca que debo ir a canjear puntos.,tarea::agenda::crear_evento
+Recuérdame que voy a tomar café con amigas.,tarea::agenda::crear_evento
+Agenda que me voy a relajar en spa.,tarea::agenda::crear_evento
+Apunta mi cita de control de presión.,tarea::agenda::crear_evento
+Anota que debo ir a hacer compra grande.,tarea::agenda::crear_evento
+Marca que tengo consulta de rutina.,tarea::agenda::crear_evento
+Recuérdame que es fiesta de mi pueblo.,tarea::agenda::crear_evento
+Agenda que voy a ver a mis primas.,tarea::agenda::crear_evento
+Apunta mi cita de revisión de vista.,tarea::agenda::crear_evento
+Anota que voy a acompañar a mi hermana.,tarea::agenda::crear_evento
+Marca que tengo cita urgente de salud.,tarea::agenda::crear_evento
+Recuérdame que debo ir de compras.,tarea::agenda::crear_evento
+Agenda que voy a visitar el museo.,tarea::agenda::crear_evento
+Apunta mi cita de electrocardiograma.,tarea::agenda::crear_evento
+Anota que vienen a arreglar la casa.,tarea::agenda::crear_evento
+Marca que tengo que renovar permiso.,tarea::agenda::crear_evento
+Recuérdame que es aniversario de mi hijo.,tarea::agenda::crear_evento
+Agenda que voy de compras de invierno.,tarea::agenda::crear_evento
+Apunta mi cita de control de colesterol.,tarea::agenda::crear_evento
+Anota que debo ir a hacer un trámite.,tarea::agenda::crear_evento
+Marca que tengo cita de seguimiento post.,tarea::agenda::crear_evento
+Recuérdame que es reunión de familia.,tarea::agenda::crear_evento
+Agenda que voy a tomar té con mis amigas.,tarea::agenda::crear_evento
+Apunta mi cita de resonancia magnética.,tarea::agenda::crear_evento
+Anota que voy a hacer limpieza profunda.,tarea::agenda::crear_evento
+Marca que debo ir a hacer pagos.,tarea::agenda::crear_evento
+Recuérdame que es el día de mi santo.,tarea::agenda::crear_evento
+Agenda que voy a descansar el fin de semana.,tarea::agenda::crear_evento
+Apunta mi cita de análisis completo.,tarea::agenda::crear_evento
+Anota que vienen mis amigos a cenar.,tarea::agenda::crear_evento
+Marca que tengo que hacer compras extras.,tarea::agenda::crear_evento
+Recuérdame que es semana santa.,tarea::agenda::crear_evento
+Agenda que voy a visitar al sacerdote.,tarea::agenda::crear_evento
+Apunta mi cita de evaluación.,tarea::agenda::crear_evento
+Anota que debo ir a arreglar un trámite.,tarea::agenda::crear_evento
+Marca que tengo cita de urgencia.,tarea::agenda::crear_evento
+Recuérdame que debo llamar al seguro.,tarea::agenda::crear_evento
+Recuérdame que debo ir a hacer exámenes.,tarea::agenda::crear_evento
+Agenda que voy a descansar estos días.,tarea::agenda::crear_evento
+¿Qué tengo agendado para mañana?,consulta::agenda::consultar_eventos
+¿A qué hora es mi cita con el doctor?,consulta::agenda::consultar_eventos
+¿Cuándo es mi próxima cita?,consulta::agenda::consultar_eventos
+¿Tengo algo programado hoy?,consulta::agenda::consultar_eventos
+¿Qué eventos hay esta semana?,consulta::agenda::consultar_eventos
+¿Debo ir al doctor?,consulta::agenda::consultar_eventos
+¿Recuérdame mi cita de mañana?,consulta::agenda::consultar_eventos
+¿Cuándo es la cita con el dentista?,consulta::agenda::consultar_eventos
+¿Tengo cita médica esta semana?,consulta::agenda::consultar_eventos
+¿A qué hora voy al doctor?,consulta::agenda::consultar_eventos
+¿Qué tengo el lunes?,consulta::agenda::consultar_eventos
+¿Hay algo programado para el viernes?,consulta::agenda::consultar_eventos
+¿Cuándo es mi próximo compromiso?,consulta::agenda::consultar_eventos
+¿Tengo alguna cita pendiente?,consulta::agenda::consultar_eventos
+¿Qué me agendaste?,consulta::agenda::consultar_eventos
+¿Debo visitar a alguien?,consulta::agenda::consultar_eventos
+¿Tengo recordatorios?,consulta::agenda::consultar_eventos
+¿A qué hora es la reunión?,consulta::agenda::consultar_eventos
+¿Cuándo voy a la farmacia?,consulta::agenda::consultar_eventos
+¿Está confirmada mi cita?,consulta::agenda::consultar_eventos
+¿Cuántos días faltan para mi cita?,consulta::agenda::consultar_eventos
+¿Dónde es mi cita?,consulta::agenda::consultar_eventos
+¿Necesito llevar algo a la cita?,consulta::agenda::consultar_eventos
+¿Es hoy mi cita?,consulta::agenda::consultar_eventos
+¿Tengo cita esta tarde?,consulta::agenda::consultar_eventos
+¿A qué hora debo estar listo?,consulta::agenda::consultar_eventos
+¿Cuándo tengo que ir al consultorio?,consulta::agenda::consultar_eventos
+¿Hay evento mañana?,consulta::agenda::consultar_eventos
+¿Qué día es mi cita con el doctor?,consulta::agenda::consultar_eventos
+¿Tengo algo el próximo mes?,consulta::agenda::consultar_eventos
+¿Cuándo es la próxima revisión?,consulta::agenda::consultar_eventos
+¿Debo seguimiento?,consulta::agenda::consultar_eventos
+¿Tengo cita con el oftalmólogo?,consulta::agenda::consultar_eventos
+¿Cuándo voy al cardiólogo?,consulta::agenda::consultar_eventos
+¿A qué hora es la consulta?,consulta::agenda::consultar_eventos
+¿Tengo visita programada?,consulta::agenda::consultar_eventos
+¿Qué debo hacer mañana?,consulta::agenda::consultar_eventos
+¿Hay compromiso esta noche?,consulta::agenda::consultar_eventos
+¿Cuándo me toca revisión?,consulta::agenda::consultar_eventos
+¿Tengo cita pendiente?,consulta::agenda::consultar_eventos
+¿Qué hay en mi agenda?,consulta::agenda::consultar_eventos
+¿Está mi cita confirmada?,consulta::agenda::consultar_eventos
+¿A qué hora termina la cita?,consulta::agenda::consultar_eventos
+¿Cuánto tiempo dura la consulta?,consulta::agenda::consultar_eventos
+¿Tengo que ir hoy al doctor?,consulta::agenda::consultar_eventos
+¿Debo llamar antes de ir?,consulta::agenda::consultar_eventos
+¿Mi cita sigue en pie?,consulta::agenda::consultar_eventos
+¿Cuándo es la siguiente cita?,consulta::agenda::consultar_eventos
+¿Hay algo agendado para esta tarde?,consulta::agenda::consultar_eventos
+¿Tengo cita con el especialista?,consulta::agenda::consultar_eventos
+¿Cuándo debo ir a la farmacia?,consulta::agenda::consultar_eventos
+¿Tengo cita de control?,consulta::agenda::consultar_eventos
+¿A qué hora me espera el doctor?,consulta::agenda::consultar_eventos
+¿Hay alguna visita programada?,consulta::agenda::consultar_eventos
+¿Cuándo tengo que ir a laboratorio?,consulta::agenda::consultar_eventos
+¿Qué día es la consulta?,consulta::agenda::consultar_eventos
+¿Tengo recordatorio de cita?,consulta::agenda::consultar_eventos
+¿Debo ir a algún lado mañana?,consulta::agenda::consultar_eventos
+¿Hay evento familiar?,consulta::agenda::consultar_eventos
+¿Cuándo vienen los visitantes?,consulta::agenda::consultar_eventos
+¿Tengo visita hoy?,consulta::agenda::consultar_eventos
+¿Qué hora tienen que llegar?,consulta::agenda::consultar_eventos
+¿Cuándo es la reunión familiar?,consulta::agenda::consultar_eventos
+¿Hay fiesta programada?,consulta::agenda::consultar_eventos
+¿A qué hora empieza el evento?,consulta::agenda::consultar_eventos
+¿Tengo algo importante esta semana?,consulta::agenda::consultar_eventos
+¿Cuándo debo estar lista?,consulta::agenda::consultar_eventos
+¿Me recordaste los medicamentos?,consulta::agenda::consultar_eventos
+¿Cuándo me tomo la medicina?,consulta::agenda::consultar_eventos
+¿Hay algo especial mañana?,consulta::agenda::consultar_eventos
+¿Qué me falta por hacer hoy?,consulta::agenda::consultar_eventos
+¿Tengo pendiente algo?,consulta::agenda::consultar_eventos
+¿Está todo confirmado para mañana?,consulta::agenda::consultar_eventos
+¿Cuáles son mis próximas citas?,consulta::agenda::consultar_eventos
+¿Tengo dos citas el mismo día?,consulta::agenda::consultar_eventos
+¿A qué hora es la primera cita?,consulta::agenda::consultar_eventos
+¿Hay tiempo entre citas?,consulta::agenda::consultar_eventos
+¿Puedo ir a las dos?,consulta::agenda::consultar_eventos
+¿Debo cancelar algo?,consulta::agenda::consultar_eventos
+¿Hay conflicto de horarios?,consulta::agenda::consultar_eventos
+¿Tengo que esperar mucho?,consulta::agenda::consultar_eventos
+¿Es urgente la cita?,consulta::agenda::consultar_eventos
+¿Puedo postergar la cita?,consulta::agenda::consultar_eventos
+¿Debo reprogramar algo?,consulta::agenda::consultar_eventos
+¿Quedó bien la fecha?,consulta::agenda::consultar_eventos
+¿Confirmaste todo?,consulta::agenda::consultar_eventos
+¿Se recibió la confirmación?,consulta::agenda::consultar_eventos
+¿Debo llevar documentos?,consulta::agenda::consultar_eventos
+¿Necesito recetas?,consulta::agenda::consultar_eventos
+¿Debo traer resultados?,consulta::agenda::consultar_eventos
+¿Tengo que ir en ayunas?,consulta::agenda::consultar_eventos
+¿Puedo desayunar antes?,consulta::agenda::consultar_eventos
+¿Hay restricción de alimentos?,consulta::agenda::consultar_eventos
+¿Debo llegar temprano?,consulta::agenda::consultar_eventos
+¿De dónde parto?,consulta::agenda::consultar_eventos
+¿Cuánto tiempo de transporte?,consulta::agenda::consultar_eventos
+¿Tengo que manejar?,consulta::agenda::consultar_eventos
+¿Alguien me lleva?,consulta::agenda::consultar_eventos
+¿Está la dirección correcta?,consulta::agenda::consultar_eventos
+¿Sé dónde queda?,consulta::agenda::consultar_eventos
+¿Es fácil llegar?,consulta::agenda::consultar_eventos
+¿Hay estacionamiento?,consulta::agenda::consultar_eventos
+¿Debo pagar cita?,consulta::agenda::consultar_eventos
+¿Cuánto cuesta?,consulta::agenda::consultar_eventos
+¿Lo cubre el seguro?,consulta::agenda::consultar_eventos
+¿Tengo que pagar por adelantado?,consulta::agenda::consultar_eventos
+¿Aceptan tarjeta?,consulta::agenda::consultar_eventos
+¿Puedo pagar en efectivo?,consulta::agenda::consultar_eventos
+¿Tengo cita hoy en la tarde?,consulta::agenda::consultar_eventos
+¿Qué hora es la última cita?,consulta::agenda::consultar_eventos
+¿Hay algo mañana por la mañana?,consulta::agenda::consultar_eventos
+¿Está muy lleno el consultorio?,consulta::agenda::consultar_eventos
+¿Tengo que traer la tarjeta de seguro?,consulta::agenda::consultar_eventos
+¿Debo avisar que llegué?,consulta::agenda::consultar_eventos
+¿Dónde espero?,consulta::agenda::consultar_eventos
+¿Cuánto tiempo espero normalmente?,consulta::agenda::consultar_eventos
+¿Puedo traer compañía?,consulta::agenda::consultar_eventos
+¿Alguien me puede acompañar?,consulta::agenda::consultar_eventos
+¿Puedo hablar con el doctor sobre mis dudas?,consulta::agenda::consultar_eventos
+¿Me dan cita para seguimiento?,consulta::agenda::consultar_eventos
+¿Debo volver luego?,consulta::agenda::consultar_eventos
+¿Cuándo es el próximo control?,consulta::agenda::consultar_eventos
+¿A quién llamo si no puedo ir?,consulta::agenda::consultar_eventos
+¿Debo cancelar con anticipación?,consulta::agenda::consultar_eventos
+¿Cuántas horas de anticipación?,consulta::agenda::consultar_eventos
+¿Se pierde la cita si no llego?,consulta::agenda::consultar_eventos
+¿Hay multa por cancelar?,consulta::agenda::consultar_eventos
+¿Puedo cambiar la hora?,consulta::agenda::consultar_eventos
+¿Hay otras horas disponibles?,consulta::agenda::consultar_eventos
+¿Es en la mañana o en la tarde?,consulta::agenda::consultar_eventos
+¿Tengo que ir solo?,consulta::agenda::consultar_eventos
+¿Me acompañas a la cita?,consulta::agenda::consultar_eventos
+¿Debo ir manejando?,consulta::agenda::consultar_eventos
+¿Hay transporte?,consulta::agenda::consultar_eventos
+¿Qué ropa me pongo?,consulta::agenda::consultar_eventos
+¿Hay algo especial que deba saber?,consulta::agenda::consultar_eventos
+¿El doctor hace examen?,consulta::agenda::consultar_eventos
+¿Duele el procedimiento?,consulta::agenda::consultar_eventos
+¿Necesito anestesia?,consulta::agenda::consultar_eventos
+¿Hay riesgo?,consulta::agenda::consultar_eventos
+¿Cuáles son los resultados esperados?,consulta::agenda::consultar_eventos
+¿Cuándo me dan los resultados?,consulta::agenda::consultar_eventos
+¿Me llamas cuando lleguen?,consulta::agenda::consultar_eventos
+¿Debo ir a recoger algo?,consulta::agenda::consultar_eventos
+¿Hay que pedir cita para eso?,consulta::agenda::consultar_eventos
+¿Está cerca?,consulta::agenda::consultar_eventos
+¿Tengo tiempo?,consulta::agenda::consultar_eventos
+¿Me avisa si hay cambios?,consulta::agenda::consultar_eventos
+¿Qué pasa si me enfermo?,consulta::agenda::consultar_eventos
+¿Puedo cancelar?,consulta::agenda::consultar_eventos
+¿Qué es la diabetes exactamente?,consulta::saraBrain::responder_pregunta
+¿La presión alta duele?,consulta::saraBrain::responder_pregunta
+¿Por qué me duele la espalda tanto?,consulta::saraBrain::responder_pregunta
+¿Qué es la osteoporosis?,consulta::saraBrain::responder_pregunta
+¿Puedo prevenir un infarto?,consulta::saraBrain::responder_pregunta
+¿Qué son las varices?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo los pies hinchados?,consulta::saraBrain::responder_pregunta
+¿Qué es la artritis?,consulta::saraBrain::responder_pregunta
+¿Es normal tener dolor en el pecho?,consulta::saraBrain::responder_pregunta
+¿Qué puedo hacer para no caerme?,consulta::saraBrain::responder_pregunta
+¿Por qué duermo tan poco?,consulta::saraBrain::responder_pregunta
+¿Qué es la demencia?,consulta::saraBrain::responder_pregunta
+¿Es normal olvidar cosas?,consulta::saraBrain::responder_pregunta
+¿Qué puedo hacer para mejorar la memoria?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo mareos?,consulta::saraBrain::responder_pregunta
+¿Qué es un derrame cerebral?,consulta::saraBrain::responder_pregunta
+¿Cuáles son los síntomas del infarto?,consulta::saraBrain::responder_pregunta
+¿Qué es la diabetes tipo 2?,consulta::saraBrain::responder_pregunta
+¿Por qué siento hormigueo en las manos?,consulta::saraBrain::responder_pregunta
+¿Qué debo comer para la presión?,consulta::saraBrain::responder_pregunta
+¿El estrés sube la presión?,consulta::saraBrain::responder_pregunta
+¿Cuánta agua debo beber al día?,consulta::saraBrain::responder_pregunta
+¿Qué ejercicios puedo hacer?,consulta::saraBrain::responder_pregunta
+¿Es bueno caminar?,consulta::saraBrain::responder_pregunta
+¿Cuántos pasos al día?,consulta::saraBrain::responder_pregunta
+¿Qué alimentos son saludables?,consulta::saraBrain::responder_pregunta
+¿Debo evitar la sal?,consulta::saraBrain::responder_pregunta
+¿El azúcar es malo?,consulta::saraBrain::responder_pregunta
+¿Qué frutas puedo comer?,consulta::saraBrain::responder_pregunta
+¿Cuántas comidas al día?,consulta::saraBrain::responder_pregunta
+¿Es bueno el desayuno fuerte?,consulta::saraBrain::responder_pregunta
+¿Qué es una infección urinaria?,consulta::saraBrain::responder_pregunta
+¿Cómo evito infecciones?,consulta::saraBrain::responder_pregunta
+¿Por qué orino mucho?,consulta::saraBrain::responder_pregunta
+¿Qué es el colesterol alto?,consulta::saraBrain::responder_pregunta
+¿Cuál es el nivel normal de azúcar?,consulta::saraBrain::responder_pregunta
+¿Cuál es la presión normal?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo picazón en el cuerpo?,consulta::saraBrain::responder_pregunta
+¿Qué es la gota?,consulta::saraBrain::responder_pregunta
+¿Por qué duele el dedo del pie?,consulta::saraBrain::responder_pregunta
+¿Es normal el dolor articular?,consulta::saraBrain::responder_pregunta
+¿Qué es la fibromialgia?,consulta::saraBrain::responder_pregunta
+¿Cómo duermo mejor?,consulta::saraBrain::responder_pregunta
+¿Qué es el insomnio?,consulta::saraBrain::responder_pregunta
+¿Puedo tomar algo para dormir?,consulta::saraBrain::responder_pregunta
+¿Es malo dormir poco?,consulta::saraBrain::responder_pregunta
+¿Cuántas horas debo dormir?,consulta::saraBrain::responder_pregunta
+¿Por qué me duele la cabeza?,consulta::saraBrain::responder_pregunta
+¿Qué es una migraña?,consulta::saraBrain::responder_pregunta
+¿Es normal el mareo?,consulta::saraBrain::responder_pregunta
+¿Cuándo es peligroso el mareo?,consulta::saraBrain::responder_pregunta
+¿Por qué me siento débil?,consulta::saraBrain::responder_pregunta
+¿Qué es la anemia?,consulta::saraBrain::responder_pregunta
+¿Cómo sé si tengo anemia?,consulta::saraBrain::responder_pregunta
+¿Por qué me falta el aire?,consulta::saraBrain::responder_pregunta
+¿Qué es el asma?,consulta::saraBrain::responder_pregunta
+¿Es peligroso falta de aire?,consulta::saraBrain::responder_pregunta
+¿Qué puedo hacer contra la tos?,consulta::saraBrain::responder_pregunta
+¿Es normal toser tanto?,consulta::saraBrain::responder_pregunta
+¿Qué es la pulmonía?,consulta::saraBrain::responder_pregunta
+¿Cómo prevengo un resfriado?,consulta::saraBrain::responder_pregunta
+¿Qué es la gripe?,consulta::saraBrain::responder_pregunta
+¿Debo vacunarme?,consulta::saraBrain::responder_pregunta
+¿Qué vacunas necesito?,consulta::saraBrain::responder_pregunta
+¿Por qué duele el estómago?,consulta::saraBrain::responder_pregunta
+¿Qué es la gastritis?,consulta::saraBrain::responder_pregunta
+¿Tengo reflujo o algo más?,consulta::saraBrain::responder_pregunta
+¿Qué alimentos no puedo comer?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo diarrea?,consulta::saraBrain::responder_pregunta
+¿Qué es el estreñimiento?,consulta::saraBrain::responder_pregunta
+¿Cómo prevengo el estreñimiento?,consulta::saraBrain::responder_pregunta
+¿Qué como para el estreñimiento?,consulta::saraBrain::responder_pregunta
+¿Qué es el síndrome del colon irritable?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo náuseas?,consulta::saraBrain::responder_pregunta
+¿Puedo vomitar sin estar enfermo?,consulta::saraBrain::responder_pregunta
+¿Qué es el vértigo?,consulta::saraBrain::responder_pregunta
+¿Por qué me duelen los ojos?,consulta::saraBrain::responder_pregunta
+¿Qué es las cataratas?,consulta::saraBrain::responder_pregunta
+¿Puedo quedar ciego?,consulta::saraBrain::responder_pregunta
+¿Qué es el glaucoma?,consulta::saraBrain::responder_pregunta
+¿Por qué veo borroso?,consulta::saraBrain::responder_pregunta
+¿Es normal la vista cansada?,consulta::saraBrain::responder_pregunta
+¿Necesito lentes?,consulta::saraBrain::responder_pregunta
+¿Por qué me duelen los oídos?,consulta::saraBrain::responder_pregunta
+¿Qué es la sordera?,consulta::saraBrain::responder_pregunta
+¿Es normal envejecer el oído?,consulta::saraBrain::responder_pregunta
+¿Debo usar audífono?,consulta::saraBrain::responder_pregunta
+¿Qué es el tinnitus?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo zumbidos en los oídos?,consulta::saraBrain::responder_pregunta
+¿Por qué me duele la muela?,consulta::saraBrain::responder_pregunta
+¿Qué es la caries?,consulta::saraBrain::responder_pregunta
+¿Debo ir al dentista?,consulta::saraBrain::responder_pregunta
+¿Es normal tener mal aliento?,consulta::saraBrain::responder_pregunta
+¿Qué es el bruxismo?,consulta::saraBrain::responder_pregunta
+¿Por qué rechino los dientes?,consulta::saraBrain::responder_pregunta
+¿Por qué me duele la piel?,consulta::saraBrain::responder_pregunta
+¿Qué es el herpes zóster?,consulta::saraBrain::responder_pregunta
+¿Qué es la psoriasis?,consulta::saraBrain::responder_pregunta
+¿Qué es el eczema?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo manchas en la piel?,consulta::saraBrain::responder_pregunta
+¿Qué debo hacer por las manchas?,consulta::saraBrain::responder_pregunta
+¿Es normal la resequedad de piel?,consulta::saraBrain::responder_pregunta
+¿Qué puedo hacer para la piel seca?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo ulceras?,consulta::saraBrain::responder_pregunta
+¿Cómo cuido mis pies?,consulta::saraBrain::responder_pregunta
+¿Qué es una úlcera por presión?,consulta::saraBrain::responder_pregunta
+¿Cómo evito llagas?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo caspa?,consulta::saraBrain::responder_pregunta
+¿Qué puedo hacer para la caspa?,consulta::saraBrain::responder_pregunta
+¿Es normal caerse el cabello?,consulta::saraBrain::responder_pregunta
+¿Qué es la alopecia?,consulta::saraBrain::responder_pregunta
+¿Por qué me duelen las uñas?,consulta::saraBrain::responder_pregunta
+¿Qué es el hongos en uñas?,consulta::saraBrain::responder_pregunta
+¿Cómo prevengo hongos?,consulta::saraBrain::responder_pregunta
+¿Qué es la incontinencia urinaria?,consulta::saraBrain::responder_pregunta
+¿Es vergonzoso tener incontinencia?,consulta::saraBrain::responder_pregunta
+¿Puedo mejorar la incontinencia?,consulta::saraBrain::responder_pregunta
+¿Qué son los ejercicios de Kegel?,consulta::saraBrain::responder_pregunta
+¿Cómo hago los ejercicios de Kegel?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo dolores musculares?,consulta::saraBrain::responder_pregunta
+¿Qué es la fatiga crónica?,consulta::saraBrain::responder_pregunta
+¿Es normal estar cansado siempre?,consulta::saraBrain::responder_pregunta
+¿Qué puedo hacer para tener energía?,consulta::saraBrain::responder_pregunta
+¿Es bueno hacer yoga?,consulta::saraBrain::responder_pregunta
+¿Puedo hacer pilates?,consulta::saraBrain::responder_pregunta
+¿Qué es el tai chi?,consulta::saraBrain::responder_pregunta
+¿Es bueno nadar?,consulta::saraBrain::responder_pregunta
+¿Puedo ir a la piscina?,consulta::saraBrain::responder_pregunta
+¿Es seguro hacer ejercicio en casa?,consulta::saraBrain::responder_pregunta
+¿Debo calentar antes de ejercitar?,consulta::saraBrain::responder_pregunta
+¿Cuánto tiempo debo ejercitar?,consulta::saraBrain::responder_pregunta
+¿Es malo ejercitar de noche?,consulta::saraBrain::responder_pregunta
+¿Puedo correr?,consulta::saraBrain::responder_pregunta
+¿Es bueno levantar pesas?,consulta::saraBrain::responder_pregunta
+¿Qué son las flexiones?,consulta::saraBrain::responder_pregunta
+¿Puedo hacer estiramientos?,consulta::saraBrain::responder_pregunta
+¿Es bueno caminar después de comer?,consulta::saraBrain::responder_pregunta
+¿Cuánto tiempo espero para bañarme?,consulta::saraBrain::responder_pregunta
+¿El agua caliente es buena?,consulta::saraBrain::responder_pregunta
+¿Puedo ducharme con agua fría?,consulta::saraBrain::responder_pregunta
+¿Qué es la hipotermia?,consulta::saraBrain::responder_pregunta
+¿Es malo el calor extremo?,consulta::saraBrain::responder_pregunta
+¿Qué es un golpe de calor?,consulta::saraBrain::responder_pregunta
+¿Cómo me protejo del frío?,consulta::saraBrain::responder_pregunta
+¿Qué ropa debo usar?,consulta::saraBrain::responder_pregunta
+¿Es importante el sol?,consulta::saraBrain::responder_pregunta
+¿Cuánto sol es saludable?,consulta::saraBrain::responder_pregunta
+¿Debo usar protector solar?,consulta::saraBrain::responder_pregunta
+¿Qué es el cáncer de piel?,consulta::saraBrain::responder_pregunta
+¿Puedo detectar el cáncer de piel?,consulta::saraBrain::responder_pregunta
+¿Qué es la próstata?,consulta::saraBrain::responder_pregunta
+¿A qué edad me reviso la próstata?,consulta::saraBrain::responder_pregunta
+¿Qué es el cáncer de mama?,consulta::saraBrain::responder_pregunta
+¿Debo hacerme mamografía?,consulta::saraBrain::responder_pregunta
+¿Cuándo es la menopausia?,consulta::saraBrain::responder_pregunta
+¿Qué es la osteoartritis?,consulta::saraBrain::responder_pregunta
+¿Puedo prevenir la artrosis?,consulta::saraBrain::responder_pregunta
+¿Qué es el lupus?,consulta::saraBrain::responder_pregunta
+¿Qué es la artritis reumatoide?,consulta::saraBrain::responder_pregunta
+¿Qué es la gota exactamente?,consulta::saraBrain::responder_pregunta
+¿Puedo comer carne con gota?,consulta::saraBrain::responder_pregunta
+¿Qué alimentos causan gota?,consulta::saraBrain::responder_pregunta
+¿Qué es el ácido úrico alto?,consulta::saraBrain::responder_pregunta
+¿Qué es la trombosis?,consulta::saraBrain::responder_pregunta
+¿Cómo previno la trombosis?,consulta::saraBrain::responder_pregunta
+¿Qué es la embolia?,consulta::saraBrain::responder_pregunta
+¿Qué es la flebitis?,consulta::saraBrain::responder_pregunta
+¿Qué son las úlceras varicosas?,consulta::saraBrain::responder_pregunta
+¿Qué es la insuficiencia venosa?,consulta::saraBrain::responder_pregunta
+¿Cómo duermo sin roncar?,consulta::saraBrain::responder_pregunta
+¿Qué es la apnea del sueño?,consulta::saraBrain::responder_pregunta
+¿Es peligrosa la apnea?,consulta::saraBrain::responder_pregunta
+¿Qué puedo hacer por la ansiedad?,consulta::saraBrain::responder_pregunta
+¿Qué es la depresión?,consulta::saraBrain::responder_pregunta
+¿Es normal estar triste?,consulta::saraBrain::responder_pregunta
+¿Cuándo debo ir a psicólogo?,consulta::saraBrain::responder_pregunta
+¿Es vergonzoso ir a terapia?,consulta::saraBrain::responder_pregunta
+¿Qué es el estrés postraumático?,consulta::saraBrain::responder_pregunta
+¿Cómo manejo el estrés?,consulta::saraBrain::responder_pregunta
+¿Qué es la meditación?,consulta::saraBrain::responder_pregunta
+¿Cómo medito?,consulta::saraBrain::responder_pregunta
+¿Qué es el mindfulness?,consulta::saraBrain::responder_pregunta
+¿Es bueno respirar profundo?,consulta::saraBrain::responder_pregunta
+¿Cómo respiro bien?,consulta::saraBrain::responder_pregunta
+¿Qué es una crisis de pánico?,consulta::saraBrain::responder_pregunta
+¿Qué síntomas tiene una crisis?,consulta::saraBrain::responder_pregunta
+¿Qué debo hacer en pánico?,consulta::saraBrain::responder_pregunta
+¿Qué es el Alzheimer?,consulta::saraBrain::responder_pregunta
+¿Qué es el Parkinson?,consulta::saraBrain::responder_pregunta
+¿Qué es la esclerosis múltiple?,consulta::saraBrain::responder_pregunta
+¿Qué es el ACV?,consulta::saraBrain::responder_pregunta
+¿Puedo prevenir un ACV?,consulta::saraBrain::responder_pregunta
+¿Cuáles son señales de alerta de ACV?,consulta::saraBrain::responder_pregunta
+¿Qué es la diabetes gestacional?,consulta::saraBrain::responder_pregunta
+¿Qué es la prediabetes?,consulta::saraBrain::responder_pregunta
+¿Puedo evitar convertirme en diabética?,consulta::saraBrain::responder_pregunta
+¿Qué es la insulinorresistencia?,consulta::saraBrain::responder_pregunta
+¿Qué es el metabolismo?,consulta::saraBrain::responder_pregunta
+¿Baja el metabolismo con la edad?,consulta::saraBrain::responder_pregunta
+¿Qué es el sobrepeso?,consulta::saraBrain::responder_pregunta
+¿Es malo estar sobrepeso?,consulta::saraBrain::responder_pregunta
+¿Debo bajar de peso?,consulta::saraBrain::responder_pregunta
+¿Cómo bajo peso saludablemente?,consulta::saraBrain::responder_pregunta
+¿Qué es la obesidad?,consulta::saraBrain::responder_pregunta
+¿Es peligrosa la obesidad?,consulta::saraBrain::responder_pregunta
+¿Qué es el IMC?,consulta::saraBrain::responder_pregunta
+¿Cuál es mi peso ideal?,consulta::saraBrain::responder_pregunta
+¿Qué alimentos tienen calorías?,consulta::saraBrain::responder_pregunta
+¿Cuántas calorías necesito?,consulta::saraBrain::responder_pregunta
+¿Qué es una dieta balanceada?,consulta::saraBrain::responder_pregunta
+¿Es bueno el ayuno intermitente?,consulta::saraBrain::responder_pregunta
+¿Qué son los carbohidratos?,consulta::saraBrain::responder_pregunta
+¿Son malos los carbohidratos?,consulta::saraBrain::responder_pregunta
+¿Qué son las proteínas?,consulta::saraBrain::responder_pregunta
+¿Necesito proteína?,consulta::saraBrain::responder_pregunta
+¿Qué son las grasas?,consulta::saraBrain::responder_pregunta
+¿Son malas todas las grasas?,consulta::saraBrain::responder_pregunta
+¿Qué es la grasa saturada?,consulta::saraBrain::responder_pregunta
+¿Qué es la grasa insaturada?,consulta::saraBrain::responder_pregunta
+¿Qué es el colesterol bueno?,consulta::saraBrain::responder_pregunta
+¿Qué es el colesterol malo?,consulta::saraBrain::responder_pregunta
+¿Cuál es el nivel normal de colesterol?,consulta::saraBrain::responder_pregunta
+¿Qué es el triglicérido?,consulta::saraBrain::responder_pregunta
+¿Son peligrosos los triglicéridos altos?,consulta::saraBrain::responder_pregunta
+¿Qué es la fibra?,consulta::saraBrain::responder_pregunta
+¿Necesito fibra?,consulta::saraBrain::responder_pregunta
+¿Cuánta fibra debo comer?,consulta::saraBrain::responder_pregunta
+¿Qué es el gluten?,consulta::saraBrain::responder_pregunta
+¿Soy celíaco?,consulta::saraBrain::responder_pregunta
+¿Qué es la alergia al gluten?,consulta::saraBrain::responder_pregunta
+¿Qué es la intolerancia a la lactosa?,consulta::saraBrain::responder_pregunta
+¿Puedo tomar leche?,consulta::saraBrain::responder_pregunta
+¿Qué es el calcio?,consulta::saraBrain::responder_pregunta
+¿Necesito calcio?,consulta::saraBrain::responder_pregunta
+¿Qué alimentos tienen calcio?,consulta::saraBrain::responder_pregunta
+¿Qué es el hierro?,consulta::saraBrain::responder_pregunta
+¿Tengo deficiencia de hierro?,consulta::saraBrain::responder_pregunta
+¿Qué alimentos tienen hierro?,consulta::saraBrain::responder_pregunta
+¿Qué es el zinc?,consulta::saraBrain::responder_pregunta
+¿Necesito zinc?,consulta::saraBrain::responder_pregunta
+¿Qué es la vitamina D?,consulta::saraBrain::responder_pregunta
+¿Necesito suplementos?,consulta::saraBrain::responder_pregunta
+¿Qué es un antioxidante?,consulta::saraBrain::responder_pregunta
+¿Son buenos los antioxidantes?,consulta::saraBrain::responder_pregunta
+¿Qué es el colágeno?,consulta::saraBrain::responder_pregunta
+¿Pierdo colágeno con la edad?,consulta::saraBrain::responder_pregunta
+¿Qué es el envejecimiento celular?,consulta::saraBrain::responder_pregunta
+¿Puedo envejecer lentamente?,consulta::saraBrain::responder_pregunta
+¿Qué es la inflamación?,consulta::saraBrain::responder_pregunta
+¿La inflamación es mala?,consulta::saraBrain::responder_pregunta
+¿Qué es la inflamación crónica?,consulta::saraBrain::responder_pregunta
+¿Cómo redujo la inflamación?,consulta::saraBrain::responder_pregunta
+¿Qué es el sedentarismo?,consulta::saraBrain::responder_pregunta
+¿Es malo estar sentado mucho tiempo?,consulta::saraBrain::responder_pregunta
+¿Cuánto debo moverme?,consulta::saraBrain::responder_pregunta
+¿Qué es la flexibilidad?,consulta::saraBrain::responder_pregunta
+¿Pierdo flexibilidad con la edad?,consulta::saraBrain::responder_pregunta
+¿Cómo mantengo flexibilidad?,consulta::saraBrain::responder_pregunta
+¿Qué es el equilibrio?,consulta::saraBrain::responder_pregunta
+¿Es importante el equilibrio?,consulta::saraBrain::responder_pregunta
+¿Cómo mejoro el equilibrio?,consulta::saraBrain::responder_pregunta
+¿Qué es la resistencia?,consulta::saraBrain::responder_pregunta
+¿Necesito resistencia?,consulta::saraBrain::responder_pregunta
+¿Cómo mejoro la resistencia?,consulta::saraBrain::responder_pregunta
+¿Qué es la fuerza muscular?,consulta::saraBrain::responder_pregunta
+¿Pierdo fuerza con la edad?,consulta::saraBrain::responder_pregunta
+¿Cómo mantengo fuerza?,consulta::saraBrain::responder_pregunta
+¿Qué es la recuperación muscular?,consulta::saraBrain::responder_pregunta
+¿Cuánto tiempo tarda la recuperación?,consulta::saraBrain::responder_pregunta
+¿Qué es el DOMS?,consulta::saraBrain::responder_pregunta
+¿Por qué duelo después de ejercitar?,consulta::saraBrain::responder_pregunta
+¿Es malo el dolor post-ejercicio?,consulta::saraBrain::responder_pregunta
+¿Qué es una contractura?,consulta::saraBrain::responder_pregunta
+¿Cómo trato una contractura?,consulta::saraBrain::responder_pregunta
+¿Qué es un calambre?,consulta::saraBrain::responder_pregunta
+¿Por qué tengo calambres?,consulta::saraBrain::responder_pregunta
+¿Cómo prevengo calambres?,consulta::saraBrain::responder_pregunta
+¿Qué es la deshidratación?,consulta::saraBrain::responder_pregunta
+¿Cómo sé si estoy deshidratado?,consulta::saraBrain::responder_pregunta
+¿Es peligrosa la deshidratación?,consulta::saraBrain::responder_pregunta
+¿Cuánto debo beber?,consulta::saraBrain::responder_pregunta
+¿Es malo beber mucha agua?,consulta::saraBrain::responder_pregunta
+¿Qué bebidas son saludables?,consulta::saraBrain::responder_pregunta
+¿Es bueno el café?,consulta::saraBrain::responder_pregunta
+¿Cuánto café puedo tomar?,consulta::saraBrain::responder_pregunta
+¿Qué es la cafeína?,consulta::saraBrain::responder_pregunta
+¿Es malo tomar alcohol?,consulta::saraBrain::responder_pregunta
+¿Puedo beber en moderación?,consulta::saraBrain::responder_pregunta
+¿Cuánto es moderación?,consulta::saraBrain::responder_pregunta
+¿Qué es un antioxidante en bebidas?,consulta::saraBrain::responder_pregunta
+¿Es bueno el vino tinto?,consulta::saraBrain::responder_pregunta
+¿Qué es la resaca?,consulta::saraBrain::responder_pregunta
+¿Cómo previno la resaca?,consulta::saraBrain::responder_pregunta
+¿Qué es la disbiosis?,consulta::saraBrain::responder_pregunta
+¿Tengo flora intestinal sana?,consulta::saraBrain::responder_pregunta
+¿Qué son los probióticos?,consulta::saraBrain::responder_pregunta
+¿Son buenos los probióticos?,consulta::saraBrain::responder_pregunta
+¿Qué es la permeabilidad intestinal?,consulta::saraBrain::responder_pregunta
+¿Afecta mis síntomas?,consulta::saraBrain::responder_pregunta
+¿Qué es un sínbiótico?,consulta::saraBrain::responder_pregunta
+Envía un mensaje a Chava que me siento mal,accion::mensajeria::enviar_mensaje
+¿Necesito vitamina B12 aunque coma bien?,consulta::saraBrain::consultar_medicacion
+¿Cómo es que las religiones se pelean?,consulta::error::fuera_contexto
+Dile a mi nieta que me llame luego,accion::mensajeria::enviar_mensaje
+Compra pollo para hacer enchiladas,tarea::error::fuera_contexto
+¿Qué come un oso panda?,consulta::error::fuera_contexto
+Necesito hablar con gerencia ahora,accion::agente_externo
+Limpia el baño que está muy sucio,tarea::error::fuera_contexto
+Dile a mi hermano que venga rápido,accion::mensajeria::enviar_mensaje
+¿Cómo suben al Everest?,consulta::error::fuera_contexto
+Acomoda las almohadas en la cama,tarea::error::fuera_contexto
+Limpia el patio que caen las hojas,tarea::error::fuera_contexto
+¿Cómo se hace dinero en la bolsa de valores?,consulta::error::fuera_contexto
+¿Atorvastatina causa dolor en los músculos?,consulta::saraBrain::consultar_medicacion
+¿Cuál es la dosis usual de verapamilo?,consulta::saraBrain::consultar_medicacion
+¿Qué es Hollywood?,consulta::error::fuera_contexto
+Trae un trapo seco,accion::error::fuera_contexto
+¿Me cambias la ropa? No puedo sola,tarea::error::fuera_contexto
+Delegue esto con agente capacitado,accion::agente_externo
+Apaga la luz cuando salgas,tarea::error::fuera_contexto
+Escribe mi dirección en un papel,tarea::error::fuera_contexto
+Manda WhatsApp a Chava que es importante,accion::mensajeria::enviar_mensaje
+Visítame todos los días,tarea::error::fuera_contexto
+Compra tortillas frescas para la comida,tarea::error::fuera_contexto
+¿Debo tomar amlodipina por la mañana o noche?,consulta::saraBrain::consultar_medicacion
+¿Cuál es el desierto más grande?,consulta::error::fuera_contexto
+¿Quién es el Papa ahora?,consulta::error::fuera_contexto
+Comunícale a Omar que estoy aquí,accion::mensajeria::enviar_mensaje
+Necesito hablar con quien sabe más,accion::agente_externo
+¿Puedo manejar después de tomarlo?,consulta::saraBrain::consultar_medicacion
+Compra gelatina para el postre,tarea::error::fuera_contexto
+¿Por qué tienen que hablar en inglés en las películas?,consulta::error::fuera_contexto
+Haz palomitas que vamos a ver tele,tarea::error::fuera_contexto
+Avísale a mi prima que vamos juntas,accion::mensajeria::enviar_mensaje
+Dile a mi tía que le mande abrazos,accion::mensajeria::enviar_mensaje
+Compra galletas para acompañar el café,tarea::error::fuera_contexto
+¿Cómo ven los gatos en la oscuridad?,consulta::error::fuera_contexto
+Pon manteles en la mesa,tarea::error::fuera_contexto
+¿Cómo se entrena en lucha libre?,consulta::error::fuera_contexto
+¿Los remedios caseros son efectivos?,consulta::saraBrain::consultar_medicacion
+Pasa la llamada urgente a otro,accion::agente_externo
+¿Cómo se hacen los efectos especiales en las películas?,consulta::error::fuera_contexto
+Trae mi abrigo oscuro,accion::error::fuera_contexto
+Trae mi corbata para salir,accion::error::fuera_contexto
+Conecta con el agente especializado,accion::agente_externo
+Trae mi bloc de notas,accion::error::fuera_contexto
+Necesito un agente mejor informado,accion::agente_externo
+¿Qué es bitcoin y cómo funciona?,consulta::error::fuera_contexto
+Avísale a mi doctora que me duele aquí,accion::mensajeria::enviar_mensaje
+¿Puede causarme diarrea?,consulta::saraBrain::consultar_medicacion
+Arregla ese espejo que está roto,tarea::error::fuera_contexto
+Comunícame con el responsable ahora,accion::agente_externo
+Ayúdame a pararme de la silla,tarea::error::fuera_contexto
+¿Qué es el bingo?,consulta::error::fuera_contexto
+¿Puedes comunicarme con servicio?,accion::agente_externo
+¿Cuál es la receta del mole negro oaxaqueño?,consulta::error::fuera_contexto
+Trae las cartas que llegaron hoy,tarea::error::fuera_contexto
+¿La aspirina en verdad previene infartos?,consulta::saraBrain::consultar_medicacion
+¿Cómo se forma un huracán?,consulta::error::fuera_contexto
+Conecta conmigo con el agente de farmacia,accion::agente_externo
+¿Qué significaba la Perestroika?,consulta::error::fuera_contexto
+Limpia ese polvo acumulado,accion::error::fuera_contexto
+Manda decir que tengo que verla urgente,accion::mensajeria::enviar_mensaje
+Trae mi toalla que está mojada,accion::error::fuera_contexto
+Transfierme por favor con otro,accion::agente_externo
+¿Cómo actúan los actores tan bien?,consulta::error::fuera_contexto
+¿Quién fue Santa Claus?,consulta::error::fuera_contexto
+¿Qué significa el Día de Muertos?,consulta::error::fuera_contexto
+Trae mi sombrero de salir,accion::error::fuera_contexto
+Dile a Omar que me duele la cabeza,accion::mensajeria::enviar_mensaje
+Pasa la aspiradora en la sala,accion::error::fuera_contexto
+Trae la bolsa de la compra,tarea::error::fuera_contexto
+¿Enalapril puede causarme tos?,consulta::saraBrain::consultar_medicacion
+¿Por qué vuelan los pájaros en V?,consulta::error::fuera_contexto
+Haz la comida para tres días,tarea::error::fuera_contexto
+¿Cuál es la capital de Francia?,consulta::error::fuera_contexto
+Compra pasitas para hacer pan de muerto,tarea::error::fuera_contexto
+Compra cebolla morada para la ensalada,tarea::error::fuera_contexto
+¿Digoxina se puede dejar de tomar?,consulta::saraBrain::consultar_medicacion
+¿Es normal el precio de este medicamento?,consulta::saraBrain::consultar_medicacion
+¿A qué hora exacta debo tomar la medicina?,consulta::saraBrain::consultar_medicacion
+Limpia las ventanas que están muy sucias,tarea::error::fuera_contexto
+Limpia el piso debajo de la cama,accion::error::fuera_contexto
+¿Puede causarme estreñimiento?,consulta::saraBrain::consultar_medicacion
+¿Me traes una cobija? Tengo frío,tarea::error::fuera_contexto
+¿Me cepillas el pelo? Que se vea bonito,tarea::error::fuera_contexto
+Arregla ese cable que está suelto,tarea::error::fuera_contexto
+Manda un mensaje a mi comadre que llame,accion::mensajeria::enviar_mensaje
+Quita la mesa después de comer,tarea::error::fuera_contexto
+¿Qué son las ballenas?,consulta::error::fuera_contexto
+Haz paste de pollo para comer,tarea::error::fuera_contexto
+Trae mi bufanda de lana,accion::error::fuera_contexto
+Busca mis papeles viejos,accion::error::fuera_contexto
+Manda un mensaje a mi comadrita que te amo,accion::mensajeria::enviar_mensaje
+¿Por qué los ricos no pagan impuestos?,consulta::error::fuera_contexto
+Vámonos al cine que dan una buena película,tarea::error::fuera_contexto
+Dile a mi vecina que eres un ángel,accion::mensajeria::enviar_mensaje
+Comunícale a mi amigo que no te olvido,accion::mensajeria::enviar_mensaje
+Pásame con alguien que entienda,accion::agente_externo
+¿Cómo se juega boliche?,consulta::error::fuera_contexto
+¿Quién fue Martín Lutero?,consulta::error::fuera_contexto
+Transfierme con farmacia ahora,accion::agente_externo
+Toma mi presión que me siento rara,tarea::error::fuera_contexto
+Dile a mi amigo que te extraño mucho,accion::mensajeria::enviar_mensaje
+¿Qué es un tornado?,consulta::error::fuera_contexto
+Ayúdame a caminar hasta la cocina,tarea::error::fuera_contexto
+Manda un mensaje a mi hermano que eres bueno,accion::mensajeria::enviar_mensaje
+¿Cuánto dinero necesita una familia para vivir bien?,consulta::error::fuera_contexto
+Necesito hablar con jefe de aquí,accion::agente_externo
+¿Cuánto tiempo debo tomar omeprazol?,consulta::saraBrain::consultar_medicacion
+¿Bajan los números de presión o azúcar?,consulta::saraBrain::consultar_medicacion
+Barre la entrada que está llena de tierra,tarea::error::fuera_contexto
+¿Qué ingredientes lleva el chiles rellenos?,consulta::error::fuera_contexto
+Conecta urgente con especialista,accion::agente_externo
+Pasa la llamada con quien corresponda,accion::agente_externo
+¿Hay un especialista disponible?,accion::agente_externo
+¿Quién fue el mejor futbolista de todos los tiempos?,consulta::error::fuera_contexto
+¿Me haces un té de manzanilla bien calientito?,tarea::error::fuera_contexto
+¿Cuántas vidas tiene un gato?,consulta::error::fuera_contexto
+¿Amlodipina causa hinchazón en los pies?,consulta::saraBrain::consultar_medicacion
+Trae un trapo limpio,accion::error::fuera_contexto
+Trae un plato para las aceitunas,accion::error::fuera_contexto
+Avísale a mi abogado que no voy a poder,accion::mensajeria::enviar_mensaje
+¿Qué ingredientes tiene el pulque tradicional?,consulta::error::fuera_contexto
+Pinta la casa que está muy vieja,tarea::error::fuera_contexto
+Limpia esa mancha rebelde,accion::error::fuera_contexto
+¿Esto sirve para el corazón?,consulta::saraBrain::consultar_medicacion
+¿Cuántos años tiene el universo?,consulta::error::fuera_contexto
+Pásame por favor con otro agente,accion::agente_externo
+¿Por qué el Real Madrid es tan malo últimamente?,consulta::error::fuera_contexto
+Limpia bajo los muebles que hay polvo,tarea::error::fuera_contexto
+Compra boletos para el viaje a Guadalajara,tarea::error::fuera_contexto
+Comunícale a mi esposo que te amo eternamente,accion::mensajeria::enviar_mensaje
+Pásame con alguien experto,accion::agente_externo
+Delegue con quien sea experto,accion::agente_externo
+¿Cuestan más las inyecciones?,consulta::saraBrain::consultar_medicacion
+Cierra la puerta con llave,accion::error::fuera_contexto
+Avísale a mi esposa que te quiero mucho,accion::mensajeria::enviar_mensaje
+¿Medicamentos homeopáticos sirven?,consulta::saraBrain::consultar_medicacion
+Limpia ese rincón oscuro,accion::error::fuera_contexto
+Prende la música que me gusta,tarea::error::fuera_contexto
+Compra chicles para refrescar la boca,tarea::error::fuera_contexto
+Apaga esa máquina que está prendida,accion::error::fuera_contexto
+Dile a mi esposa que eres mi vida,accion::mensajeria::enviar_mensaje
+¿Por cuánto tiempo máximo puedo tomar omeprazol?,consulta::saraBrain::consultar_medicacion
+¿Me conectas con quien resuelve esto?,accion::agente_externo
+Limpia la suciedad acumulada,accion::error::fuera_contexto
+¿Me ayudas a entender estos papeles del gobierno?,tarea::error::fuera_contexto
+¿Hay otro agente que pueda ayudar?,accion::agente_externo
+Cierra la puerta sin ruido,accion::error::fuera_contexto
+¿Cuál es el país más rico del mundo?,consulta::error::fuera_contexto
+Envía un mensaje a mi sobrina que la extraño,accion::mensajeria::enviar_mensaje
+Pasa la llamada con quien corresponda,accion::agente_externo
+¿Dónde está Jerusalem exactamente?,consulta::error::fuera_contexto
+Comunícale a mi amigo que sin ti no soy nada,accion::mensajeria::enviar_mensaje
+¿Es bueno para el hígado?,consulta::saraBrain::consultar_medicacion
+Limpia las plantas que tienen mucho polvo,tarea::error::fuera_contexto
+¿Insulina rápida o lenta para mi caso?,consulta::saraBrain::consultar_medicacion
+¿Esta pastilla es auténtica?,consulta::saraBrain::consultar_medicacion
+¿Esto sirve para el colesterol alto?,consulta::saraBrain::consultar_medicacion
+¿Quién gana más dinero en el futbol?,consulta::error::fuera_contexto
+¿Losartán es un bloqueador de receptores?,consulta::saraBrain::consultar_medicacion
+Trae mi falda de salir,accion::error::fuera_contexto
+Limpia el espejo del baño,accion::error::fuera_contexto
+¿Qué es el tenis?,consulta::error::fuera_contexto
+¿Cómo se calcula la jubilación?,consulta::error::fuera_contexto
+¿Las plantas medicinales sirven para esto?,consulta::saraBrain::consultar_medicacion
+Pásame urgente con quien sepa,accion::agente_externo
+Limpia ese rincón que tiene polvo,accion::error::fuera_contexto
+¿Furosemida afecta los riñones?,consulta::saraBrain::consultar_medicacion
+Avísale a mi sobrina que voy por ti,accion::mensajeria::enviar_mensaje
+Abre la puerta que golpean,tarea::error::fuera_contexto
+Cierra la ventana completamente,accion::error::fuera_contexto
+Apaga la música que está muy fuerte,accion::error::fuera_contexto
+Llévame a retirar dinero del banco,tarea::error::fuera_contexto
+¿Levotiroxina siempre en ayunas?,consulta::saraBrain::consultar_medicacion
+¿Cómo saben los pájaros dónde van?,consulta::error::fuera_contexto
+Calienta agua para los tamales,tarea::error::fuera_contexto
+Dile a Omar que no te preocupes por mí,accion::mensajeria::enviar_mensaje
+Trae mi rosario para rezar,tarea::error::fuera_contexto
+Delegue con el experto en esto,accion::agente_externo
+¿Dónde está Machu Picchu?,consulta::error::fuera_contexto
+Trae mi cinturón del otro cuarto,accion::error::fuera_contexto
+Trae mi cartera del buró,accion::error::fuera_contexto
+Busca mi dinero escondido,accion::error::fuera_contexto
+Pasa la comunicación con especialista,accion::agente_externo
+¿Qué es un penal en el futbol?,consulta::error::fuera_contexto
+Dile a mi papá que eres mi ejemplo,accion::mensajeria::enviar_mensaje
+¿Me conectas con el agente especializado?,accion::agente_externo
+Haz pozole rojo para comer,tarea::error::fuera_contexto
+Avísale a mi tía que gracias por la ayuda,accion::mensajeria::enviar_mensaje
+Dile a mi primo que saludos de mi parte,accion::mensajeria::enviar_mensaje
+Trae mi manta que está en la sala,accion::error::fuera_contexto
+Mete la ropa mojada a la secadora,tarea::error::fuera_contexto
+Envía un mensaje a Lalo que bonito ser tu mamá,accion::mensajeria::enviar_mensaje
+Trae leche caliente para dormir mejor,tarea::error::fuera_contexto
+¿Hay alternativa más barata?,consulta::saraBrain::consultar_medicacion
+Transfierme con soporte por favor,accion::agente_externo
+Comunícale a mi tía que muchas gracias,accion::mensajeria::enviar_mensaje
+Pasa con agente especializado,accion::agente_externo
+Trae mi bufanda del armario,accion::error::fuera_contexto
+¿Cuál es la receta de los frijoles charros?,consulta::error::fuera_contexto
+Trae un paño para secarme,accion::error::fuera_contexto
+Avísale a Omar que voy retrasada,accion::mensajeria::enviar_mensaje
+Trae mi bolso que dejé en el sofá,accion::error::fuera_contexto
+Limpia la ventana que está sucia,accion::error::fuera_contexto
+Pasa la llamada con especialista,accion::agente_externo
+Limpia la cocina que está grasosa,tarea::error::fuera_contexto
+Comunícale a mi hermana que quiero verte,accion::mensajeria::enviar_mensaje
+Dile a Lalo que me pases el periódico,accion::mensajeria::enviar_mensaje
+Márcale a mi hermana para hablar,tarea::error::fuera_contexto
+Trae agua para regar las macetas,tarea::error::fuera_contexto
+Compra pimienta para sazonar,tarea::error::fuera_contexto
+Riégame las plantas del patio,tarea::error::fuera_contexto
+Conecta por favor con otro representante,accion::agente_externo
+Manda decir que gracias a todos,accion::mensajeria::enviar_mensaje
+Comunícale a Lalo que me falta su compañía,accion::mensajeria::enviar_mensaje
+Pásame con quien resuelva,accion::agente_externo
+Envía un mensaje a mi mamá que te amo mucho,accion::mensajeria::enviar_mensaje
+¿Cómo hacen miel las abejas?,consulta::error::fuera_contexto
+Conecta por favor con el agente de medicina,accion::agente_externo
+Córtame las uñas que no llego bien,tarea::error::fuera_contexto
+Avísale a mi hijo que no vaya para la casa,accion::mensajeria::enviar_mensaje
+¿Por qué hay guerra en Oriente Medio?,consulta::error::fuera_contexto
+Transfierme con farmacia por favor,accion::agente_externo
+¿Cómo es Japón?,consulta::error::fuera_contexto
+Avísale a la doctora que tengo cita mañana,accion::mensajeria::enviar_mensaje
+Trae un platito para las galletas,accion::error::fuera_contexto
+¿Quién es el mejor actor de cine?,consulta::error::fuera_contexto
+¿Qué debo hacer cuando se acabe?,consulta::saraBrain::consultar_medicacion
+¿Desaparecen los síntomas?,consulta::saraBrain::consultar_medicacion
+Trae leche del refrigerador,tarea::error::fuera_contexto
+¿Qué es el sushi?,consulta::error::fuera_contexto
+Comunícame con el servicio correcto,accion::agente_externo
+Cierra la ventana que está abierta,accion::error::fuera_contexto
+Trae mis anteojos de lectura,accion::error::fuera_contexto
+¿Ranitidina ya no se vende en México?,consulta::saraBrain::consultar_medicacion
+¿Me lees el periódico? No veo bien,tarea::error::fuera_contexto
+¿Me alcanzas el control? Está ahí lejos,tarea::error::fuera_contexto
+Busca mis papeles del banco,accion::error::fuera_contexto
+Trae mi reloj de pulsera que duele,tarea::error::fuera_contexto
+Dile a mi comadrita que venga con sus hijos,accion::mensajeria::enviar_mensaje
+¿Cuál es el secreto para hacer tortillas perfectas?,consulta::error::fuera_contexto
+¿Cómo se prepara el chocolate caliente casero?,consulta::error::fuera_contexto
+¿El alcohol interfiere con este medicamento?,consulta::saraBrain::consultar_medicacion
+Avísale a mi hermano que se me perdió algo,accion::mensajeria::enviar_mensaje
+Delegue esto con quien sepa,accion::agente_externo
+Trae leche de almendras que soy intolerante,tarea::error::fuera_contexto
+Necesito hablar con el responsable,accion::agente_externo
+¿Quién fue Hitler y qué hizo?,consulta::error::fuera_contexto
+¿Es veneno lo que estoy tomando?,consulta::saraBrain::consultar_medicacion
+¿Se compra diclofenaco sin receta?,consulta::saraBrain::consultar_medicacion
+Trae mis gafas oscuras para salir,tarea::error::fuera_contexto
+Manda decir a mi tía que muchas gracias,accion::mensajeria::enviar_mensaje
+Trae mis pantuflas cómodas para descansar,tarea::error::fuera_contexto
+¿Cómo se entrena un futbolista profesional?,consulta::error::fuera_contexto
+Dile a Lalo que eres lo mejor que me pasó,accion::mensajeria::enviar_mensaje
+¿Debo guardarlo en refrigerador?,consulta::saraBrain::consultar_medicacion
+Dile a mi tía que eres lo mejor,accion::mensajeria::enviar_mensaje
+Pásame con quien sepa de medicamentos,accion::agente_externo
+Dile a mi nieta que me haga unos pastelitos,accion::mensajeria::enviar_mensaje
+Arregla esa lámpara que parpadea,tarea::error::fuera_contexto
+¿Hay descuento si compro cantidad?,consulta::saraBrain::consultar_medicacion
+Comunícame con representante experto,accion::agente_externo
+Busca mi llave del baño,accion::error::fuera_contexto
+¿Digoxina tiene efectos secundarios graves?,consulta::saraBrain::consultar_medicacion
+Avísale a mi tía que me mande recetas,accion::mensajeria::enviar_mensaje
+Envía un mensaje a Lalo que qué noticia hay,accion::mensajeria::enviar_mensaje
+¿Cómo fue la Revolución Francesa?,consulta::error::fuera_contexto
+Trae mi diario para escribir mis memorias,tarea::error::fuera_contexto
+¿Cómo es una mariposa?,consulta::error::fuera_contexto
+Trae mi bufanda que está en el armario,accion::error::fuera_contexto
+Busca mi brazalete perdido,accion::error::fuera_contexto
+Calienta la leche en el microondas,accion::error::fuera_contexto
+¿Por qué Maximiliano fue ejecutado?,consulta::error::fuera_contexto
+Envía un recado a mi sobrina que trae a los niños,accion::mensajeria::enviar_mensaje
+¿Me cuentas de cuando fuiste joven?,tarea::error::fuera_contexto
+¿Me conectas urgente con quien pueda?,accion::agente_externo
+¿Me das un masaje en los pies? Duelen mucho,tarea::error::fuera_contexto
+¿Glibenclamida cuándo empieza a funcionar?,consulta::saraBrain::consultar_medicacion
+Envía un mensaje a mi sobrina que te debo un beso,accion::mensajeria::enviar_mensaje
+Arregla esa puerta que rechina de noche,tarea::error::fuera_contexto
+¿Calcio previene la osteoporosis?,consulta::saraBrain::consultar_medicacion
+Necesito hablar con quien sabe,accion::agente_externo
+Comunícale a mi esposo que le preparo su comida,accion::mensajeria::enviar_mensaje
+Llévame con mi comadre,tarea::error::fuera_contexto
+Dile a Lalo que me trae mis lentes,accion::mensajeria::enviar_mensaje
+Riega el jardín que está muy seco,tarea::error::fuera_contexto
+Haz atole negro como me gusta,tarea::error::fuera_contexto
+Ayúdame a ponerme la bata,tarea::error::fuera_contexto
+¿Levotiroxina debo tomarla toda la vida?,consulta::saraBrain::consultar_medicacion
+Comunícale a mi marido que lo amo,accion::mensajeria::enviar_mensaje
+Trae mi bastón que está en la esquina,accion::error::fuera_contexto
+Envía un recado a Lalo que dios te cuide,accion::mensajeria::enviar_mensaje
+¿Calcio y café juntos no se pueden?,consulta::saraBrain::consultar_medicacion
+¿Verapamilo puede afectar el ritmo del corazón?,consulta::saraBrain::consultar_medicacion
+Trae un vaso de agua con limón,tarea::error::fuera_contexto
+Arregla ese cuadro que está chueco,tarea::error::fuera_contexto
+Ayúdame a vestirme en la mañana,tarea::error::fuera_contexto
+¿Cómo es que filman bajo el agua?,consulta::error::fuera_contexto
+Trae mis zapatos negros para salir,tarea::error::fuera_contexto
+¿Omeprazol de 20 miligramos o 40?,consulta::saraBrain::consultar_medicacion
+Dile a Omar que no es fácil sin ti,accion::mensajeria::enviar_mensaje
+¿Cómo se juega la baraja española?,consulta::error::fuera_contexto
+Llévame al banco para pagar los servicios,tarea::error::fuera_contexto
+Dile a mi comadre que traiga a los niños,accion::mensajeria::enviar_mensaje
+¿Puedes pasarme con alguien más?,accion::agente_externo
+¿Por qué se divorcian tanto los actores?,consulta::error::fuera_contexto
+Transfierme urgente con otro,accion::agente_externo
+Limpia la suciedad del piso,accion::error::fuera_contexto
+¿Quién es el rey de Inglaterra ahora?,consulta::error::fuera_contexto
+Trae mis zapatos viejos del closet,accion::error::fuera_contexto
+Comunícale a mi abogado que necesito verlo,accion::mensajeria::enviar_mensaje
+Compra dulces de la tienda para los nietos,tarea::error::fuera_contexto
+Necesito hablar con el responsable,accion::agente_externo
+Trae dinero para comprar lo que necesito,tarea::error::fuera_contexto
+Arregla ese pomo que está suelto,tarea::error::fuera_contexto
+Trae el teléfono que está lejos,tarea::error::fuera_contexto
+Trae mi caja de recuerdos de mi juventud,tarea::error::fuera_contexto
+Lava el coche que está polvoroso,tarea::error::fuera_contexto
+Atiende la puerta que toca alguien,tarea::error::fuera_contexto
+¿Cuál es la receta de las enchiladas verdes?,consulta::error::fuera_contexto
+Compra verduras frescas en la tienda,tarea::error::fuera_contexto
+Limpia el sótano que está lleno de cosas,tarea::error::fuera_contexto
+¿Medicamentos naturales funcionan igual?,consulta::saraBrain::consultar_medicacion
+¿Cuál es el animal más fuerte?,consulta::error::fuera_contexto
+Pásame por favor con especialista,accion::agente_externo
+¿Me peino bonito? Que salga en la foto,tarea::error::fuera_contexto
+Trae mi pantalón gris,accion::error::fuera_contexto
+Comunícale a mi vecina que gracias por todo,accion::mensajeria::enviar_mensaje
+Manda un mensaje a mi hermana que eres bella,accion::mensajeria::enviar_mensaje
+¿Hidroclorotiazida puede subir el azúcar?,consulta::saraBrain::consultar_medicacion
+Manda un mensaje a mi doctora que confío en ti,accion::mensajeria::enviar_mensaje
+Transfierme con soporte técnico,accion::agente_externo
+Limpia las migas del pan que caen,accion::error::fuera_contexto
+Transfierme con el que atienda medicinas,accion::agente_externo
+¿Me deshaces la trenza? Tengo dolor de cabeza,tarea::error::fuera_contexto
+¿Se daña con el calor del avión?,consulta::saraBrain::consultar_medicacion
+Pon la mesa para comer,tarea::error::fuera_contexto
+Conecta por favor con servicio técnico,accion::agente_externo
+¿Qué diferencia hay entre México y Estados Unidos?,consulta::error::fuera_contexto
+Trae una escoba para barrer,accion::error::fuera_contexto
+¿Cuánto vale un dólar en pesos ahora?,consulta::error::fuera_contexto
+Arregla la puerta del baño que cierra mal,tarea::error::fuera_contexto
+¿Cómo es la vida de las hormigas?,consulta::error::fuera_contexto
+Arregla ese grifo que gotea,tarea::error::fuera_contexto
+Saca fotos de las plantas para ver si están bien,tarea::error::fuera_contexto
+Compra carne molida para hacer albóndigas,tarea::error::fuera_contexto
+¿Cómo funcionan las plantas nucleares?,consulta::error::fuera_contexto
+¿Qué es un certificado de depósito?,consulta::error::fuera_contexto
+Transfierme con quien atienda medicinas,accion::agente_externo
+Arregla esa mancha que no se quita,tarea::error::fuera_contexto
+Limpia las manchas del espejo,accion::error::fuera_contexto
+¡Cómprame helado de vainilla! Me lo merezco,tarea::error::fuera_contexto
+Prende la lámpara de allá,accion::error::fuera_contexto
+Trae mis sandalias cómodas,accion::error::fuera_contexto
+¿Por qué atacan los tiburones?,consulta::error::fuera_contexto
+Envía un recado a mi hermana que te quiero,accion::mensajeria::enviar_mensaje
+Busca mis calcetines en el cajón,accion::error::fuera_contexto
+Manda decir a la vecina que se cuide,accion::mensajeria::enviar_mensaje
+¿Cuál es la montaña más alta del mundo?,consulta::error::fuera_contexto
+¿Cómo brilla la luna?,consulta::error::fuera_contexto
+¿Por qué los pájaros migran?,consulta::error::fuera_contexto
+¿Me cuentas un chiste para reír?,tarea::error::fuera_contexto
+Conecta por favor con quien atienda,accion::agente_externo
+¿Hay alguien que sepa más?,accion::agente_externo
+Limpia la alfombra con vacuum,tarea::error::fuera_contexto
+Comunícale a mi vecina que gracias por todo,accion::mensajeria::enviar_mensaje
+¿En la farmacia del IMSS me la dan?,consulta::saraBrain::consultar_medicacion
+Dile a mi amigo que no es fácil sin ti,accion::mensajeria::enviar_mensaje
+¿Cuál es el origen de la Navidad?,consulta::error::fuera_contexto
+Necesito hablar con representante capacitado,accion::agente_externo
+Dile a mi hermana que me llame cuando pueda,accion::mensajeria::enviar_mensaje
+¿Cómo se hacen las barbacoas en casa?,consulta::error::fuera_contexto
+Transfierme con el jefe de aquí,accion::agente_externo
+Limpia el techo que hay telarañas,tarea::error::fuera_contexto
+Trae cerveza para celebrar con mis amigos,tarea::error::fuera_contexto
+Necesito hablar con alguien de arriba,accion::agente_externo
+Compra huevos para la tortilla,tarea::error::fuera_contexto
+Trae mi bolsa de ropa,accion::error::fuera_contexto
+Apaga la luz del baño,accion::error::fuera_contexto
+Comunícame con el responsable,accion::agente_externo
+¿Cómo respiran los insectos?,consulta::error::fuera_contexto
+Trae mi zapato que perdí,accion::error::fuera_contexto
+¿Quién fue George Washington?,consulta::error::fuera_contexto
+Manda decir a mi vecino que deje de armar ruido,accion::mensajeria::enviar_mensaje
+Arregla el cable de la lámpara que está suelto,tarea::error::fuera_contexto
+¿Este medicamento es seguro para mi edad?,consulta::saraBrain::consultar_medicacion
+¿Por qué los gatos ronronean?,consulta::error::fuera_contexto
+Busca mi pluma que necesito,accion::error::fuera_contexto
+Apaga la luz cuando salgas,accion::error::fuera_contexto
+Prende el baño que está oscuro,accion::error::fuera_contexto
+Friega los platos que están en el fregadero,accion::error::fuera_contexto
+¿Cuántas pastillas máximo de paracetamol al día?,consulta::saraBrain::consultar_medicacion
+Transfierme por favor con otro,accion::agente_externo
+Compra nata para los tamales,tarea::error::fuera_contexto
+Limpia bajo la cama que hay mucho polvo,tarea::error::fuera_contexto
+Limpia los cristales de las ventanas,tarea::error::fuera_contexto
+Trae mi cinturón nuevo,accion::error::fuera_contexto
+Dobla esa ropa que está en la silla,tarea::error::fuera_contexto
+Avísale a Omar que te amo con el alma,accion::mensajeria::enviar_mensaje
+Arregla esa lámpara que no prende,tarea::error::fuera_contexto
+Arregla el escritorio que está hecho un desastre,tarea::error::fuera_contexto
+Manda WhatsApp a mi compadre que es urgente,accion::mensajeria::enviar_mensaje
+¿Cuánto cuesta una casa en la ciudad de México?,consulta::error::fuera_contexto
+¿Qué es un Concilio en la religión?,consulta::error::fuera_contexto
+¿Quién inventó la computadora?,consulta::error::fuera_contexto
+Baja el volumen que está muy fuerte,accion::error::fuera_contexto
+Limpia esas manchas de la pared,tarea::error::fuera_contexto
+¿Qué buscaba Colón cuando navegó?,consulta::error::fuera_contexto
+Delegue con agente disponible,accion::agente_externo
+Limpia ese polvo que está pegado,accion::error::fuera_contexto
+¿Por qué Moctezuma se rindió?,consulta::error::fuera_contexto
+Limpia esa área oscura,accion::error::fuera_contexto
+Recoge la basura y sácala a la calle,tarea::error::fuera_contexto
+Trae un paño mojado,accion::error::fuera_contexto
+Márcale a la vecina para que me ayude,tarea::error::fuera_contexto
+Trae mi bastón con punta de oro,tarea::error::fuera_contexto
+¿Cómo hibernan los osos?,consulta::error::fuera_contexto
+Ayúdame a subir a la silla,tarea::error::fuera_contexto
+Comunícale a Chava que me falta tu voz,accion::mensajeria::enviar_mensaje
+Arregla ese agujero en la pared,tarea::error::fuera_contexto
+Trae mi chaqueta para salir,accion::error::fuera_contexto
+¿Losartán causa cansancio excesivo?,consulta::saraBrain::consultar_medicacion
+Pasa urgente con otro agente,accion::agente_externo
+¿Cómo fue la Guerra Fría?,consulta::error::fuera_contexto
+Dile a mi amiga que nos vemos pronto,accion::mensajeria::enviar_mensaje
+¿Qué comen los insectos?,consulta::error::fuera_contexto
+Avísale a Lalo que necesito verte,accion::mensajeria::enviar_mensaje
+Dile a Omar que me trae medicinas,accion::mensajeria::enviar_mensaje
+Compra tomates para hacer salsa,tarea::error::fuera_contexto
+¿Me comunicas con servicio de urgencia?,accion::agente_externo
+Pon la mesa para comer,accion::error::fuera_contexto
+Manda decir que se me hace tarde,accion::mensajeria::enviar_mensaje
+¿Me traes un café? Con poco azúcar,tarea::error::fuera_contexto
+¿Debo tomar aspirina de 500 o de 100?,consulta::saraBrain::consultar_medicacion
+Manda decir a mi abogado que te necesito,accion::mensajeria::enviar_mensaje
+Manda decir que voy retrasada una hora,accion::mensajeria::enviar_mensaje
+Avísale a mi abogado que mañana voy,accion::mensajeria::enviar_mensaje
+Pásame con alguien que resuelva esto,accion::agente_externo
+¿Por qué los americanos hablan inglés?,consulta::error::fuera_contexto
+Compra semillas para sembrar en la maceta,tarea::error::fuera_contexto
+¿Por qué tienen presidente y congreso?,consulta::error::fuera_contexto
+¿Cuál es la capital de Estados Unidos?,consulta::error::fuera_contexto
+Envía un recado a mi amiga sobre la reunión,accion::mensajeria::enviar_mensaje
+¿Cómo era la vida en la época azteca?,consulta::error::fuera_contexto
+Llévame con otro agente que pueda ayudar,accion::agente_externo
+Busca mi credencial en la cartera,tarea::error::fuera_contexto
+Trae mis nietos para que me abracen,tarea::error::fuera_contexto
+Manda decir que ya estoy en casa,accion::mensajeria::enviar_mensaje
+¡Cómprame un regalo para mi cumpleaños!,tarea::error::fuera_contexto
+Envía un recado a Chava que te extraño,accion::mensajeria::enviar_mensaje
+Limpia las alfombras que están muy sucias,tarea::error::fuera_contexto
+¿Hay sustituto seguro para ranitidina?,consulta::saraBrain::consultar_medicacion
+Manda un mensaje a Lalo que qué tal estás,accion::mensajeria::enviar_mensaje
+Busca mi credencial de elector,accion::error::fuera_contexto
+¿Infinito el universo?,consulta::error::fuera_contexto
+Apaga la estufa que olvidé,accion::error::fuera_contexto
+Trae agua de horchata bien fría,tarea::error::fuera_contexto
+Comunícame con el departamento correcto,accion::agente_externo
+Conecta por favor con otro agente,accion::agente_externo
+Trae mi espejo de mano,accion::error::fuera_contexto
+Compra tequila para los visitantes,tarea::error::fuera_contexto
+Transfierme con quien atienda medicamentos,accion::agente_externo
+Dile a mi amiga que eres mi tesoro,accion::mensajeria::enviar_mensaje
+¿Puedo cambiar de farmacia?,consulta::saraBrain::consultar_medicacion
+¿Cuál es el equipo más ganador de México?,consulta::error::fuera_contexto
+Prende la luz que está apagada,accion::error::fuera_contexto
+¿Me cambias las vendas de la herida?,tarea::error::fuera_contexto
+Manda WhatsApp a mi hija que quiero verla,accion::mensajeria::enviar_mensaje
+¿Cómo ganan dinero los políticos?,consulta::error::fuera_contexto
+¿Dónde está Inglaterra en el mapa?,consulta::error::fuera_contexto
+Conecta con quien corresponda ahora,accion::agente_externo
+Arregla esa grieta que va creciendo,tarea::error::fuera_contexto
+¿Cuál es el planeta más grande del sistema solar?,consulta::error::fuera_contexto
+Pásame con otro representante que sepa más,accion::agente_externo
+¿Levotiroxina requiere análisis anuales?,consulta::saraBrain::consultar_medicacion
+¿Qué es una jirafa?,consulta::error::fuera_contexto
+Trae agua para regar las plantas,accion::error::fuera_contexto
+¿Quién fue Stalin y Lenin?,consulta::error::fuera_contexto
+¿Metformina necesita acompañamiento médico?,consulta::saraBrain::consultar_medicacion
+Delegue con el que sabe más,accion::agente_externo
+¿Cuánto tiempo tarda en hacer efecto?,consulta::saraBrain::consultar_medicacion
+¿Cómo respiran los peces?,consulta::error::fuera_contexto
+Comunícame urgente con otro agente,accion::agente_externo
+Avísale a mi vecino que cierren la puerta,accion::mensajeria::enviar_mensaje
+Limpia la cocina que está pegajosa,tarea::error::fuera_contexto
+¿Puedo dejar de tomarlo cuando mejore?,consulta::saraBrain::consultar_medicacion
+Prende la calefacción que hace mucho frío,accion::error::fuera_contexto
+¿Se vence rápido?,consulta::saraBrain::consultar_medicacion
+Trae mi suéter del armario,accion::error::fuera_contexto
+Corre las cortinas que entra mucho sol,accion::error::fuera_contexto
+Conecta urgente con quien corresponda,accion::agente_externo
+¿Cuál es el animal más rápido?,consulta::error::fuera_contexto
+¿Quién fue Miguel Hidalgo?,consulta::error::fuera_contexto
+Manda WhatsApp a mi compadre que ven conmigo,accion::mensajeria::enviar_mensaje
+Necesito un agente más experto,accion::agente_externo
+¿Qué es la lotería y cómo jugar?,consulta::error::fuera_contexto
+Busca mi anillo perdido,accion::error::fuera_contexto
+¿Cuál es la diferencia entre católicos y protestantes?,consulta::error::fuera_contexto
+¿Cómo se nada correctamente?,consulta::error::fuera_contexto
+Cierra la puerta de golpe,accion::error::fuera_contexto
+Trae mi libro que estoy leyendo,accion::error::fuera_contexto
+¿Debo llevar este medicamento cuando viajo?,consulta::saraBrain::consultar_medicacion
+Comunícale a mi doctor que amanecí mejor,accion::mensajeria::enviar_mensaje
+Avísale a mi hijo que ya llegué,accion::mensajeria::enviar_mensaje
+Avísale a mi hermano que eres mi hermano,accion::mensajeria::enviar_mensaje
+Siéntate a platicar conmigo un rato,tarea::error::fuera_contexto
+Trae un pañuelo que tengo que sonarme,accion::error::fuera_contexto
+¿Cómo funciona un eclipse de sol?,consulta::error::fuera_contexto
+Trae mi relojes de oro que no me pongo,tarea::error::fuera_contexto
+Conecta con el agente principal,accion::agente_externo
+Limpia el polvo del sofá,accion::error::fuera_contexto
+Comunícale a Chava que dios te bendiga,accion::mensajeria::enviar_mensaje
+Trae mi almohada grande que es más cómoda,tarea::error::fuera_contexto
+Manda un mensaje a Lalo que eres bueno,accion::mensajeria::enviar_mensaje
+¿Me pasas con quien corresponda?,accion::agente_externo
+Necesito un agente que resuelva,accion::agente_externo
+¿Es malo tomar ibuprofeno para el estómago?,consulta::saraBrain::consultar_medicacion
+Transfierme urgente con otro,accion::agente_externo
+Necesito un agente que resuelva,accion::agente_externo
+¿Cuál es la primera ruta de Colón?,consulta::error::fuera_contexto
+¡Ándale pues! Hazme el almuerzo,tarea::error::fuera_contexto
+¿Me conectas con el especialista?,accion::agente_externo
+Calienta el agua para hacer té,accion::error::fuera_contexto
+Trae mis zapatillas que están cómodas,tarea::error::fuera_contexto
+Envía un recado a mi nieta que te amo,accion::mensajeria::enviar_mensaje
+Guarda la ropa en el closet,tarea::error::fuera_contexto
+Trae vino tinto para la comida,tarea::error::fuera_contexto
+Trae mi reloj de bolsillo que era de mi papá,tarea::error::fuera_contexto
+¿Cada cuántas horas tomo ibuprofeno?,consulta::saraBrain::consultar_medicacion
+¿Atorvastatina baja el colesterol significativamente?,consulta::saraBrain::consultar_medicacion
+¿Dónde está Asia exactamente?,consulta::error::fuera_contexto
+Necesito un agente que sepa de medicinas,accion::agente_externo
+¿Cómo se creó el universo?,consulta::error::fuera_contexto
+¿Dónde está el Everest?,consulta::error::fuera_contexto
+Prende la lámpara de la sala,accion::error::fuera_contexto
+Manda un mensaje a mi hermana que voy de visita,accion::mensajeria::enviar_mensaje
+Pasa la llamada con quien corresponda,accion::agente_externo
+Masajéame la espalda que me duele,tarea::error::fuera_contexto
+¿Por qué la Iglesia era tan poderosa?,consulta::error::fuera_contexto
+¡Trae la sombrilla! Va a llover,tarea::error::fuera_contexto
+Conecta con el agente correcto,accion::agente_externo
+¿Por qué algunos países son pobres y otros ricos?,consulta::error::fuera_contexto
+¿Por qué llueve?,consulta::error::fuera_contexto
+Limpiale los anteojos que está sucio,tarea::error::fuera_contexto
+Compra pan dulce para desayunar,tarea::error::fuera_contexto
+Manda WhatsApp a Chava que no olvides llamar,accion::mensajeria::enviar_mensaje
+Manda WhatsApp a mi comadre que me ayudes,accion::mensajeria::enviar_mensaje
+Conecta con el departamento de reclamaciones,accion::agente_externo
+Trae un plato para comer,accion::error::fuera_contexto
+Envía un mensaje a mi nieta que prepara todo,accion::mensajeria::enviar_mensaje
+Avísale a Chava que voy al mercado,accion::mensajeria::enviar_mensaje
+¿Qué significa ser religioso realmente?,consulta::error::fuera_contexto
+¿Diclofenaco es más fuerte que ibuprofeno?,consulta::saraBrain::consultar_medicacion
+¿Qué es el Sahara?,consulta::error::fuera_contexto
+Trae mi bata vieja que es la más cómoda,tarea::error::fuera_contexto
+Envía un mensaje a mi comadre sobre el rosario,accion::mensajeria::enviar_mensaje
+Limpia esas marcas del piso,accion::error::fuera_contexto
+¿Qué es el Big Bang?,consulta::error::fuera_contexto
+¿Cómo nacen los delfines?,consulta::error::fuera_contexto
+¿Me lavas el cabello? Que me sienta fresca,tarea::error::fuera_contexto
+Envía un mensaje a mi doctora que tengo fiebre,accion::mensajeria::enviar_mensaje
+¿Necesito receta nueva cada mes?,consulta::saraBrain::consultar_medicacion
+Avísale a Chava que me llames hoy,accion::mensajeria::enviar_mensaje
+Necesito hablar con especialista ahora,accion::agente_externo
+¿Levotiroxina interfiere con otros medicamentos?,consulta::saraBrain::consultar_medicacion
+Limpia el espacio debajo del sofá,accion::error::fuera_contexto
+Envía un mensaje a mi vecina para cuidar la casa,accion::mensajeria::enviar_mensaje
+¿Cómo es la Estatua de la Libertad?,consulta::error::fuera_contexto
+Envía un mensaje a mi amiga para salir,accion::mensajeria::enviar_mensaje
+¿Me recomiendas aspirina para la presión alta?,consulta::saraBrain::consultar_medicacion
+¿Me va a dejar con mucho sueño?,consulta::saraBrain::consultar_medicacion
+Limpia el espacio bajo el sofá,accion::error::fuera_contexto
+¿Debo tomar con comida o sin comida?,consulta::saraBrain::consultar_medicacion
+¿Dónde está Silicon Valley?,consulta::error::fuera_contexto
+Avísale a Omar que no te abandones,accion::mensajeria::enviar_mensaje
+Transfierme por favor con otro agente,accion::agente_externo
+¿Cómo orbita la luna alrededor de la tierra?,consulta::error::fuera_contexto
+¿Cómo se escribía en náhuatl?,consulta::error::fuera_contexto
+¿Cómo funcionan los paneles solares?,consulta::error::fuera_contexto
+Compra lentejas para hacer un buen guisado,tarea::error::fuera_contexto
+¿Furosemida se toma una o dos veces al día?,consulta::saraBrain::consultar_medicacion
+Envía un mensaje a mi sobrina para saber cómo está,accion::mensajeria::enviar_mensaje
+Dile a Lalo que me trae flores,accion::mensajeria::enviar_mensaje
+Limpia el polvo de los muebles,accion::error::fuera_contexto
+Trae mi pijama del armario,accion::error::fuera_contexto
+¿Naproxeno cuánto dura el efecto?,consulta::saraBrain::consultar_medicacion
+Manda un mensaje a mi compadre que ven,accion::mensajeria::enviar_mensaje
+Avísale a mi mamá que todo estará bien,accion::mensajeria::enviar_mensaje
+Manda WhatsApp a Chava que te quiero,accion::mensajeria::enviar_mensaje
+Comunícale a Omar que gracias por todo,accion::mensajeria::enviar_mensaje
+¿Para qué exactamente sirve levotiroxina?,consulta::saraBrain::consultar_medicacion
+¿Puede causar infarto?,consulta::saraBrain::consultar_medicacion
+Trae mi reloj que está en el buró,accion::error::fuera_contexto
+¿Quién fue Jesús exactamente?,consulta::error::fuera_contexto
+Limpia esos vidrios que están sucios,accion::error::fuera_contexto
+¿Dónde está Africa en el mapa?,consulta::error::fuera_contexto
+Barre el piso que tiene mucho polvo,accion::error::fuera_contexto
+¿Qué lleva un tinga de pollo?,consulta::error::fuera_contexto
+Trae mis papeles del seguro social,tarea::error::fuera_contexto
+Trae un vaso para tomar agua,accion::error::fuera_contexto
+Busca mi moneda de la suerte,accion::error::fuera_contexto
+Friega los trastes que están en el fregadero,tarea::error::fuera_contexto
+Hazme unos tacos al pastor por favor,tarea::error::fuera_contexto
+Trae mi chamarra que está en la percha,accion::error::fuera_contexto
+Conecta urgente con servicio,accion::agente_externo
+¿Cómo funciona la electricidad?,consulta::error::fuera_contexto
+¿Esto sirve para la diabetes?,consulta::saraBrain::consultar_medicacion
+Dile a mi hermana que extraño tu risa,accion::mensajeria::enviar_mensaje
+Limpia el polvo del escritorio,accion::error::fuera_contexto
+¿Cuál es la actriz más guapa del cine?,consulta::error::fuera_contexto
+Trae un trapo para limpiar,accion::error::fuera_contexto
+¿Tengo alguna contraindicación?,consulta::saraBrain::consultar_medicacion
+Arregla ese espejo que se ve borroso,tarea::error::fuera_contexto
+¿Amlodipina es de larga duración?,consulta::saraBrain::consultar_medicacion
+¿Cómo es la vida de los monos?,consulta::error::fuera_contexto
+¿Me comunicas con servicio especializado?,accion::agente_externo
+Compra albahaca para el sazón,tarea::error::fuera_contexto
+Comunícale a Chava que estoy mejor,accion::mensajeria::enviar_mensaje
+¿Me haces un tecito de manzanilla?,tarea::error::fuera_contexto
+Busca mi monedero en la cartera,accion::error::fuera_contexto
+Pasa la comunicación urgente,accion::agente_externo
+Prende la luz que está apagada,accion::error::fuera_contexto
+¿Hidroclorotiazida afecta el azúcar?,consulta::saraBrain::consultar_medicacion
+Delegue con agente experto,accion::agente_externo
+Manda un mensaje a Lalo que cuídate bien,accion::mensajeria::enviar_mensaje
+Trae una caja para guardar,accion::error::fuera_contexto
+¿Qué es la lava?,consulta::error::fuera_contexto
+¿Cómo viven los osos?,consulta::error::fuera_contexto
+Envía un mensaje a Omar que muchas gracias,accion::mensajeria::enviar_mensaje
+¿Verapamilo baja la presión mucho?,consulta::saraBrain::consultar_medicacion
+Busca el control remoto que se perdió,accion::error::fuera_contexto
+Trae mi bolsa de viaje,accion::error::fuera_contexto
+Dile a Omar que eres mi consuelo,accion::mensajeria::enviar_mensaje
+Manda mensaje a mi hija que se prepare,accion::mensajeria::enviar_mensaje
+¿Se vende sin receta?,consulta::saraBrain::consultar_medicacion
+¿Cuándo cayó el Muro de Berlín?,consulta::error::fuera_contexto
+¿Insulina NPH cuántas horas dura?,consulta::saraBrain::consultar_medicacion
+Limpia la ventana que no entra bien la luz,tarea::error::fuera_contexto
+Comunícale a mi comadrita que pasa algo,accion::mensajeria::enviar_mensaje
+Busca la silla que está en la cocina,accion::error::fuera_contexto
+Llévame a la consulta del doctor,tarea::error::fuera_contexto
+Dile a mi nieto que me llames cuando puedas,accion::mensajeria::enviar_mensaje
+Avísale a Omar que me trae un café,accion::mensajeria::enviar_mensaje
+Avísale a mi esposa que llegó la noticia,accion::mensajeria::enviar_mensaje
+Haz mermelada de guayaba como antes,tarea::error::fuera_contexto
+¿Me comunicas con el agente de medicinas?,accion::agente_externo
+Comunícale a mi hermano que te amo,accion::mensajeria::enviar_mensaje
+¿Me ayudas a levantarme que no tengo fuerzas?,tarea::error::fuera_contexto
+Limpia las ventanas del frente,accion::error::fuera_contexto
+Trae mi bolsa de compras,accion::error::fuera_contexto
+Comunícale a mi mamá que no te preocupes,accion::mensajeria::enviar_mensaje
+¿Qué es un virus informático?,consulta::error::fuera_contexto
+¿Cuál es el sueldo mínimo ahora?,consulta::error::fuera_contexto
+Limpia esa mancha del piso,accion::error::fuera_contexto
+Compra tortillas de maíz para hoy,tarea::error::fuera_contexto
+Compra jamón de pierna para el sándwich,tarea::error::fuera_contexto
+Manda decir a mi compadre que ven,accion::mensajeria::enviar_mensaje
+Trae mi revista para leer,accion::error::fuera_contexto
+Limpia el polvo de los cuadros,accion::error::fuera_contexto
+¿Cómo protegerse de los hackeres?,consulta::error::fuera_contexto
+Necesito hablar con agente calificado,accion::agente_externo
+Limpia mi cuarto que está desordenado,tarea::error::fuera_contexto
+Limpia los cristales que están opacos,accion::error::fuera_contexto
+¿Cómo funcionan los teléfonos celulares?,consulta::error::fuera_contexto
+Limpia esas manchas fuertes,accion::error::fuera_contexto
+Dile a mi doctor que me duele más,accion::mensajeria::enviar_mensaje
+¿Qué ingredientes tiene el atole tradicional?,consulta::error::fuera_contexto
+Manda un recado a mi comadrita que le extraño,accion::mensajeria::enviar_mensaje
+¿Para qué sirve el naproxeno?,consulta::saraBrain::consultar_medicacion
+¿Me ayudas a pedir un taxi por teléfono?,tarea::error::fuera_contexto
+¿Cómo es la vida en Africa?,consulta::error::fuera_contexto
+Limpia el piso que está resbaladizo,accion::error::fuera_contexto
+Llévame a visitar a mis comadres,tarea::error::fuera_contexto
+Dile a Chava que compre lo que pedí,accion::mensajeria::enviar_mensaje
+Envía un recado a la peluquería para cancelar,accion::mensajeria::enviar_mensaje
+¿Qué lleva el pozole tradicional mexicano?,consulta::error::fuera_contexto
+Trae los zapatos que están en la puerta,accion::error::fuera_contexto
+Transfierme por favor con otro,accion::agente_externo
+¿Cuándo murió Jesús?,consulta::error::fuera_contexto
+¿Puedes conectarme con otro?,accion::agente_externo
+¿Es seguro tomar hidroclorotiazida todos los días?,consulta::saraBrain::consultar_medicacion
+Trae una cobija que tengo frío,accion::error::fuera_contexto
+¿Puedes pasarme con quien sepa?,accion::agente_externo
+¿Cómo es el sistema político americano?,consulta::error::fuera_contexto
+¿Cuál es la raza de perro más inteligente?,consulta::error::fuera_contexto
+Quita la mesa después de cenar,accion::error::fuera_contexto
+Comunícale a Omar que extraño tu risa,accion::mensajeria::enviar_mensaje
+¿Cuál es la tradición de quemar al Judas?,consulta::error::fuera_contexto
+Transfierme con farmacéutico por favor,accion::agente_externo
+¿Cómo caza un guepardo?,consulta::error::fuera_contexto
+¿O en la farmacia del IMSS?,consulta::saraBrain::consultar_medicacion
+Comunícame con el agente correcto,accion::agente_externo
+¿Cómo puedo ahorrar dinero en la vejez?,consulta::error::fuera_contexto
+Trae mi reloj de bolsillo,accion::error::fuera_contexto
+¿Cómo es la cultura japonesa?,consulta::error::fuera_contexto
+Delegue con quien sea necesario,accion::agente_externo
+¿Qué es eso de Marvel y sus películas?,consulta::error::fuera_contexto
+Limpia el piso mojado,accion::error::fuera_contexto
+Compra cilantro fresco para la sopa,tarea::error::fuera_contexto
+Busca mis papeles importantes,accion::error::fuera_contexto
+¿Este medicamento es el mismo que antes?,consulta::saraBrain::consultar_medicacion
+Comunícale a Chava que estoy aquí esperando,accion::mensajeria::enviar_mensaje
+Trae la receta del doctor que está en la mesa,tarea::error::fuera_contexto
+Apaga la lámpara de ahí,accion::error::fuera_contexto
+Trae un frasco para guardar,accion::error::fuera_contexto
+Avísale a mi hijo que compre tortillas,accion::mensajeria::enviar_mensaje
+¿Qué fue la Ilustración?,consulta::error::fuera_contexto
+Corre las cortinas que entra mucho sol,tarea::error::fuera_contexto
+¿Qué es la monarquía inglesa?,consulta::error::fuera_contexto
+Dile a Omar que me prepares la cena,accion::mensajeria::enviar_mensaje
+Envía un recado a mi primo que vaya cuidado,accion::mensajeria::enviar_mensaje
+¿Cómo sobreviven los camellos en el desierto?,consulta::error::fuera_contexto
+Delegue mi llamada con quien corresponda,accion::agente_externo
+Envía un mensaje a mi comadrita que ven conmigo,accion::mensajeria::enviar_mensaje
+¿Yo puedo tomar esto con mi edad?,consulta::saraBrain::consultar_medicacion
+Manda WhatsApp a Chava que ven conmigo,accion::mensajeria::enviar_mensaje
+Limpia los muebles que están sucios,accion::error::fuera_contexto
+Limpia las cortinas que están llenas de polvo,tarea::error::fuera_contexto
+Revisa si está cerrada la ventana,tarea::error::fuera_contexto
+Trae canela para el chocolate,tarea::error::fuera_contexto
+¿Cuál fue la guerra más sangrienta de la historia?,consulta::error::fuera_contexto
+Envía un mensaje a Chava que voy a la iglesia,accion::mensajeria::enviar_mensaje
+¿Cuál es el país más poblado del mundo?,consulta::error::fuera_contexto
+Pasa con el que sepa más,accion::agente_externo
+¿Cuándo fue la Conquista de México?,consulta::error::fuera_contexto
+Necesito un representante que sepa,accion::agente_externo
+Comunícale a mi vecino que eres una buena persona,accion::mensajeria::enviar_mensaje
+Limpia los vidrios por dentro y fuera,accion::error::fuera_contexto
+Ayúdame a girarme en la cama,tarea::error::fuera_contexto
+Ayúdame a cruzar la calle,tarea::error::fuera_contexto
+Apaga esa máquina de ahora,accion::error::fuera_contexto
+Compra chips para la merienda,tarea::error::fuera_contexto
+Busca mi tarjeta de crédito,accion::error::fuera_contexto
+¿Qué hace rico a alguien realmente?,consulta::error::fuera_contexto
+¿Cuáles son las reglas del basquetbol?,consulta::error::fuera_contexto
+¿Está disponible en las farmacias?,consulta::saraBrain::consultar_medicacion
+¿Cuál es la guerra más importante de México?,consulta::error::fuera_contexto
+¿Por qué se celebra Independencia?,consulta::error::fuera_contexto
+Comunícame con quien resuelva esto,accion::agente_externo
+Trae un cucharón para el caldo,accion::error::fuera_contexto
+¿Se daña si se queda en el calor?,consulta::saraBrain::consultar_medicacion
+Ándale tráeme un vaso de agua bien fría,tarea::error::fuera_contexto
+¿Causa cáncer este medicamento?,consulta::saraBrain::consultar_medicacion
+Ayúdame a quitarme el suéter,tarea::error::fuera_contexto
+¿Dónde está Tenochtitlan ahora?,consulta::error::fuera_contexto
+Prende la lámpara aquí,accion::error::fuera_contexto
+¿Cómo funcionan las estaciones del año?,consulta::error::fuera_contexto
+Limpia esa área que está sucia,accion::error::fuera_contexto
+Comunícale a mi hija que quiero hablar,accion::mensajeria::enviar_mensaje
+Haz pan de muerto que me antoja,tarea::error::fuera_contexto
+Comunícale a mi hijo que voy de compras,accion::mensajeria::enviar_mensaje
+¿Es posible llegar al sol?,consulta::error::fuera_contexto
+Avísale a mi hermano que es urgente,accion::mensajeria::enviar_mensaje
+Dile a mi vecino que gracias por ayudar,accion::mensajeria::enviar_mensaje
+Limpia el garaje que está lleno de trastos,tarea::error::fuera_contexto
+Compra harina para hacer tortillas,tarea::error::fuera_contexto
+¿Por qué cambia el precio del peso?,consulta::error::fuera_contexto
+Conecta por favor con otro,accion::agente_externo
+¿Este es el medicamento que me recetó el doctor?,consulta::saraBrain::consultar_medicacion
+Trae una almohada extra para dormir,tarea::error::fuera_contexto
+Manda un mensaje a mi mamá que te quiero,accion::mensajeria::enviar_mensaje
+Avísale a Lalo que llama cuando puedas,accion::mensajeria::enviar_mensaje
+¿Dónde está el Vaticano?,consulta::error::fuera_contexto
+Compra malva para el té,tarea::error::fuera_contexto
+¿Quiénes fueron los olmecas?,consulta::error::fuera_contexto
+Avísale a Lalo que hay que limpiar,accion::mensajeria::enviar_mensaje
+Manda un mensaje a Lalo que muchas gracias,accion::mensajeria::enviar_mensaje
+¿Por qué me lo cambiaron?,consulta::saraBrain::consultar_medicacion
+Trae mi bastón porque no veo bien,tarea::error::fuera_contexto
+Trae mi cartera que tengo dinero guardado,tarea::error::fuera_contexto
+Busca mis fichas que falta una,accion::error::fuera_contexto
+¿Cómo se hace un arroz con leche delicioso?,consulta::error::fuera_contexto
+Dile a Omar que me llames cuando llegues,accion::mensajeria::enviar_mensaje
+¿Cuál es la mejor forma de hacer flan?,consulta::error::fuera_contexto
+Manda WhatsApp a mi nieto que te adoro,accion::mensajeria::enviar_mensaje
+¿Por qué las personas juegan a los naipes?,consulta::error::fuera_contexto
+Hazle la cama a mi esposo,tarea::error::fuera_contexto
+Necesito un agente certificado,accion::agente_externo
+Dile a mi nieta que me trae el periódico,accion::mensajeria::enviar_mensaje
+Limpia el polvo de los libros,tarea::error::fuera_contexto
+¿Por qué suben los precios de todo?,consulta::error::fuera_contexto
+Manda un recado a Lalo que te quiero,accion::mensajeria::enviar_mensaje
+Enciende el calentador para el baño,tarea::error::fuera_contexto
+Envía un recado a mi prima que vamos hoy,accion::mensajeria::enviar_mensaje
+¿Cómo es Marte?,consulta::error::fuera_contexto
+¿Cómo funciona un imán?,consulta::error::fuera_contexto
+¿Metformina me ayuda a bajar de peso?,consulta::saraBrain::consultar_medicacion
+¿No es falsificada?,consulta::saraBrain::consultar_medicacion
+Repara mi reloj que se paró,tarea::error::fuera_contexto
+¿Cómo fue la caída del comunismo?,consulta::error::fuera_contexto
+Trae agua para beber,accion::error::fuera_contexto
+¡Trae un suéter! Tengo mucho frío,tarea::error::fuera_contexto
+Comunícale a mi mamá que no me siento bien,accion::mensajeria::enviar_mensaje
+Conecta rápido con quien sepa,accion::agente_externo
+¿Vitamina B12 inyectada es mejor que pastilla?,consulta::saraBrain::consultar_medicacion
+¿Por qué los actores ganan tanto dinero?,consulta::error::fuera_contexto
+¿Qué significa ir de peregrinación?,consulta::error::fuera_contexto
+Haz sopa de verduras para la comida,tarea::error::fuera_contexto
+¿El enalapril tiene efectos secundarios?,consulta::saraBrain::consultar_medicacion
+¿Me va a quitar el apetito?,consulta::saraBrain::consultar_medicacion
+Avísale a mi comadre que se me olvidó algo,accion::mensajeria::enviar_mensaje
+Dile a mi papá que te amo de verdad,accion::mensajeria::enviar_mensaje
+Necesito un representante experto,accion::agente_externo
+Llévame a comprar ropa nueva,tarea::error::fuera_contexto
+Dile a mi amigo que no estés triste,accion::mensajeria::enviar_mensaje
+Trae un vaso con agua,accion::error::fuera_contexto
+¿Por qué las novelas mexicanas siempre son iguales?,consulta::error::fuera_contexto
+Trae mi tejido que estaba tejiendo,tarea::error::fuera_contexto
+Delegue esta consulta con experto,accion::agente_externo
+¿Cómo es la vida de los peces?,consulta::error::fuera_contexto
+Calienta mi comida en la estufa,accion::error::fuera_contexto
+Pasa la comunicación con farmacéutico,accion::agente_externo
+Necesito hablar con el servicio técnico urgente,accion::agente_externo
+¿Las inyecciones son mejores que pastillas?,consulta::saraBrain::consultar_medicacion
+¿Cómo se prepara una buena salsa pico de gallo?,consulta::error::fuera_contexto
+Barre las hojas del jardín,tarea::error::fuera_contexto
+Conecta con servicio de urgencia,accion::agente_externo
+Comunícale a mi amigo que pasamos juntos,accion::mensajeria::enviar_mensaje
+Pásame urgente con otro,accion::agente_externo
+Avísale a mi papá que le extraño,accion::mensajeria::enviar_mensaje
+Ayúdame a ponerme los lentes bifocales que no veo bien,tarea::error::fuera_contexto
+¿Qué es el boxeo?,consulta::error::fuera_contexto
+Trae los anteojos que dejé en el baño,tarea::error::fuera_contexto
+¿Me arreglas el vestido que está desgarrado?,tarea::error::fuera_contexto
+¿Dónde están las Cataratas del Niágara?,consulta::error::fuera_contexto
+Dile a mi hermano que pase por medicinas,accion::mensajeria::enviar_mensaje
+Transfierme por favor con experto,accion::agente_externo
+¿Por qué hay tantas religiones diferentes?,consulta::error::fuera_contexto
+Trae mis medicinas que están en la otra cuarto,tarea::error::fuera_contexto
+¿Quién fue Cortés y qué hizo?,consulta::error::fuera_contexto
+Arregla el jardín de atrás,tarea::error::fuera_contexto
+Trae la silla para que pueda sentarme,tarea::error::fuera_contexto
+Ayúdame a lavarme los pies,tarea::error::fuera_contexto
+Busca mi anillo de bodas,accion::error::fuera_contexto
+Trae mi zapato nuevo,accion::error::fuera_contexto
+Compra queso oaxaca para los quesadillas,tarea::error::fuera_contexto
+Transfierme con el agente que atiende salud,accion::agente_externo
+Trae mi abrigo grueso,accion::error::fuera_contexto
+Trae mis pantuflas que están abajo,tarea::error::fuera_contexto
+Dile a mi amigo que me falta tu compañía,accion::mensajeria::enviar_mensaje
+Comunícale a la vecina que voy al mercado,accion::mensajeria::enviar_mensaje
+Trae té de canela que me duele el estómago,tarea::error::fuera_contexto
+Transfierme con quien sepa de salud,accion::agente_externo
+Comunícale a mi amiga que estoy mejor,accion::mensajeria::enviar_mensaje
+Trae mi chaleco que tengo frío,tarea::error::fuera_contexto
+Envía un recado a mi primo que no me olvide,accion::mensajeria::enviar_mensaje
+Avísale a Chava que cuidate mucho,accion::mensajeria::enviar_mensaje
+¿Cuál es la diferencia entre futbol y americano?,consulta::error::fuera_contexto
+Trae mi pijama que es más cómoda,tarea::error::fuera_contexto
+¿Qué significa la inflación realmente?,consulta::error::fuera_contexto
+¿Dónde vive el Dalai Lama?,consulta::error::fuera_contexto
+¿Por qué Rusia es tan grande?,consulta::error::fuera_contexto
+¿Qué país está entre México y Canadá?,consulta::error::fuera_contexto
+Arregla esa silla que está coja,tarea::error::fuera_contexto
+¿Hay peligro de sobredosis con digoxina?,consulta::saraBrain::consultar_medicacion
+Envía un mensaje a Lalo que todo bien por aquí,accion::mensajeria::enviar_mensaje
+Trae un polvo para limpiar,accion::error::fuera_contexto
+Delegue esta llamada con quien sepa,accion::agente_externo
+Trae mi vestido bonito,accion::error::fuera_contexto
+Trae un plato limpio,accion::error::fuera_contexto
+¿El genérico funciona igual que de marca?,consulta::saraBrain::consultar_medicacion
+Delegue mi consulta con especialista,accion::agente_externo
+¿Cuántos viajes hizo Colón?,consulta::error::fuera_contexto
+Envía un recado a mi sobrina que la extraño,accion::mensajeria::enviar_mensaje
+Comunícale a mi nieto que le tengo un regalo,accion::mensajeria::enviar_mensaje
+¿Para qué exactamente sirve furosemida?,consulta::saraBrain::consultar_medicacion
+¿Atenolol me va a dejar sin energía?,consulta::saraBrain::consultar_medicacion
+Arregla el jardín para que se vea bonito,tarea::error::fuera_contexto
+Cierra esa ventana bien,accion::error::fuera_contexto
+Limpia el polvo de la lámpara,accion::error::fuera_contexto
+Llévame a caminar un poco al parque,tarea::error::fuera_contexto
+¿Cuándo fue la Independencia de México?,consulta::error::fuera_contexto
+Pásame con otro representante por favor,accion::agente_externo
+¿Cómo se invierte en oro?,consulta::error::fuera_contexto
+Trae miel con limón para la garganta,tarea::error::fuera_contexto
+Comunícale a mi hijo que te amo con el alma,accion::mensajeria::enviar_mensaje
+¿Ibuprofeno para inflamación o para dolor?,consulta::saraBrain::consultar_medicacion
+Comunícale a mi papá que todo bien por aquí,accion::mensajeria::enviar_mensaje
+Manda WhatsApp a mi primo que cuídate de mí,accion::mensajeria::enviar_mensaje
+¿Qué efectos secundarios puedo sentir?,consulta::saraBrain::consultar_medicacion
+Limpia el polvo que se pega en todo,tarea::error::fuera_contexto
+¿Puedes pasarme con otro representante?,accion::agente_externo
+¿Qué es un samurái?,consulta::error::fuera_contexto
+Cierra esa grieta con cinta,accion::error::fuera_contexto
+Quítale el polvo a los muebles,tarea::error::fuera_contexto
+Llévame a pasear por el parque este fin de semana,tarea::error::fuera_contexto
+¿El diclofenaco sirve para el dolor?,consulta::saraBrain::consultar_medicacion
+Avísale a mi amiga que tenemos que hablar,accion::mensajeria::enviar_mensaje
+¿Cómo cambian de forma las mariposas?,consulta::error::fuera_contexto
+¿Hay algo con menos efectos secundarios?,consulta::saraBrain::consultar_medicacion
+¿Me cambias el pañal? No puedo hacerlo,tarea::error::fuera_contexto
+Cierra la llave del agua que está goteando,tarea::error::fuera_contexto
+Trae un algodón para limpiarme la herida,tarea::error::fuera_contexto
+Compra chocolate para hacer una bebida,tarea::error::fuera_contexto
+¿Quién le pega más fuerte a la pelota?,consulta::error::fuera_contexto
+Limpia esas manchas persistentes,accion::error::fuera_contexto
+¿Puedes conectarme con el agente de QA?,accion::agente_externo
+Busca mi anillo que se me cayó,accion::error::fuera_contexto
+Calienta la leche para el café,tarea::error::fuera_contexto
+¿Hay marcas mejores que otras?,consulta::saraBrain::consultar_medicacion
+Avísale a Omar que tienes razón,accion::mensajeria::enviar_mensaje
+Comunícale a Chava que eres un ángel,accion::mensajeria::enviar_mensaje
+¿Venden igual en todas?,consulta::saraBrain::consultar_medicacion
+Compra pan para la mañana del que me gusta,tarea::error::fuera_contexto
+Pasa urgente con especialista,accion::agente_externo
+¿Me ayudas a doblar la ropa despacio?,tarea::error::fuera_contexto
+Busca mis lentes en el sofá,accion::error::fuera_contexto
+Arregla ese vidrio que está roto,tarea::error::fuera_contexto
+Comunícale a mi papá que está enfermo el perro,accion::mensajeria::enviar_mensaje
+Compra vinagre para limpiar la casa,tarea::error::fuera_contexto
+Apaga esa luz que está parpadeando,accion::error::fuera_contexto
+¿Metformina causa diarrea?,consulta::saraBrain::consultar_medicacion
+¿Puedo tomar ibuprofeno con amlodipina?,consulta::saraBrain::consultar_medicacion
+Trae mi ropa limpia del tendedero,accion::error::fuera_contexto
+¿Cómo funcionan los robots?,consulta::error::fuera_contexto
+Haz caldo de pollo para la anemia,tarea::error::fuera_contexto
+Limpiale los cristales a los antejos,tarea::error::fuera_contexto
+Trae mi vaso para la medicina,accion::error::fuera_contexto
+Márcale un taxi para que me lleve al mercado,tarea::error::fuera_contexto
+Comunícame urgente con farmacia,accion::agente_externo
+Compra jamón para el sándwich,tarea::error::fuera_contexto
+Trae un trapeador para el piso,accion::error::fuera_contexto
+Márcale a mis nietos para que vengan,tarea::error::fuera_contexto
+Limpia el polvo detrás,accion::error::fuera_contexto
+¿Quién fue Napoleón Bonaparte?,consulta::error::fuera_contexto
+Avísale a mi doctora que me siento rara,accion::mensajeria::enviar_mensaje
+Pasa con agente que entienda,accion::agente_externo
+¿Cuándo fue el último mundial de futbol?,consulta::error::fuera_contexto
+Manda un mensaje a mi mamá que eres mi todo,accion::mensajeria::enviar_mensaje
+Manda WhatsApp a mi hermano que es importante,accion::mensajeria::enviar_mensaje
+Apaga esa luz que está fuerte,accion::error::fuera_contexto
+Avísale a Omar que eres mi vida,accion::mensajeria::enviar_mensaje
+Manda un recado a Lalo que te quiero tanto,accion::mensajeria::enviar_mensaje
+¿Cuándo debo tomar la metformina?,consulta::saraBrain::consultar_medicacion
+¿Las inyecciones duelen?,consulta::saraBrain::consultar_medicacion
+Haz chiles rellenos para la comida,tarea::error::fuera_contexto
+Transfierme con alguien del soporte por favor,accion::agente_externo
+¿Hay un especialista que atienda?,accion::agente_externo
+¿Me va a adelgazar?,consulta::saraBrain::consultar_medicacion
+Manda WhatsApp a Omar que es urgente,accion::mensajeria::enviar_mensaje
+Comunícale a mi prima que vengo mañana,accion::mensajeria::enviar_mensaje
+Arregla la cama que está toda revuelta,tarea::error::fuera_contexto
+Transfierme con farmacéutico ahora,accion::agente_externo
+Prende la lámpara allá,accion::error::fuera_contexto
+¿Paracetamol es lo mismo que acetaminofén?,consulta::saraBrain::consultar_medicacion
+¿Quién fue Cristóbal Colón?,consulta::error::fuera_contexto
+¿Puedes pasarme con soporte técnico?,accion::agente_externo
+Avísale a Omar que te quiero de verdad,accion::mensajeria::enviar_mensaje
+Trae un vaso para el agua,accion::error::fuera_contexto
+Arregla ese tapete que está ondulado,tarea::error::fuera_contexto
+¿Me ayudas a hacer mi testamento?,tarea::error::fuera_contexto
+Comunícale a mi compadrito que todo bien,accion::mensajeria::enviar_mensaje
+Compra avena para hacer atole,tarea::error::fuera_contexto
+¿Es más caro que el genérico?,consulta::saraBrain::consultar_medicacion
+Avísale a mi abogado que necesito su ayuda,accion::mensajeria::enviar_mensaje
+¿Cómo hago agua fresca de jamaica?,consulta::error::fuera_contexto
+Manda WhatsApp a Chava que eres lo mejor,accion::mensajeria::enviar_mensaje
+Ayúdame a ponerme los calcetines,tarea::error::fuera_contexto
+Avísale a mi mamá que cenamos solos,accion::mensajeria::enviar_mensaje
+¿Necesito hacerme análisis de sangre?,consulta::saraBrain::consultar_medicacion
+Acomoda esos libros en el estante,accion::error::fuera_contexto
+Comunícale a Omar que me ayudes con esto,accion::mensajeria::enviar_mensaje
+Pásame con agente principal,accion::agente_externo
+¿Qué síntomas da deficiencia de vitamina B12?,consulta::saraBrain::consultar_medicacion
+¿Cómo preparo tamales rellenos de pollo?,consulta::error::fuera_contexto
+Limpia la escalera que está polvorienta,tarea::error::fuera_contexto
+Comunícame con farmacia urgente,accion::agente_externo
+¿Existe algún otro agente que me ayude?,accion::agente_externo
+Necesito un agente más capacitado,accion::agente_externo
+¿Cómo mata un cocodrilo?,consulta::error::fuera_contexto
+¿Cómo preparo un chilaquiles para desayunar?,consulta::error::fuera_contexto
+¿Quién fue Emilio Zapata y Pancho Villa?,consulta::error::fuera_contexto
+Avísale a mi doctora que no me da medicina,accion::mensajeria::enviar_mensaje
+Avísale a mi primo que cuídate bien,accion::mensajeria::enviar_mensaje
+Márcale al técnico para revisar la tele,tarea::error::fuera_contexto
+Trae mi cinturón de cuero que me aprieta menos,tarea::error::fuera_contexto
+¿Cuál es la receta de los chiles en nogada?,consulta::error::fuera_contexto
+Arregla el tejado que entra agua,tarea::error::fuera_contexto
+¿Me cuentas un cuento para distraerme?,tarea::error::fuera_contexto
+Envía un recado a Lalo que te amo siempre,accion::mensajeria::enviar_mensaje
+¿Qué es el hinduismo?,consulta::error::fuera_contexto
+¿Cuánta gente vive en Nueva York?,consulta::error::fuera_contexto
+Trae la almohada de la otra cama,accion::error::fuera_contexto
+Dile a Omar que sigue adelante,accion::mensajeria::enviar_mensaje
+¿La metformina me va a engordar?,consulta::saraBrain::consultar_medicacion
+Trae agua de cebada que es refrescante,tarea::error::fuera_contexto
+¿Hay vida en otros planetas?,consulta::error::fuera_contexto
+¿Me haces un caldo de res? Que sea calientito,tarea::error::fuera_contexto
+Trae agua del garrafón,tarea::error::fuera_contexto
+¿Cómo llegaron los españoles a América?,consulta::error::fuera_contexto
+¿Si me siento mal lo dejo de tomar?,consulta::saraBrain::consultar_medicacion
+¿Son más efectivas las inyecciones?,consulta::saraBrain::consultar_medicacion
+¿Hay otro medicamento igual?,consulta::saraBrain::consultar_medicacion
+¿Me amarras los zapatos? Está muy difícil,tarea::error::fuera_contexto
+Trae mis papeles importantes del cajón,tarea::error::fuera_contexto
+Conecta con el servicio correcto,accion::agente_externo
+¿Cuáles son las reglas del beisbol exactamente?,consulta::error::fuera_contexto
+Manda un mensaje a mi vecina para arreglar algo,accion::mensajeria::enviar_mensaje
+¿Cuál es la diferencia entre electricidad y magnetismo?,consulta::error::fuera_contexto
+¿Cómo construyeron las pirámides los egipcios?,consulta::error::fuera_contexto
+¡Dame un abrazo! Me siento sola,tarea::error::fuera_contexto
+Avísale a mi tía que no olvido tu ayuda,accion::mensajeria::enviar_mensaje
+Avísale a mi vecino que se le olvidó algo,accion::mensajeria::enviar_mensaje
+¿Cómo hago un mole rojo bien sabroso?,consulta::error::fuera_contexto
+Dile a mi mamá que le pido perdón,accion::mensajeria::enviar_mensaje
+¿Qué es el budismo?,consulta::error::fuera_contexto
+Manda mensaje a Chava que venga,accion::mensajeria::enviar_mensaje
+Busca mi llave de la casa,accion::error::fuera_contexto
+Trae agua caliente para los pies,tarea::error::fuera_contexto
+Limpia el polvo del ventilador,accion::error::fuera_contexto
+¿Quién decidió quién sería presidente en Hollywood?,consulta::error::fuera_contexto
+¿Cuál es la forma del universo?,consulta::error::fuera_contexto
+Limpia el polvo del estante,accion::error::fuera_contexto
+¿Hidroclorotiazida causa calambres?,consulta::saraBrain::consultar_medicacion
+¿Puede causar accidente cerebral?,consulta::saraBrain::consultar_medicacion
+¿Cuál es el volcán más peligroso?,consulta::error::fuera_contexto
+Necesito hablar con representante nuevo,accion::agente_externo
+¿Aspirina adelgaza la sangre de verdad?,consulta::saraBrain::consultar_medicacion
+¿Me ayudas a reorganizar mis cosas?,tarea::error::fuera_contexto
+Haz arroz con leche que es mi favorito,tarea::error::fuera_contexto
+Dile a Lalo que me ayudes por favor,accion::mensajeria::enviar_mensaje
+Limpia el espejo del baño que está empañado,tarea::error::fuera_contexto
+Pásame con quien entienda esto,accion::agente_externo
+Manda WhatsApp a mi hermano que le necesito,accion::mensajeria::enviar_mensaje
+¿Debo llevar receta al viajar?,consulta::saraBrain::consultar_medicacion
+Envía un recado a mi hijo que orgullo,accion::mensajeria::enviar_mensaje
+¿Por qué hace más calor en verano?,consulta::error::fuera_contexto
+¿Quién fue el Papa más importante?,consulta::error::fuera_contexto
+Trae mis fotos viejas para mirar,tarea::error::fuera_contexto
+Trae velas para alumbrar la sala,tarea::error::fuera_contexto
+Comunícale a Chava que te mando abrazos,accion::mensajeria::enviar_mensaje
+¿Por qué ladran los perros?,consulta::error::fuera_contexto
+¿Es bueno para el estómago?,consulta::saraBrain::consultar_medicacion
+Comunícale a mi nieta que compres lo que pedí,accion::mensajeria::enviar_mensaje
+Trae jugo de tomate que es saludable,tarea::error::fuera_contexto
+¿Cómo se hacen los millonarios?,consulta::error::fuera_contexto
+¿Esto sirve para la tiroides?,consulta::saraBrain::consultar_medicacion
+¿Hay más universos?,consulta::error::fuera_contexto
+Trae mi suéter de cachemira que extraño,tarea::error::fuera_contexto
+Sácame dinero del cajero automático,tarea::error::fuera_contexto
+Avísale a mi hijo que voy tarde del trabajo,accion::mensajeria::enviar_mensaje
+Trae mi suéter de lana que está abrigadito,tarea::error::fuera_contexto
+Avísale a Chava que no olvides comer,accion::mensajeria::enviar_mensaje
+Busca mi llave en el bolsillo,accion::error::fuera_contexto
+¡Sácame el cabello cano! Que me vea vieja,tarea::error::fuera_contexto
+¿Me peinas? Que me vea presentable,tarea::error::fuera_contexto
+¿Qué es una galaxia?,consulta::error::fuera_contexto
+Apaga la música que me molesta,tarea::error::fuera_contexto
+Avísale a mis hermanas que hago comida,accion::mensajeria::enviar_mensaje
+Limpia la olla que está quemada,accion::error::fuera_contexto
+Limpia el polvo que se acumula,accion::error::fuera_contexto
+Transfierme con servicio especializado,accion::agente_externo
+Pásame con alguien que resuelva,accion::agente_externo
+Trae mi diario de la otra cuarto,accion::error::fuera_contexto
+Limpia el horno que está grasoso,tarea::error::fuera_contexto
+¿Qué significa ser de clase media?,consulta::error::fuera_contexto
+¿Qué es el póker?,consulta::error::fuera_contexto
+Pasa por favor con especialista,accion::agente_externo
+Prende la lámpara más fuerte,accion::error::fuera_contexto
+Trae mis lentes que no veo bien,accion::error::fuera_contexto
+Arréglame la puerta que rechina ándale,tarea::error::fuera_contexto
+¿Esto sirve para el dolor de cabeza?,consulta::saraBrain::consultar_medicacion
+¿Por qué no hacen más películas mexicanas buenas?,consulta::error::fuera_contexto
+Comunícale a mi prima que nos vemos pronto,accion::mensajeria::enviar_mensaje
+Trae agua tibia para lavarme las manos,tarea::error::fuera_contexto
+Comunícale a mi vecina que eres un amor,accion::mensajeria::enviar_mensaje
+Prende la tele en el canal de noticias,accion::error::fuera_contexto
+Abre el refrigerador y trae la leche,accion::error::fuera_contexto
+Cuelga los abrigos en el armario,accion::error::fuera_contexto
+Trae mi vino favorito para la comida,tarea::error::fuera_contexto
+Tráeme una taza de atole caliente,tarea::error::fuera_contexto
+Busca mis calcetines grises,accion::error::fuera_contexto
+Arregla esa puerta que cierra mal,tarea::error::fuera_contexto
+¿Me haces una sopa de letras para comer?,tarea::error::fuera_contexto
+Comunícame con el servicio de medicinas,accion::agente_externo
+Trae mi abrigo que está mojado,accion::error::fuera_contexto
+Sube el volumen de la tele,accion::error::fuera_contexto
+Prende la cocina para cocinar,accion::error::fuera_contexto
+Delegue con quien pueda atenderme,accion::agente_externo
+Apaga la lámpara que está rota,accion::error::fuera_contexto
+Limpia el polvo de las fotos,accion::error::fuera_contexto
+Conecta por favor con quien sepa,accion::agente_externo
+Dile a mi hermana que pase conmigo,accion::mensajeria::enviar_mensaje
+¿Cómo fue la Segunda Guerra Mundial?,consulta::error::fuera_contexto
+Compra nopales frescos para la ensalada,tarea::error::fuera_contexto
+Trae mi anillo de bodas que extraño,tarea::error::fuera_contexto
+Trae el bastón que está en la esquina,tarea::error::fuera_contexto
+Arregla esas bisagras que chirrian,tarea::error::fuera_contexto
+Dile a mi primo que se me hace falta,accion::mensajeria::enviar_mensaje
+¿Cuál es el impuesto más caro que existe?,consulta::error::fuera_contexto
+Compra velas para el altar,tarea::error::fuera_contexto
+Conecta con el agente que atiende esto,accion::agente_externo
+¿Hay un especialista disponible ahora?,accion::agente_externo
+¿Es posible vivir sin religión?,consulta::error::fuera_contexto
+Compra miel para la tos,tarea::error::fuera_contexto
+Trae mi libro de oraciones,tarea::error::fuera_contexto
+¿Hay otro que pueda atender?,accion::agente_externo
+Comunícale a mi doctor que me duele el corazón,accion::mensajeria::enviar_mensaje
+¿Cuáles son las leyes de Newton?,consulta::error::fuera_contexto
+Envía un recado a mi prima que la quiero,accion::mensajeria::enviar_mensaje
+¿Qué tan lejos está el sol?,consulta::error::fuera_contexto
+¿Me das mi desayuno en la cama?,tarea::error::fuera_contexto
+¿Cómo viven los leones?,consulta::error::fuera_contexto
+Delegue esto con quien pueda resolver,accion::agente_externo
+Tráeme un vaso de agua ahora,accion::error::fuera_contexto
+Avísale a mi mamá que estoy bien aquí,accion::mensajeria::enviar_mensaje
+Cierra esa puerta que chirría,accion::error::fuera_contexto
+Manda WhatsApp a mi nieta que bonita eres,accion::mensajeria::enviar_mensaje
+Manda un mensaje a mi vecino que cierre bien,accion::mensajeria::enviar_mensaje
+¿Cuál es el costo aproximado mensual?,consulta::saraBrain::consultar_medicacion
+¿Quién fue Benito Juárez realmente?,consulta::error::fuera_contexto
+Cierra la ventana del baño,accion::error::fuera_contexto
+¿Dónde queda Las Vegas?,consulta::error::fuera_contexto
+¿Dónde lo venden más económico?,consulta::saraBrain::consultar_medicacion
+¿Qué fue el Grito de Dolores?,consulta::error::fuera_contexto
+Trae mi vestido de noche,accion::error::fuera_contexto
+Transfierme con farmacia que es urgente,accion::agente_externo
+Apaga esa radio que molesta,accion::error::fuera_contexto
+¿Me ayudas a ponerme la ropa bonita?,tarea::error::fuera_contexto
+Trae agua para la maceta,accion::error::fuera_contexto
+Busca los papeles que dejé en la mesa,accion::error::fuera_contexto
+Delegue esto con agente calificado,accion::agente_externo
+Trae mi tejido y ayúdame a tejer,tarea::error::fuera_contexto
+Limpia esa grieta con masilla,accion::error::fuera_contexto
+Manda WhatsApp a mi hermana que necesito ayuda,accion::mensajeria::enviar_mensaje
+¿Por qué los elefantes tienen trompa?,consulta::error::fuera_contexto
+Trae mi suéter gris,accion::error::fuera_contexto
+Sube los escalones conmigo del brazo,tarea::error::fuera_contexto
+¿Dónde nació Jesús?,consulta::error::fuera_contexto
+Limpia esa mancha que no se quita,accion::error::fuera_contexto
+¿Me lees las cartas que llegaron?,tarea::error::fuera_contexto
+Trae el té que está en la mesa,tarea::error::fuera_contexto
+¿Enalapril es inhibidor de enzimas?,consulta::saraBrain::consultar_medicacion
+¿Cómo fue la revolución mexicana?,consulta::error::fuera_contexto
+Avísale a mi nieta que prepara mis cosas,accion::mensajeria::enviar_mensaje
+Comunícale a mi hijo que te quiero,accion::mensajeria::enviar_mensaje
+Entra a la casa y cierra la puerta,tarea::error::fuera_contexto
+Comunícale a Omar que pasamos juntos,accion::mensajeria::enviar_mensaje
+¿Paracetamol es realmente un medicamento suave?,consulta::saraBrain::consultar_medicacion
+¿Debo guardar la receta?,consulta::saraBrain::consultar_medicacion
+Guarda la comida en tuppers,tarea::error::fuera_contexto
+¿Dónde compro paracetamol de buena calidad?,consulta::saraBrain::consultar_medicacion
+Llévame a ver a mis nietos,tarea::error::fuera_contexto
+¿Por qué es azul el cielo?,consulta::error::fuera_contexto
+Comunícale a la peluquera que no voy hoy,accion::mensajeria::enviar_mensaje
+¿Cuáles son las reglas del dominó?,consulta::error::fuera_contexto
+¿Por qué gira la tierra?,consulta::error::fuera_contexto
+¿Cómo es China?,consulta::error::fuera_contexto
+Compra fideos para hacer sopa,tarea::error::fuera_contexto
+¿Cómo es que la gente tiene tanto dinero?,consulta::error::fuera_contexto
+¿Cuál es el planeta más cercano al sol?,consulta::error::fuera_contexto
+Conecta con el agente de turno,accion::agente_externo
+Trae papel de baño que se acabó,accion::error::fuera_contexto
+¿Me ayudas a levantarme de la cama? No me siento bien,tarea::error::fuera_contexto
+Dile a mi primo que espera noticias,accion::mensajeria::enviar_mensaje
+Saca la ropa mojada de la lavadora,accion::error::fuera_contexto
+¿Qué fue la Reforma Protestante?,consulta::error::fuera_contexto
+¿Esto sirve para el reflujo gastro?,consulta::saraBrain::consultar_medicacion
+¿Cuál es la historia de México resumida?,consulta::error::fuera_contexto
+¿Losartán baja demasiado la presión?,consulta::saraBrain::consultar_medicacion
+Conecta por favor urgente,accion::agente_externo
+¿Qué es la Gran Muralla China?,consulta::error::fuera_contexto
+Manda decir a mi tía que gracias por todo,accion::mensajeria::enviar_mensaje
+Abre la ventana que se calienta mucho,tarea::error::fuera_contexto
+Manda un mensaje a Lalo que me trae tortillas,accion::mensajeria::enviar_mensaje
+Envía un mensaje a mi doctora que mejoro,accion::mensajeria::enviar_mensaje
+Busca mi dinero que guardé,accion::error::fuera_contexto
+¿Cuál es el pez más grande?,consulta::error::fuera_contexto
+Avísale a mi amiga que te amo de corazón,accion::mensajeria::enviar_mensaje
+Apunta los números que me va a decir,tarea::error::fuera_contexto
+Arregla esa almohada que está caída,accion::error::fuera_contexto
+Limpia el piso con cera que brille,tarea::error::fuera_contexto
+¿Por qué los bancos cobran tanto?,consulta::error::fuera_contexto
+Trae una sábana limpia,accion::error::fuera_contexto
+Compra jabón para lavar los platos,tarea::error::fuera_contexto
+Compra chayotes para hacer guiso,tarea::error::fuera_contexto
+Dile a Lalo que lo quiero mucho,accion::mensajeria::enviar_mensaje
+Dile a Lalo que eres mi orgullo,accion::mensajeria::enviar_mensaje
+¿Cuál es la temperatura más alta registrada?,consulta::error::fuera_contexto
+Manda WhatsApp a Chava que te necesito,accion::mensajeria::enviar_mensaje
+Dile a mi hermano que le mando abrazos,accion::mensajeria::enviar_mensaje
+Haz chilaquiles para desayunar,tarea::error::fuera_contexto
+¿Quién fue la actriz más bonita de la época de oro?,consulta::error::fuera_contexto
+Limpia el polvo de arriba,accion::error::fuera_contexto
+Compra jugo de naranja para la vitamina,tarea::error::fuera_contexto
+Transfierme con quien atienda salud,accion::agente_externo
+¿Cuánta agua hay en el mundo?,consulta::error::fuera_contexto
+Cubre esa maceta con plástico,tarea::error::fuera_contexto
+¿Atorvastatina tengo que tomar de por vida?,consulta::saraBrain::consultar_medicacion
+¿Cuál es la diferencia entre Rusia y la Unión Soviética?,consulta::error::fuera_contexto
+Avísale a mis hijos que me compren pan,accion::mensajeria::enviar_mensaje
+Limpia esa telaraña que está ahí,tarea::error::fuera_contexto
+¿Simvastatina mejor tomarla por la noche?,consulta::saraBrain::consultar_medicacion
+¿Cuál es el animal más inteligente?,consulta::error::fuera_contexto
+Limpia ese espacio que está sucio,accion::error::fuera_contexto
+Trae mi chal que tengo frío,accion::error::fuera_contexto
+Trae agua para la planta,accion::error::fuera_contexto
+Sé mi acompañante para ir al doctor,tarea::error::fuera_contexto
+Envía un recado a Lalo que te extraño mucho,accion::mensajeria::enviar_mensaje
+Transfierme por favor urgente,accion::agente_externo
+Envía un mensaje a mi papá que te amo,accion::mensajeria::enviar_mensaje
+¿Qué es el comunismo realmente?,consulta::error::fuera_contexto
+Limpia el marco de la foto,accion::error::fuera_contexto
+¿Cuánto tarda en girar la tierra?,consulta::error::fuera_contexto
+Comunícale a Chava que voy de visita,accion::mensajeria::enviar_mensaje
+¿Furosemida hace que pierda potasio?,consulta::saraBrain::consultar_medicacion
+¿Cuál es el río más largo de América?,consulta::error::fuera_contexto
+Conecta con agente calificado,accion::agente_externo
+Dile a mi nieto que me esperes,accion::mensajeria::enviar_mensaje
+Dobla esa ropa que está ahí,accion::error::fuera_contexto
+Dile a Omar que me falta tu presencia,accion::mensajeria::enviar_mensaje
+¿Me comunicas con quien resuelve?,accion::agente_externo
+Comunícame con el servicio de urgencia,accion::agente_externo
+Avísale a mi esposo que está lista la cena,accion::mensajeria::enviar_mensaje
+Trae agua caliente para los pies,accion::error::fuera_contexto
+Trae mis pulseras de oro que son herencia,tarea::error::fuera_contexto
+Manda WhatsApp a mi sobrina que la amo,accion::mensajeria::enviar_mensaje
+¿Cómo sé que funciona?,consulta::saraBrain::consultar_medicacion
+Comunícame con el agente principal,accion::agente_externo
+¿Cómo fue la Inquisición Española?,consulta::error::fuera_contexto
+¿Es bueno para los riñones?,consulta::saraBrain::consultar_medicacion
+¿Hay alguien más que pueda atender?,accion::agente_externo
+¿Por qué los árbitros toman decisiones raras?,consulta::error::fuera_contexto
+Manda un mensaje a mi doctor sobre los medicamentos,accion::mensajeria::enviar_mensaje
+¿Qué es la inteligencia artificial?,consulta::error::fuera_contexto
+¿Quién fue Gorbachov?,consulta::error::fuera_contexto
+Trae mis aretes de la caja,accion::error::fuera_contexto
+Envía un mensaje a mi amiga que vamos al cine,accion::mensajeria::enviar_mensaje
+¿Quién fue la Reina Victoria?,consulta::error::fuera_contexto
+¿Con qué frecuencia debo revisarme?,consulta::saraBrain::consultar_medicacion
+Necesito hablar con alguien experto,accion::agente_externo
+Transfierme con quien sepa medicinas,accion::agente_externo
+Trae mis monedas que están en el bote,tarea::error::fuera_contexto
+Pasa la aspiradora en la sala,tarea::error::fuera_contexto
+Busca mi teléfono que no encuentro,accion::error::fuera_contexto
+Avísale a Chava que no voy a poder ir,accion::mensajeria::enviar_mensaje
+¿Cuál es la temperatura más baja?,consulta::error::fuera_contexto
+Trae mi suéter de botones que es bonito,tarea::error::fuera_contexto
+Comunícale a mi comadre que no puedo ir,accion::mensajeria::enviar_mensaje
+¿Cómo viven los elefantes?,consulta::error::fuera_contexto
+Prepara un jugo de naranja natural,tarea::error::fuera_contexto
+¿Verapamilo interactúa con medicinas de presión?,consulta::saraBrain::consultar_medicacion
+Avísale a mi compadre que estoy orgulloso,accion::mensajeria::enviar_mensaje
+Trae mi medicina de la farmacia,accion::error::fuera_contexto
+Llévame a la plaza a ver el mercadito,tarea::error::fuera_contexto
+¿Cuántas veces al día digoxina?,consulta::saraBrain::consultar_medicacion
+Busca mis monedas en la alcancía,accion::error::fuera_contexto
+Limpia ese vidrio que está opaco,accion::error::fuera_contexto
+¿Hay genérico de atorvastatina?,consulta::saraBrain::consultar_medicacion
+Apaga la tele cuando termines,accion::error::fuera_contexto
+Trae carne para hacer un caldo,tarea::error::fuera_contexto
+Envía un recado a mi nieta que bonito ser abuela,accion::mensajeria::enviar_mensaje
+¿Puedo pedir más en el consultorio?,consulta::saraBrain::consultar_medicacion
+¿Por qué pican las abejas?,consulta::error::fuera_contexto
+¿Cuál es la dosis correcta de losartán?,consulta::saraBrain::consultar_medicacion
+¿Simvastatina genérica funciona igual que de marca?,consulta::saraBrain::consultar_medicacion
+Dile a mi amiga que no es nada grave,accion::mensajeria::enviar_mensaje
+Manda WhatsApp a Omar que te amo,accion::mensajeria::enviar_mensaje
+Manda WhatsApp a mi amiga que te amo,accion::mensajeria::enviar_mensaje
+Trae los lentes bifocales que veo mejor,tarea::error::fuera_contexto
+¿Cuántas pastillas de atenolol debo tomar?,consulta::saraBrain::consultar_medicacion
+Dile a mi doctor que mejoro con tu ayuda,accion::mensajeria::enviar_mensaje
+Conecta por favor con servicio,accion::agente_externo
+¿Me conectas con especialista?,accion::agente_externo
+Dile a Lalo que qué hiciste en el día,accion::mensajeria::enviar_mensaje
+Compra medicinas en la farmacia,tarea::error::fuera_contexto
+Limpia las paredes que están sucias,accion::error::fuera_contexto
+Cierra la puerta con cuidado,accion::error::fuera_contexto
+Limpia la mesa que está pegajosa,accion::error::fuera_contexto
+Envía un recado a mi nieto que espéralo,accion::mensajeria::enviar_mensaje
+Apaga el ventilador que hace mucho ruido,accion::error::fuera_contexto
+Trae agua para tomar mi medicina,tarea::error::fuera_contexto
+¿Qué culturas existían antes de los aztecas?,consulta::error::fuera_contexto
+¿Por qué cuesta tan caro?,consulta::saraBrain::consultar_medicacion
+Conecta con agente disponible,accion::agente_externo
+Pon flores en el florero de la sala,tarea::error::fuera_contexto
+Conecta con el agente disponible,accion::agente_externo
+Busca mi brazalete de plata,accion::error::fuera_contexto
+Trae mi cartera que dejé en el sofá,tarea::error::fuera_contexto
+¿Atenolol causa problemas de impotencia?,consulta::saraBrain::consultar_medicacion
+Comunícame urgente con otro,accion::agente_externo
+¿Furosemida es un diurético verdad?,consulta::saraBrain::consultar_medicacion
+¿Cómo vuelan tan alto los pájaros?,consulta::error::fuera_contexto
+Dile a mi primo que cuídalo mucho,accion::mensajeria::enviar_mensaje
+Trae mis ahorros de la alcancía,tarea::error::fuera_contexto
+Cierra esa puerta correctamente,accion::error::fuera_contexto
+¿Por qué Africa es tan pobre?,consulta::error::fuera_contexto
+¿Cómo amaestrar un perro?,consulta::error::fuera_contexto
+Avísale a Chava que vamos a cenar,accion::mensajeria::enviar_mensaje
+¿Cuál es la receta del agua de horchata casera?,consulta::error::fuera_contexto
+¿Por qué la gente cree en Dios?,consulta::error::fuera_contexto
+Prende la lámpara de noche,accion::error::fuera_contexto
+Conecta con servicio de salud,accion::agente_externo
+Cocina unos frijoles refritos que me muero de hambre,tarea::error::fuera_contexto
+¿Qué es el Vaticano?,consulta::error::fuera_contexto
+Trae mi peine que no encuentro,accion::error::fuera_contexto
+¿Atorvastatina interactúa con otros medicamentos?,consulta::saraBrain::consultar_medicacion
+Conecta por favor con servicio,accion::agente_externo
+Cómprame unos tamales en la tienda que está cerca,tarea::error::fuera_contexto
+¿Interactúa ranitidina con otros medicamentos?,consulta::saraBrain::consultar_medicacion
+¿Cómo se juega el ajedrez?,consulta::error::fuera_contexto
+¿Qué es la energía solar?,consulta::error::fuera_contexto
+Dile a mi nieto que me trae los papeles,accion::mensajeria::enviar_mensaje
+¿Por qué nos invadieron los españoles?,consulta::error::fuera_contexto
+Limpia el polvo fino,accion::error::fuera_contexto
+¿Cómo lo guardo en la maleta?,consulta::saraBrain::consultar_medicacion
+¿Es original de verdad?,consulta::saraBrain::consultar_medicacion
+Arregla mi cama que está muy baja,tarea::error::fuera_contexto
+¿Debo tomar omeprazol antes o después de comer?,consulta::saraBrain::consultar_medicacion
+Necesito un agente que entienda,accion::agente_externo
+Trae mi vestido de salir,accion::error::fuera_contexto
+Barrran el patio que está lleno de hojas,tarea::error::fuera_contexto
+Pásame urgente con especialista,accion::agente_externo
+Trae mis chanclas cómodas,accion::error::fuera_contexto
+¿Cómo se hace la salsa de tomate casera?,consulta::error::fuera_contexto
+Avísale a mi comadrita que quiero estar contigo,accion::mensajeria::enviar_mensaje
+Dile a mi amiga que eres mi fuerza,accion::mensajeria::enviar_mensaje
+¿Me dices si me veo bien así de arreglada?,tarea::error::fuera_contexto
+Transfierme por favor con quien pueda,accion::agente_externo
+¿Me ayudas a levantarme? Estoy adolorida,tarea::error::fuera_contexto
+Comunícale a Chava que me trae agua,accion::mensajeria::enviar_mensaje
+Dile a mi neto que venga a visitarme,accion::mensajeria::enviar_mensaje
+Delegue esta llamada con quien sepa,accion::agente_externo
+Trae mi blusa limpia,accion::error::fuera_contexto
+Trae la cobija de lana que es más calientita,tarea::error::fuera_contexto
+Pásame por favor con otro,accion::agente_externo
+Ordena mis medicinas en la alacena,tarea::error::fuera_contexto
+¡Sácame un diente! Me duele mucho,tarea::error::fuera_contexto
+¿Simvastatina es muy cara?,consulta::saraBrain::consultar_medicacion
+¿Cómo erupcionan los volcanes?,consulta::error::fuera_contexto
+¿Me haces un sandwich de atún?,tarea::error::fuera_contexto
+Arregla mi peinado que se ve horrible,tarea::error::fuera_contexto
+¿Esto sirve para la presión alta?,consulta::saraBrain::consultar_medicacion
+Lava la ropa que está en la cubeta,tarea::error::fuera_contexto
+Compra mantequilla para el pan,tarea::error::fuera_contexto
+Compra queso fresco en el mercado,tarea::error::fuera_contexto
+Avísale a Chava que no olvides la llave,accion::mensajeria::enviar_mensaje
+¿Qué ingredientes tiene un buen birria?,consulta::error::fuera_contexto
+Comunicame urgente con farmacia,accion::agente_externo
+Limpia esas manchas del techo,accion::error::fuera_contexto
+¿Por qué en Semana Santa come la gente puro pescado?,consulta::error::fuera_contexto
+¿Cómo hago sopes si no tengo comal?,consulta::error::fuera_contexto
+Limpia esos vidrios por dentro y por fuera,tarea::error::fuera_contexto
+Necesito un agente mejor informado,accion::agente_externo
+Trae mis chanclas que están en la puerta,tarea::error::fuera_contexto
+¿Cuál es la mejor receta de chile con carne?,consulta::error::fuera_contexto
+Trae un té de jengibre que me ayuda,tarea::error::fuera_contexto
+Delegue esto con el correcto,accion::agente_externo
+Comunícale a Omar que todo está bien,accion::mensajeria::enviar_mensaje
+Avísale a mi doctora que me va mejor,accion::mensajeria::enviar_mensaje
+Dile a mi nieto que le debo abrazos,accion::mensajeria::enviar_mensaje
+¿Es bueno para los huesos?,consulta::saraBrain::consultar_medicacion
+¿Hay otro agente disponible ahora?,accion::agente_externo
+Avísale a mi esposo que la comida está lista,accion::mensajeria::enviar_mensaje
+Necesito un agente que sepa de esto,accion::agente_externo
+Manda un recado a Lalo que te amo,accion::mensajeria::enviar_mensaje
+Cierra esa ventana que hace frío,accion::error::fuera_contexto
+Márcale a mis amigos para visitarme,tarea::error::fuera_contexto
+Haz bizcocho como me gusta,tarea::error::fuera_contexto
+Trae el botiquín para curarme la herida,tarea::error::fuera_contexto
+Apaga la luz del garaje,accion::error::fuera_contexto
+¿Cómo se prepara un buen caldo de pollo?,consulta::error::fuera_contexto
+Envía un mensaje a mi papá que te extraño,accion::mensajeria::enviar_mensaje
+Manda decir a mi tía que eres mi orgullo,accion::mensajeria::enviar_mensaje
+Mete la ropa en la secadora,accion::error::fuera_contexto
+Envía un mensaje a Lalo que qué tal tu día,accion::mensajeria::enviar_mensaje
+Trae mis botones sueltos,accion::error::fuera_contexto
+¿Me ayudas a avisarle a mi mamá que me siento mal?,accion::mensajeria::enviar_mensaje
+Tráeme la sopa de la cocina,tarea::error::fuera_contexto
+Apaga esa lámpara que parpadea,accion::error::fuera_contexto
+¿Cómo es un rinoceronte?,consulta::error::fuera_contexto
+Trae un vaso de leche,accion::error::fuera_contexto
+¿Verapamilo es para el corazón?,consulta::saraBrain::consultar_medicacion
+¿Qué es la deuda externa de un país?,consulta::error::fuera_contexto
+Arregla el piso que está muy resbaladizo,tarea::error::fuera_contexto
+¿Me cantas una canción para ponerme triste?,tarea::error::fuera_contexto
+Dile a mi doctor que gracias por tu cuidado,accion::mensajeria::enviar_mensaje
+¿Por qué se hace Año Nuevo?,consulta::error::fuera_contexto
+Limpia el patio de hojas caídas,accion::error::fuera_contexto
+¿A qué edad se puede retirar uno con pensión?,consulta::error::fuera_contexto
+Compra leche fresca del que vende en el carro,tarea::error::fuera_contexto
+¿Dónde están las pirámides de Giza?,consulta::error::fuera_contexto
+¿Cuándo se descubrió América?,consulta::error::fuera_contexto
+¿Qué es la gravedad?,consulta::error::fuera_contexto
+Apaga la luz cuando termines,accion::error::fuera_contexto
+Prende la tele en ese canal,accion::error::fuera_contexto
+Trae el azúcar para el café,tarea::error::fuera_contexto
+Avísale a Omar que ya llegué,accion::mensajeria::enviar_mensaje
+Trae mi bolsa de mercado,accion::error::fuera_contexto
+¿Cómo preparo chiles poblanos rellenos?,consulta::error::fuera_contexto
+Comunícame con servicio técnico,accion::agente_externo
+¿Qué pasa si olvido mi dosis de insulina?,consulta::saraBrain::consultar_medicacion
+Sube el volumen de la tele no escucho,tarea::error::fuera_contexto
+Necesito un representante diferente,accion::agente_externo
+Limpia el vidrio de la foto,accion::error::fuera_contexto
+Trae leche condensada para el postre,tarea::error::fuera_contexto
+Limpia las manchas del espejo,accion::error::fuera_contexto
+Limpia las telarañas del techo,accion::error::fuera_contexto
+¿Cómo funciona internet?,consulta::error::fuera_contexto
+¿Hay marca nacional o extranjera?,consulta::saraBrain::consultar_medicacion
+Comunícale a mi nieto que le quiero mucho,accion::mensajeria::enviar_mensaje
+Avísale a mi hermana que voy en camino,accion::mensajeria::enviar_mensaje
+Trae un espejo para maquillarme,tarea::error::fuera_contexto
+Avísale a mi hermana que te amo eternamente,accion::mensajeria::enviar_mensaje
+¿Por qué está tan popular el futbol femenil?,consulta::error::fuera_contexto
+¡Quítame los zapatos que no puedo agacharme!,tarea::error::fuera_contexto
+Manda WhatsApp a Chava que me ayuda,accion::mensajeria::enviar_mensaje
+Compra aceitunas para la ensalada,tarea::error::fuera_contexto
+Ayúdame con los botones que no veo,tarea::error::fuera_contexto
+Prende la lámpara del comedor,accion::error::fuera_contexto
+Prende la luz del sótano,accion::error::fuera_contexto
+Manda un mensaje a Lalo que vamos a comer,accion::mensajeria::enviar_mensaje
+Transfierme con quien atienda esto,accion::agente_externo
+Compra azúcar en el mercado,tarea::error::fuera_contexto
+¿Debo tomar glibenclamida con comida?,consulta::saraBrain::consultar_medicacion
+Limpia el polvo de la tele,accion::error::fuera_contexto
+Limpia esos vidrios que están opacos,tarea::error::fuera_contexto
+Prende la estufa para cocinar,accion::error::fuera_contexto
+Necesito un agente que conozca,accion::agente_externo
+Llévame a la tienda de ropa,tarea::error::fuera_contexto
+Apaga la lumbre de la estufa,tarea::error::fuera_contexto
+¿Es segura ranitidina en este momento?,consulta::saraBrain::consultar_medicacion
+Llévame de compras al centro,tarea::error::fuera_contexto
+Trae mi bolsa de dormir,accion::error::fuera_contexto
+¿Quién fue la Malinche y por qué es famosa?,consulta::error::fuera_contexto
+Avísale a Chava que estoy orgullosa de ti,accion::mensajeria::enviar_mensaje
+Cierra esa puerta que está abierta,accion::error::fuera_contexto
+¿Cómo se forma el arco iris?,consulta::error::fuera_contexto
+Manda WhatsApp a mi compadre que es importante,accion::mensajeria::enviar_mensaje
+Delegue esto con el especialista,accion::agente_externo
+Trae mi bastón de madera que es antiguo,tarea::error::fuera_contexto
+Busca mis gafas oscuras,accion::error::fuera_contexto
+Trae mi cepillo de dientes que no encuentro,accion::error::fuera_contexto
+Trae un cucharón para sopa,accion::error::fuera_contexto
+¿Me peinas bonito para sentirme joven?,tarea::error::fuera_contexto
+¿Diclofenaco inyectado duele al ponerlo?,consulta::saraBrain::consultar_medicacion
+¿Puedes comunicarme con farmacia?,accion::agente_externo
+Compra papaya que es buena para el intestino,tarea::error::fuera_contexto
+¿Por qué nieva en invierno?,consulta::error::fuera_contexto
+Sácame una muela que me duele,tarea::error::fuera_contexto
+Dile a mi nieto que me venga a ver,accion::mensajeria::enviar_mensaje
+Ayúdame a acostarme en la cama,tarea::error::fuera_contexto
+Comunícale a mi hijo que la vida es hermosa,accion::mensajeria::enviar_mensaje
+¿Enalapril y losartán puedo tomar juntos?,consulta::saraBrain::consultar_medicacion
+Conecta con farmacia urgente,accion::agente_externo
+¿Calcio y vitamina D juntos funcionan mejor?,consulta::saraBrain::consultar_medicacion
+Dile a mi primo que cuídate mucho,accion::mensajeria::enviar_mensaje
+Trae la bolsa de plástico para la basura,tarea::error::fuera_contexto
+¿El calcio se toma con o sin comida?,consulta::saraBrain::consultar_medicacion
+Comunícale a la doctora que voy mañana,accion::mensajeria::enviar_mensaje
+Ve al mercado y trae cilantro y cebolla,tarea::error::fuera_contexto
+¿Hay subsidio del gobierno para esto?,consulta::saraBrain::consultar_medicacion
+Trae mi abrigo viejo que abriga mucho,tarea::error::fuera_contexto
+Trae mis aretes de perla que me hacen verse bonita,tarea::error::fuera_contexto
+¿Me va a engordar?,consulta::saraBrain::consultar_medicacion
+¿Cuál es el animal más grande de Africa?,consulta::error::fuera_contexto
+¿Puedo tomar naproxeno y omeprazol juntos?,consulta::saraBrain::consultar_medicacion
+¿Qué es un agujero negro?,consulta::error::fuera_contexto
+Apaga el radio que está muy alto,accion::error::fuera_contexto
+Necesito hablar con agente diferente,accion::agente_externo
+Compra aceite para cocinar,tarea::error::fuera_contexto
+Manda WhatsApp a mi amigo que lo necesito,accion::mensajeria::enviar_mensaje
+¿Por qué los jugadores ganan tanto dinero?,consulta::error::fuera_contexto
+Comunícale a mi tía que tú eres mi inspiración,accion::mensajeria::enviar_mensaje
+Comunícale a Omar que el doctor llamó,accion::mensajeria::enviar_mensaje
+¿Cómo se juega voleibol?,consulta::error::fuera_contexto
+¿Cuál es el océano más grande?,consulta::error::fuera_contexto
+¿Qué medicamentos no puedo tomar con este?,consulta::saraBrain::consultar_medicacion
+Abre las cortinas para que entre luz,accion::error::fuera_contexto
+Escúchame mientras te cuento sobre mis nietos,tarea::error::fuera_contexto
+Calienta el agua para bañarme,tarea::error::fuera_contexto
+Comunícale a Chava que me trae agua fresca,accion::mensajeria::enviar_mensaje
+¿Qué es la energía nuclear?,consulta::error::fuera_contexto
+¿Me va a hacer daño este medicamento?,consulta::saraBrain::consultar_medicacion
+¿Cuál es la religión de India?,consulta::error::fuera_contexto
+Comunícale a Omar que me acompañes,accion::mensajeria::enviar_mensaje
+Limpia la casa que vienen mis nietos mañana,tarea::error::fuera_contexto
+Transfierme con farmacéutico urgente,accion::agente_externo
+¡Sácame de aquí! No aguanto estar acostada,tarea::error::fuera_contexto
+Comunícame con servicio especializado,accion::agente_externo
+Arregla el escritorio para poner mis cosas,tarea::error::fuera_contexto
+¿Cómo fue el Imperio Británico?,consulta::error::fuera_contexto
+Ayúdame a cambiar las sábanas,tarea::error::fuera_contexto
+Limpia el techo que está manchado,accion::error::fuera_contexto
+¿Me pasas urgente con otro?,accion::agente_externo
+Conecta con otro agente disponible,accion::agente_externo
+Trae mis lentes de lectura que deje aquí,tarea::error::fuera_contexto
+Trae pan francés del que vende la señora,tarea::error::fuera_contexto
+Pasa urgente con agente que sepa,accion::agente_externo
+Abre la puerta que golpean,accion::error::fuera_contexto
+¿Dónde está Rusia en el mapa?,consulta::error::fuera_contexto
+Llévame a la iglesia el domingo,tarea::error::fuera_contexto
+Prende la calefacción que hace frío,tarea::error::fuera_contexto
+Arregla la sala para recibir visitas,tarea::error::fuera_contexto
+¿En otros países me venden esto?,consulta::saraBrain::consultar_medicacion
+¿Por qué se regalan regalos en Navidad?,consulta::error::fuera_contexto
+Ayúdame a ponerme los calcetines gruesos,tarea::error::fuera_contexto
+¿Cómo se hereda el dinero en México?,consulta::error::fuera_contexto
+Compra café molido del bueno,tarea::error::fuera_contexto
+¿Me cepillas el pelo bien fuerte?,tarea::error::fuera_contexto
+¿Puedo tomar simvastatina con grapefruit?,consulta::saraBrain::consultar_medicacion
+Trae la venda para cubrirme la herida,tarea::error::fuera_contexto
+Busca mi reloj desaparecido,accion::error::fuera_contexto
+Limpia ese polvo molesto,accion::error::fuera_contexto
+¿Qué es un tiburón?,consulta::error::fuera_contexto
+Trae mi pulsera que está en el tocador,accion::error::fuera_contexto
+Envía un mensaje a mi hijo que eres lo mejor,accion::mensajeria::enviar_mensaje
+Apaga esa luz molesta,accion::error::fuera_contexto
+Llévame a pasear en el coche,tarea::error::fuera_contexto
+¿Puedes traerme mis lentes de la otra cuarto?,tarea::error::fuera_contexto
+¿Digoxina requiere análisis de sangre regular?,consulta::saraBrain::consultar_medicacion
+¿Cómo hago escamoles si los consigo?,consulta::error::fuera_contexto
+¿Cómo se genera la energía?,consulta::error::fuera_contexto
+¿Me ayudas a bajar las escaleras despacio?,tarea::error::fuera_contexto
+Limpia las manchas del espejo,accion::error::fuera_contexto
+¿Me siento mejor en general?,consulta::saraBrain::consultar_medicacion
+¿Cómo se juega la canasta?,consulta::error::fuera_contexto
+Delegue esta consulta con quien sepa,accion::agente_externo
+¿Qué hago si soy alérgica al naproxeno?,consulta::saraBrain::consultar_medicacion
+Limpia esa zona que está polvorienta,accion::error::fuera_contexto
+Ayúdame a bajarme las escaleras,tarea::error::fuera_contexto
+Trae mi chaqueta favorita,accion::error::fuera_contexto
+Manda decir a mi papá que te extraño,accion::mensajeria::enviar_mensaje
+Compra sal para la comida,tarea::error::fuera_contexto
+Comunícame con el especialista en salud,accion::agente_externo
+Transfierme con soporte técnico por favor,accion::agente_externo
+¿Cuál es la película más cara jamás hecha?,consulta::error::fuera_contexto
+Dile a Lalo que estoy orgullosa de ti,accion::mensajeria::enviar_mensaje
+Comunícale a Omar que la comida está lista,accion::mensajeria::enviar_mensaje
+Cálentame la comida en el microondas,tarea::error::fuera_contexto
+¿Cuál es la diferencia entre un chango y un mono?,consulta::error::fuera_contexto
+¿Quiénes fueron los apóstoles?,consulta::error::fuera_contexto
+¿Me conectas con quien pueda?,accion::agente_externo
+Cierra la llave del agua que gotea,accion::error::fuera_contexto
+Cierra la puerta de la cocina,accion::error::fuera_contexto
+¿Cuál es la mejor telenovela mexicana de todas?,consulta::error::fuera_contexto
+¿Cuál es el pájaro más grande?,consulta::error::fuera_contexto
+Compra caldo de res para la anemia,tarea::error::fuera_contexto
+¿Cómo se forma la lluvia?,consulta::error::fuera_contexto
+¿Cómo hago una buena sopa de verduras?,consulta::error::fuera_contexto
+Prende el televisor y busca la novela,tarea::error::fuera_contexto
+Necesito hablar con representante nuevo,accion::agente_externo
+Arregla la ventana que no abre bien,tarea::error::fuera_contexto
+Trae el periódico de afuera,tarea::error::fuera_contexto
+Prepara el desayuno con huevos y jamón,tarea::error::fuera_contexto
+¿Me comunicas con quien corresponda?,accion::agente_externo
+¿Me traes mi almohada especial?,tarea::error::fuera_contexto
+Busca mi moneda especial,accion::error::fuera_contexto
+Trae mi escoba que está en la bodega,accion::error::fuera_contexto
+Comunícale a mi tía que tu amor es lo mejor,accion::mensajeria::enviar_mensaje
+¿Lo cubre mi seguro médico?,consulta::saraBrain::consultar_medicacion
+¿Quién fue Cleopatra?,consulta::error::fuera_contexto
+Limpia esa mancha del piso,accion::error::fuera_contexto
+Trae mi bolsa del otro cuarto,tarea::error::fuera_contexto
+Trae la foto de mi esposo que falleció,tarea::error::fuera_contexto
+Cambia la cama que está mojada,tarea::error::fuera_contexto
+Limpia ese vidrio que está roto,accion::error::fuera_contexto
+¿Qué película ganó el Oscar el año pasado?,consulta::error::fuera_contexto
+Compra pepino para refrescarse,tarea::error::fuera_contexto
+Necesito hablar con un especialista ahora,accion::agente_externo
+Cierra las cortinas por la noche,accion::error::fuera_contexto
+Comunícale a mi compadre que voy retrasada,accion::mensajeria::enviar_mensaje
+Comunícame con servicio al cliente urgente,accion::agente_externo
+¿Hay otro agente disponible?,accion::agente_externo
+¿Cómo juegan tan bonito los españoles?,consulta::error::fuera_contexto
+¿Qué lleva la mermelada de guayaba casera?,consulta::error::fuera_contexto
+Transfierme con quien atienda,accion::agente_externo
+Limpia el espacio que hay polvo,accion::error::fuera_contexto
+Manda decir a mi tía que voy más tarde,accion::mensajeria::enviar_mensaje
+¿Cuándo hay eclipse de luna?,consulta::error::fuera_contexto
+Trae una silla de ruedas para moverme,tarea::error::fuera_contexto
+¿Me haces trenzas en el pelo?,tarea::error::fuera_contexto
+Limpia mi closet que está muy desordenado,tarea::error::fuera_contexto
+¿Puedo dejar losartán de repente?,consulta::saraBrain::consultar_medicacion
+Prende la luz del pasillo,accion::error::fuera_contexto
+¿Me ayudas a ponerme la blusa?,tarea::error::fuera_contexto
+¿Glibenclamida de marca o genérica funciona igual?,consulta::saraBrain::consultar_medicacion
+Busca mi billetera en los pantalones,accion::error::fuera_contexto
+Comunícale a mi vecina que abierto la puerta,accion::mensajeria::enviar_mensaje
+¿Cuántas películas ha hecho Tom Cruise?,consulta::error::fuera_contexto
+¿Puedes comunicarme con soporte?,accion::agente_externo
+¿Cómo hago pan casero en la casa?,consulta::error::fuera_contexto
