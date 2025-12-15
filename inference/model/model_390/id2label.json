@@ -1,0 +1,15 @@
+{
+  "0": "accion::agente_externo",
+  "1": "accion::limpiar_agenda",
+  "2": "accion::revisar_tareas",
+  "3": "consulta::actividades",
+  "4": "consulta::citas",
+  "5": "consulta::medicamentos",
+  "6": "consulta::personales",
+  "7": "consulta::recordatorios",
+  "8": "pregunta::contactar_agente",
+  "9": "tarea::agendar_evento",
+  "10": "tarea::correo",
+  "11": "tarea::enviar_mensaje",
+  "12": "tarea::pedido_chat"
+}

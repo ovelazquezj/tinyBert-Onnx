@@ -1,0 +1,12 @@
+{
+  "0": "accion::agente_externo",
+  "1": "accion::error::fuera_contexto",
+  "2": "accion::mensajeria::enviar_mensaje",
+  "3": "accion::saraFarma::leer_medicamento",
+  "4": "consulta::agenda::consultar_eventos",
+  "5": "consulta::error::fuera_contexto",
+  "6": "consulta::saraBrain::consultar_medicacion",
+  "7": "consulta::saraBrain::responder_pregunta",
+  "8": "tarea::agenda::crear_evento",
+  "9": "tarea::error::fuera_contexto"
+}
