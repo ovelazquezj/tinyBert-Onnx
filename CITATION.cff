@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "tinyBert-Onnx: TinyBERT for Spanish intent classification with ONNX edge inference"
+abstract: >-
+  Open-source implementation of TinyBERT for Spanish intent classification, with training scripts and ONNX conversion for edge inference on Raspberry Pi 4.
+authors:
+  - family-names: "Velazquez Juarez"
+    given-names: "Omar Francisco"
+    orcid: "https://orcid.org/0009-0000-0741-7237"
+repository-code: "https://github.com/ovelazquezj/tinyBert-Onnx"
+version: "1.0.0"
+license: MIT
+keywords:
+  - "TinyBERT"
+  - "ONNX"
+  - "intent classification"
+  - "Spanish NLP"
+  - "edge inference"
+  - "Raspberry Pi"
