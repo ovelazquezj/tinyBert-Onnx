@@ -1,5 +1,7 @@
 # tinyBert-Onnx
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25428002.svg)](https://doi.org/10.5281/zenodo.25428002)
+
 **An open-source implementation of TinyBERT for Spanish intent classification optimized for edge inference on Raspberry Pi 4 using ONNX.**
 
 ## Overview
